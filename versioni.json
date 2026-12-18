@@ -1,6 +1,29 @@
 {
-    "app":  "AV-X Suite",
+    "app":  "AVX Suite",
     "versioni":  [
+                     {
+                         "versione":  "2.01",
+                         "data":  "2026-12-18",
+                         "nuovo":  [
+                                       "La suite si chiama AVX Suite: nome nella barra in basso, nella finestra degli aggiornamenti, nei pacchetti e nelle note delle versioni (la cartella dei dati resta «AV-X Suite», così impostazioni e libreria non cambiano).",
+                                       "«Segnala un problema» nella barra in basso: crea sulla Scrivania un pacchetto con i registri degli ultimi lavori, la versione e le informazioni su computer, programmi e AI locali, da mandare a chi segue la Suite. Con l\u0027opzione consigliata percorsi personali, dischi e nomi dei film vengono sostituiti («film-1», «cartella-1»…). Non contiene film, impostazioni, chiavi né librerie."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-Windows-2.01.zip",
+                                                           "sha256":  "6069ff64786897736b52caa5dadd123f57bef7d0c858dfcc8d003763baaa003a",
+                                                           "byte":  8024387
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-macOS-2.01.zip",
+                                                         "sha256":  "cecd0b7268c01c99e7c95cbcd066ea6b607cbd805d006cea7abbe476fd30653b",
+                                                         "byte":  10174631
+                                                     }
+                                       }
+                     },
                      {
                          "versione":  "2.0",
                          "data":  "2026-12-18",
