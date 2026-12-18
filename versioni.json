@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.03",
+                         "data":  "2026-12-18",
+                         "nuovo":  [
+                                       "Cartelle «Da elaborare»: se ne possono controllare quante si vuole («Aggiungi cartella», «Togli» per ognuna). La cartella già impostata resta. La finestra si apre al centro, grande quanto il testo.",
+                                       "Transcodifica: il bitrate audio si sceglie da un menu con i valori ammessi per il codec scelto, con il valore consigliato per i canali della traccia (Opus 128/256/448/640, AAC 160/320/512/768, E-AC3 224/384/768, AC3 224/384/640 per mono, stereo, 5.1 e 7.1). Cambiando codec si passa da solo al valore consigliato.",
+                                       "«Rimuovi dalla coda e l’originale»: insieme a scheda .nfo e immagini va nel Cestino anche il trailer di TinyMediaManager («…-trailer.mkv»)."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.03/AVX-Suite-Windows-2.03.zip",
+                                                           "sha256":  "2544f35532a4fdb286364d4caf09b7d2af46cd79515706f2909bca431d26555b",
+                                                           "byte":  8063459
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.03/AVX-Suite-macOS-2.03.zip",
+                                                         "sha256":  "db78c11afbc33538e835dfa79419dd3d50584e83c017bf8a3c44ad92c99d43d0",
+                                                         "byte":  10213918
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.02",
                          "data":  "2026-12-18",
                          "nuovo":  [
