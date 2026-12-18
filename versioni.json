@@ -1,57 +1,57 @@
 {
-    "app":  "AVX Suite",
-    "versioni":  [
-                     {
-                         "versione":  "2.01",
-                         "data":  "2026-12-18",
-                         "nuovo":  [
-                                       "La suite si chiama AVX Suite: nome nella barra in basso, nella finestra degli aggiornamenti, nei pacchetti e nelle note delle versioni (la cartella dei dati resta «AV-X Suite», così impostazioni e libreria non cambiano).",
-                                       "«Segnala un problema» nella barra in basso: crea sulla Scrivania un pacchetto con i registri degli ultimi lavori, la versione e le informazioni su computer, programmi e AI locali, da mandare a chi segue la Suite. Con l\u0027opzione consigliata percorsi personali, dischi e nomi dei film vengono sostituiti («film-1», «cartella-1»…). Non contiene film, impostazioni, chiavi né librerie."
-                                   ],
-                         "corretto":  [
-
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-Windows-2.01.zip",
-                                                           "sha256":  "6069ff64786897736b52caa5dadd123f57bef7d0c858dfcc8d003763baaa003a",
-                                                           "byte":  8024387
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-macOS-2.01.zip",
-                                                         "sha256":  "cecd0b7268c01c99e7c95cbcd066ea6b607cbd805d006cea7abbe476fd30653b",
-                                                         "byte":  10174631
-                                                     }
-                                       }
-                     },
-                     {
-                         "versione":  "2.0",
-                         "data":  "2026-12-18",
-                         "nuovo":  [
-                                       "Aggiornamenti dentro le app: avviso quando c\u0027è una nuova versione, «Aggiorna» scarica, verifica e installa con un clic e riapre l\u0027app; impostazioni, libreria, code e programmi restano come sono.",
-                                       "Storico delle versioni con le funzioni aggiunte e i problemi risolti (pulsante «Aggiornamenti»).",
-                                       "Trascrizione: scelta del motore. Consigliato whisper.cpp della Suite; in alternativa Off Grid AI con il suo motore attivo o con Whisper Large v3 Turbo, Whisper Large v3, Qwen3-ASR 1.7B, Parakeet TDT 0.6B v3 di NVIDIA. Vale per «Trascrivi audio» e per le zone incerte della sincronizzazione, su Windows e macOS.",
-                                       "macOS: ogni app ha la sua finestra con il suo logo e il suo nome nel Dock, menu del Mac, Cmd+Q; non serve più nessun browser.",
-                                       "macOS: versione completa con trascrizione (whisper.cpp con la scheda grafica Metal) e transcodifica AV1 (HandBrake), senza Homebrew."
-                                   ],
-                         "corretto":  [
-                                          "macOS: la sincronizzazione si fermava con «Cannot bind argument to parameter \u0027Path\u0027 because it is null» quando trascriveva i dialoghi delle zone incerte.",
-                                          "macOS: «Non puoi aprire l\u0027applicazione perché non risponde» al secondo doppio clic.",
-                                          "macOS: chiusura con errore all\u0027avvio con PowerShell 7.7 (.NET 11).",
-                                          "macOS: dopo «Apri comunque» non serve più il Terminale."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-Windows-2.0.zip",
-                                                           "sha256":  "ea2da1db509be8e5a9530bbaa8484166739b6018108ebe0b9f54701d6ec91002",
-                                                           "byte":  8007154
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-macOS-2.0.zip",
-                                                         "sha256":  "410f61ad87375249a625747587c9b383abd178b7d4bfed66571555ea50425f93",
-                                                         "byte":  10157061
-                                                     }
-                                       }
-                     }
-                 ]
+  "app": "AVX Suite",
+  "versioni": [
+    {
+      "versione": "2.01",
+      "data": "2026-12-18",
+      "nuovo": [
+        "La suite si chiama AVX Suite: nome nella barra in basso, nella finestra degli aggiornamenti, nei pacchetti e nelle note delle versioni (la cartella dei dati resta «AV-X Suite», così impostazioni e libreria non cambiano).",
+        "«Segnala un problema» nella barra in basso: crea sulla Scrivania un pacchetto con i registri degli ultimi lavori, la versione e le informazioni su computer, programmi e AI locali, da mandare a chi segue la Suite. Con l'opzione consigliata percorsi personali, dischi e nomi dei film vengono sostituiti («film-1», «cartella-1»…). Non contiene film, impostazioni, chiavi né librerie."
+      ],
+      "corretto": [
+        "macOS: «Aggiorna ora» non partiva (errore sulle uscite del processo di aggiornamento). Chi ha la 2.0 su Mac installa la 2.01 a mano una volta; dalla 2.01 l'aggiornamento con un clic funziona anche su Mac."
+      ],
+      "pacchetti": {
+        "windows": {
+          "url": "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-Windows-2.01.zip",
+          "sha256": "6069ff64786897736b52caa5dadd123f57bef7d0c858dfcc8d003763baaa003a",
+          "byte": 8024387
+        },
+        "macos": {
+          "url": "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-macOS-2.01.zip",
+          "sha256": "3d05d19e12ac56e3880b9c4482e3cafc8dcd8af899ee54267fa6b1a0ade7244e",
+          "byte": 10175474
+        }
+      }
+    },
+    {
+      "versione": "2.0",
+      "data": "2026-12-18",
+      "nuovo": [
+        "Aggiornamenti dentro le app: avviso quando c'è una nuova versione, «Aggiorna» scarica, verifica e installa con un clic e riapre l'app; impostazioni, libreria, code e programmi restano come sono.",
+        "Storico delle versioni con le funzioni aggiunte e i problemi risolti (pulsante «Aggiornamenti»).",
+        "Trascrizione: scelta del motore. Consigliato whisper.cpp della Suite; in alternativa Off Grid AI con il suo motore attivo o con Whisper Large v3 Turbo, Whisper Large v3, Qwen3-ASR 1.7B, Parakeet TDT 0.6B v3 di NVIDIA. Vale per «Trascrivi audio» e per le zone incerte della sincronizzazione, su Windows e macOS.",
+        "macOS: ogni app ha la sua finestra con il suo logo e il suo nome nel Dock, menu del Mac, Cmd+Q; non serve più nessun browser.",
+        "macOS: versione completa con trascrizione (whisper.cpp con la scheda grafica Metal) e transcodifica AV1 (HandBrake), senza Homebrew."
+      ],
+      "corretto": [
+        "macOS: la sincronizzazione si fermava con «Cannot bind argument to parameter 'Path' because it is null» quando trascriveva i dialoghi delle zone incerte.",
+        "macOS: «Non puoi aprire l'applicazione perché non risponde» al secondo doppio clic.",
+        "macOS: chiusura con errore all'avvio con PowerShell 7.7 (.NET 11).",
+        "macOS: dopo «Apri comunque» non serve più il Terminale."
+      ],
+      "pacchetti": {
+        "windows": {
+          "url": "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-Windows-2.0.zip",
+          "sha256": "ea2da1db509be8e5a9530bbaa8484166739b6018108ebe0b9f54701d6ec91002",
+          "byte": 8007154
+        },
+        "macos": {
+          "url": "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-macOS-2.0.zip",
+          "sha256": "410f61ad87375249a625747587c9b383abd178b7d4bfed66571555ea50425f93",
+          "byte": 10157061
+        }
+      }
+    }
+  ]
 }
