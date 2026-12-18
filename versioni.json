@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.04",
+                         "data":  "2026-12-18",
+                         "nuovo":  [
+                                       "Transcodifica e Dolby Atmos: le tracce Atmos (TrueHD o E-AC3) hanno l’etichetta «ATMOS» e partono in Passthru, l’unico modo per conservarlo. Se scegli un altro codec compare l’avviso che l’Atmos si perde e resta solo l’audio a canali.",
+                                       "Se lo stesso film ha la stessa lingua sia in TrueHD Atmos sia in E-AC3 Atmos, viene proposta la E-AC3 (Atmos conservato, file molto più leggero) e la TrueHD resta senza spunta: puoi sempre cambiarlo.",
+                                       "Nei titoli lavorati: «Dolby Atmos conservato» con la traccia tenuta, oppure l’avviso se l’Atmos è andato perso in una conversione."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.04/AVX-Suite-Windows-2.04.zip",
+                                                           "sha256":  "fdb50ecd73570822323a546cf49c6313a631b19c0fe1df7f2a4afc3660350272",
+                                                           "byte":  8066710
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.04/AVX-Suite-macOS-2.04.zip",
+                                                         "sha256":  "611ce5f49d65843e5ad50262a6d7b1c0bfb7a06b50dc686b85aeb43ce372827a",
+                                                         "byte":  10217146
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.03",
                          "data":  "2026-12-18",
                          "nuovo":  [
