@@ -2,7 +2,7 @@
     "app":  "AV-X Suite",
     "versioni":  [
                      {
-                         "versione":  "2026.12.18.1",
+                         "versione":  "2.0",
                          "data":  "2026-12-18",
                          "nuovo":  [
                                        "Aggiornamenti dentro le app: avviso quando c\u0027è una nuova versione, «Aggiorna» scarica, verifica e installa con un clic e riapre l\u0027app; impostazioni, libreria, code e programmi restano come sono.",
@@ -19,14 +19,14 @@
                                       ],
                          "pacchetti":  {
                                            "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2026.12.18.1/AV-X-Suite-Windows-2026.12.18.1.zip",
-                                                           "sha256":  "a1f00b6588b8fb66ba72cad7a44ad35febdef3c77f16372d16fc810d3cba0ed0",
-                                                           "byte":  8005685
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-Windows-2.0.zip",
+                                                           "sha256":  "ea2da1db509be8e5a9530bbaa8484166739b6018108ebe0b9f54701d6ec91002",
+                                                           "byte":  8007154
                                                        },
                                            "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2026.12.18.1/AV-X-Suite-macOS-2026.12.18.1.zip",
-                                                         "sha256":  "df51311df1314388cd943aa63a5494bcd872e245612ca5ad5cc8797b79ff2a54",
-                                                         "byte":  10155594
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-macOS-2.0.zip",
+                                                         "sha256":  "410f61ad87375249a625747587c9b383abd178b7d4bfed66571555ea50425f93",
+                                                         "byte":  10157061
                                                      }
                                        }
                      }
