@@ -1,0 +1,34 @@
+{
+    "app":  "AV-X Suite",
+    "versioni":  [
+                     {
+                         "versione":  "2026.12.18.1",
+                         "data":  "2026-12-18",
+                         "nuovo":  [
+                                       "Aggiornamenti dentro le app: avviso quando c\u0027è una nuova versione, «Aggiorna» scarica, verifica e installa con un clic e riapre l\u0027app; impostazioni, libreria, code e programmi restano come sono.",
+                                       "Storico delle versioni con le funzioni aggiunte e i problemi risolti (pulsante «Aggiornamenti»).",
+                                       "Trascrizione: scelta del motore. Consigliato whisper.cpp della Suite; in alternativa Off Grid AI con il suo motore attivo o con Whisper Large v3 Turbo, Whisper Large v3, Qwen3-ASR 1.7B, Parakeet TDT 0.6B v3 di NVIDIA. Vale per «Trascrivi audio» e per le zone incerte della sincronizzazione, su Windows e macOS.",
+                                       "macOS: ogni app ha la sua finestra con il suo logo e il suo nome nel Dock, menu del Mac, Cmd+Q; non serve più nessun browser.",
+                                       "macOS: versione completa con trascrizione (whisper.cpp con la scheda grafica Metal) e transcodifica AV1 (HandBrake), senza Homebrew."
+                                   ],
+                         "corretto":  [
+                                          "macOS: la sincronizzazione si fermava con «Cannot bind argument to parameter \u0027Path\u0027 because it is null» quando trascriveva i dialoghi delle zone incerte.",
+                                          "macOS: «Non puoi aprire l\u0027applicazione perché non risponde» al secondo doppio clic.",
+                                          "macOS: chiusura con errore all\u0027avvio con PowerShell 7.7 (.NET 11).",
+                                          "macOS: dopo «Apri comunque» non serve più il Terminale."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2026.12.18.1/AV-X-Suite-Windows-2026.12.18.1.zip",
+                                                           "sha256":  "a1f00b6588b8fb66ba72cad7a44ad35febdef3c77f16372d16fc810d3cba0ed0",
+                                                           "byte":  8005685
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2026.12.18.1/AV-X-Suite-macOS-2026.12.18.1.zip",
+                                                         "sha256":  "df51311df1314388cd943aa63a5494bcd872e245612ca5ad5cc8797b79ff2a54",
+                                                         "byte":  10155594
+                                                     }
+                                       }
+                     }
+                 ]
+}
