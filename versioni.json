@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.02",
+                         "data":  "2026-12-18",
+                         "nuovo":  [
+                                       "Transcodifica: cronometro durante la codifica e «TEMPO IMPIEGATO» fra le informazioni del file lavorato, con il dettaglio delle fasi (analisi e CQ, codifica video, audio, mux, salvataggio). Ogni file finisce anche nel registro «transcodifica-tempi.log», per confrontare i tempi e capire dove intervenire.",
+                                       "Transcodifica: la stessa traccia audio si può convertire più volte (es. DTS in Opus e in E-AC3) con «＋ Converti anche», ognuna con codec e bitrate propri. I canali restano quelli della sorgente; AC3 ed E-AC3 arrivano al 5.1.",
+                                       "Transcodifica: «Rimuovi dalla coda e l’originale» nei titoli lavorati. Sposta nel Cestino il file originale con scheda .nfo e immagini dello stesso nome e passa al nuovo file i sottotitoli .srt (e gli audio esterni) rinominandoli. Prima chiede conferma, con «Non ripresentare in futuro».",
+                                       "Guida rapida: al primo avvio di ogni app un breve giro dei pulsanti principali; si riapre da «Guida rapida» in basso.",
+                                       "Versioni di prova: nella finestra «Aggiornamenti» chi vuole fare da beta tester attiva «Ricevi anche le versioni di prova»; gli altri ricevono solo le versioni stabili.",
+                                       "Errori imprevisti annotati da soli nei registri (errori.log, errori-interfaccia.log) con un avviso che propone «Segnala un problema»."
+                                   ],
+                         "corretto":  [
+                                          "Rinomina: niente più «NONE» nel nome del file quando la scheda di TinyMediaManager non ha un’edizione (es. «Colazione Da Tiffany (1961) [tmdb-164] Blu-ray 1080p.av1 Ita-Eng»)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.02/AVX-Suite-Windows-2.02.zip",
+                                                           "sha256":  "6697931584dc4c4c1ec47b1604e6f8d563df1e8537511290afd3a02afa935639",
+                                                           "byte":  8059857
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.02/AVX-Suite-macOS-2.02.zip",
+                                                         "sha256":  "89809b40192d3076c5c6fd7aaf75ae395554ac9d356d7318b240913dbf9704ef",
+                                                         "byte":  10210363
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.01",
                          "data":  "2026-12-18",
                          "nuovo":  [
