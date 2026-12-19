@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.27",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Duplicati: ogni copia è marcata TARGET (rosso, il video migliore: risoluzione, poi HDR e bit di colore, poi bitrate pesato sul codec, per cui un AV1 10 bit vince su un HEVC 8 bit anche con meno bitrate) o DONATORE (verde) o NULLA DA OFFRIRE; un + verde segna ogni traccia che il donatore dà al target.",
+                                       "Duplicati: «Analizza tutte le coppie» controlla i film con due copie: quelle che non hanno nulla da dare vanno nel Cestino dopo una sola conferma con l\u0027elenco; le altre vanno in Preparazione e si lavorano da sole (mux diretto con durata e FPS identici, altrimenti verifica completa; nel dubbio restano «da rivedere»). I film con tre o più copie restano a te, con «Elimina le copie che non offrono nulla».",
+                                       "Pulsante «Elimina» su ogni copia in Duplicati e nella scheda del film della Libreria: la copia va nel Cestino con NFO, immagini e sottotitoli che ne portano il nome, solo se un\u0027altra copia del film esiste ancora. Nella Libreria tolti «Usa come donatore» e «Usa come target» (resta «Aggiungi entrambi a donatore e target»).",
+                                       "Donatore + target: durata, FPS, bitrate, codec, qualità, dimensioni e capitoli in colonna come in Duplicati, con colori e frecce; un + verde accanto alle tracce che vanno al target. Mux diretto quando durata e FPS coincidono. La lista «In attesa» della coda si chiama «Preparazione»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.27/AVX-Suite-Windows-2.27.zip",
+                                                           "sha256":  "7c5d7a10f22c0d786202800822997a9a7ea00193bd2c5af88b9a71bedea87b98",
+                                                           "byte":  8331860
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.27/AVX-Suite-macOS-2.27.zip",
+                                                         "sha256":  "6e74bc4b69f330cf8fbc34e8689b081a3e6e2f6286b382a5b85598bebc8a6b2a",
+                                                         "byte":  10483504
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.26",
                          "data":  "2026-12-19",
                          "nuovo":  [
