@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.10",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Raccolte: schede Tutte, Saghe, Premi, Liste e Mie; filtri «Raccolte complete» e «Raccolte da completare»; ordine «Più vicine al completamento».",
+                                       "Raccolte: barra di completamento sulla copertina e copertine dedicate per premi (🏆) e liste (★).",
+                                       "Raccolte: «Ignora» su un film mancante (non conta più fra i mancanti, anche se non è ancora uscito) e «Ripristina gli ignorati» nell’intestazione.",
+                                       "Raccolte: «Esporta i film mancanti» crea un file CSV (apribile in Excel) con titolo, anno, raccolte e link TMDb.",
+                                       "Raccolte: «Raccolte in Plex…» crea in Plex le raccolte di SXS (saghe, premi, liste e tue), aggiunge i film mancanti a quelle già presenti e, se vuoi, elimina le raccolte di Plex rimaste vuote. Prima mostra un’anteprima; non toglie film dalle raccolte e non tocca i file."
+                                   ],
+                         "corretto":  [
+                                          "Raccolte: nel filtro dei premi e delle liste compaiono solo le raccolte dei premi o delle liste (Oscar, Golden Globe, AFI…), non tutte le raccolte.",
+                                          "Raccolte: le saghe TMDb doppie (stesso ID con nomi diversi) diventano una sola.",
+                                          "Raccolte: i nomi in alfabeti non latini (giapponese, cinese, russo…) diventano il nome italiano o inglese di TMDb."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.10/AVX-Suite-Windows-2.10.zip",
+                                                           "sha256":  "f38a3b34935fc57f6ffb5b48d97d396d2470581a76409f5d2795b574e1e8f4c1",
+                                                           "byte":  8181718
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.10/AVX-Suite-macOS-2.10.zip",
+                                                         "sha256":  "82b32bb4db6e34fc8edd49012b6ef8131966f733dc7832ed335da4ad77745172",
+                                                         "byte":  10333330
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.09",
                          "data":  "2026-12-19",
                          "nuovo":  [
