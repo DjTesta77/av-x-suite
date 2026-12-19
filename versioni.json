@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.21",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Rinomina in italiano: la scheda NFO viene compilata come in TinyMediaManager, con titolo italiano (\u003ctitle\u003e), titolo originale (\u003coriginaltitle\u003e) e titolo inglese (\u003cenglish_title\u003e) presi da TMDb, con le stesse maiuscole dei nomi dei file."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.21/AVX-Suite-Windows-2.21.zip",
+                                                           "sha256":  "ea8d5feb415d58e2a4bd615cdd3f0591572339e67d0078bc584d565619c87168",
+                                                           "byte":  8301329
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.21/AVX-Suite-macOS-2.21.zip",
+                                                         "sha256":  "b57840a8659b7cf02c8b7eafe3216311bbe9bc21c066217d9d956b4be135015d",
+                                                         "byte":  10453036
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.20",
                          "data":  "2026-12-19",
                          "nuovo":  [
