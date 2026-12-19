@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.23",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Registi con il nome in giapponese, cinese o russo: nella 2.22 quelli già letti senza risultato non venivano riletti, per cui il nuovo riconoscimento dall\u0027ID della scheda NFO non partiva. Ora vengono riletti da soli all\u0027apertura di «Registi»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.23/AVX-Suite-Windows-2.23.zip",
+                                                           "sha256":  "1380fd28c1980b11f12e016fa7013678820e682de6d6596c2bb44985d5ca744a",
+                                                           "byte":  8306103
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.23/AVX-Suite-macOS-2.23.zip",
+                                                         "sha256":  "d884ff07cbe2f8f068057ed09a17b70d1368362b3a0b54b0eecd6d6649f46dc4",
+                                                         "byte":  10457794
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.22",
                          "data":  "2026-12-19",
                          "nuovo":  [
