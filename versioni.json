@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.19",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Scarica le locandine mancanti: alla fine il riepilogo con i titoli non riusciti restava visibile solo per un istante e spariva; ora resta, con titolo, ID TMDb e motivo, e il pulsante «Riprova».",
+                                          "Film che TMDb non ha più (scheda eliminata o unita a un\u0027altra): vengono indicati come tali e ricontrollati dopo 30 giorni, invece di risultare «non riusciti» a ogni clic.",
+                                          "Completa le raccolte: oltre al numero delle richieste non riuscite, ora dice quali sono e perché."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.19/AVX-Suite-Windows-2.19.zip",
+                                                           "sha256":  "bd760e78cf1de648cbb13d23911fa49bb8dd2b4ec9d43e12a209ab8b521f962c",
+                                                           "byte":  8292058
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.19/AVX-Suite-macOS-2.19.zip",
+                                                         "sha256":  "aaca2272422f2d619b3dc95ae9178e40270d5c7929de2db292ea500897ee811e",
+                                                         "byte":  10443754
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.18",
                          "data":  "2026-12-19",
                          "nuovo":  [
