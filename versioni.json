@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.07",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "«Film duplicati» diventa «Duplicati», con due parti: Film e Serie TV. Nelle serie si sceglie il titolo e si vede in quale stagione sono le puntate doppie, con Riproduci, Apri cartella e «Usa come donatore e target».",
+                                       "Raccolte della Libreria: con «Completa le raccolte» SXS legge da TMDb a quale saga appartiene ogni film. Ogni raccolta mostra quanti film hai («2 di 3 film») e sotto i film che mancano, con locandina, anno e trama.",
+                                       "Le saghe di cui hai almeno un film ma che non avevi come raccolta compaiono da sole («da TMDb»). I film della stessa saga senza raccolta nel NFO entrano in quella giusta.",
+                                       "Premi e liste come raccolte: Oscar, Golden Globe (dramma e commedia), BAFTA, European Film Awards, Palma d’Oro, Leone d’Oro, David di Donatello, National Film Registry, AFI 100, Sight and Sound 2022 (primi in classifica), 100 film italiani da salvare e i dieci film dell’anno dei Cahiers du cinéma. Dati pubblici di Wikidata e Wikipedia; con i film che hai e quelli che mancano.",
+                                       "Le raccolte con un solo film e niente da completare non compaiono più."
+                                   ],
+                         "corretto":  [
+                                          "Sincronizzazione con lingue diverse: dopo la prova d’ascolto i livelli tornano più ampi (entro 0,45 s) e i pezzi brevi isolati, che deviavano dallo scarto vicino, vi vengono riportati. Su A bruciapelo e Katia lo scarto scelto è ora quello giudicato migliore all’ascolto; tratti da 108 a 74 e da 96 a 68, zone da controllare invariate."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.07/AVX-Suite-Windows-2.07.zip",
+                                                           "sha256":  "2fed907002a19b26ae0036010e5cd68f432858d145b5617261aa8da17c615377",
+                                                           "byte":  8108418
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.07/AVX-Suite-macOS-2.07.zip",
+                                                         "sha256":  "10518a08ffa6d3f0dcb513e21637b0c124cae5bb52540f17409a1e652262b9a2",
+                                                         "byte":  10259130
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.06",
                          "data":  "2026-12-19",
                          "nuovo":  [
