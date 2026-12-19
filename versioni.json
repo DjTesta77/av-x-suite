@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.16",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Registi: i nomi in alfabeti non latini (giapponese, cinese…) si mostrano col nome di TMDb (es. 李安 → Ang Lee); il nome originale resta cercabile. Lo stesso regista scritto in due modi diventa un solo regista. «Leggi le filmografie da TMDb» legge anche i registi con nome non latino, pure con un solo film.",
+                                       "Scarica le locandine mancanti: con una raccolta o un regista aperti scarica anche le locandine dei film che mancano; se TMDb non ha la locandina italiana prende un\u0027altra delle locandine del film; i film non riusciti sono elencati per nome, con «Riprova».",
+                                       "Premi e liste: l\u0027avanzamento si vede nelle Raccolte, la ricerca su TMDb si salva strada facendo (un\u0027interruzione non fa ricominciare) e «Completa le raccolte» aspetta l\u0027aggiornamento già in corso invece di farne un secondo insieme."
+                                   ],
+                         "corretto":  [
+                                          "Tolta la funzione «Ignora» dai film mancanti: si poteva togliere un film con un clic involontario. I film ignorati in passato tornano nell\u0027elenco.",
+                                          "Film non in libreria ben visibili, non più sbiaditi: la sezione si riconosce dal bordo giallo.",
+                                          "Richieste a TMDb: se TMDb chiede di rallentare o non risponde in tempo si riprova da soli (prima risultavano centinaia di «richieste non riuscite»).",
+                                          "Registi con nome non latino: la persona su TMDb si riconosce anche con gli altri nomi (prima con più registi nello stesso film poteva essere presa quella sbagliata); queste filmografie si rileggono una volta."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.16/AVX-Suite-Windows-2.16.zip",
+                                                           "sha256":  "31498368669bd18f0e6153b579a1e19bfebca423b7f6b11f0b48c4e50fb596d8",
+                                                           "byte":  8285825
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.16/AVX-Suite-macOS-2.16.zip",
+                                                         "sha256":  "9c6f74832e461ca3329220f222d2f9d81ef2c0e9e8a85f4216ea9e18d24249a8",
+                                                         "byte":  10437790
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.15",
                          "data":  "2026-12-19",
                          "nuovo":  [
