@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.30",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Scelta del target (video migliore): i 10 bit di un video SDR non contano più più del bitrate. Ordine: risoluzione, HDR, bitrate pesato sul codec (AV1 vale circa 2 volte H.264, HEVC 1,6), poi bit di colore a parità. Es. 10 Cloverfield Lane: HEVC a 2189 kbps batte AV1 a 1576 kbps.",
+                                          "Donatore + target: l\u0027audio del target superato da quello scelto nel donatore (stessa lingua, migliore) viene tolto da solo e torna se togli la traccia del donatore.",
+                                          "Sottotitoli da passare al target: un SRT (testo) si aggiunge anche se il target ha già un PGS (immagine) della stessa lingua; tracce uguali per lingua e tipo si distinguono dal numero di battute, quindi una seconda traccia diversa passa al target. Stesse regole in Duplicati e Libreria (+ verde)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.30/AVX-Suite-Windows-2.30.zip",
+                                                           "sha256":  "f351dc90e39941f0e570ed7e15f6040475e55d9eccd8282916329583bf6411c3",
+                                                           "byte":  8339623
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.30/AVX-Suite-macOS-2.30.zip",
+                                                         "sha256":  "2f2021795c977d0d0f20fe7003cfb02da419f4bca5d6d043dfddbed4f2bb72dd",
+                                                         "byte":  10491448
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.29",
                          "data":  "2026-12-19",
                          "nuovo":  [
