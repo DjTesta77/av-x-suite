@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.08",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Libreria: pulsante ▶ al centro delle locandine, nella griglia (al passaggio del mouse) e nella scheda del film: il film parte nel lettore senza aprire altro.",
+                                       "Raccolte: in alto a destra di ogni locandina il numero di film presenti nella raccolta.",
+                                       "Premi e liste con l’anno: Oscar, Golden Globe, BAFTA, European Film Awards, Palma d’Oro, Leone d’Oro e David con l’anno della cerimonia; National Film Registry con l’anno d’ingresso; AFI 100 con l’edizione (1998, 2007); Sight and Sound 2022 con la posizione; Cahiers du cinéma con l’anno della lista.",
+                                       "Nuovi filtri dei film: «Film premiati» (tutti i premi o uno per volta) e «Film nelle liste» (tutte o una per volta). Sotto ogni locandina compare il riconoscimento con l’anno.",
+                                       "Scheda del film: sezione «Premi vinti» e «Nelle liste»; un clic apre la raccolta del premio o della lista.",
+                                       "Fonti più complete: Golden Globe (83 drammi e 78 commedie, da Wikipedia oltre che da Wikidata), Sight and Sound 2022 con i cento titoli del BFI (99 riconosciuti; manca solo «Histoire(s) du cinéma», che su TMDb non è un film), BAFTA e David di Donatello completi con l’anno.",
+                                       "Premi e liste si aggiornano da soli in sottofondo una volta al mese."
+                                   ],
+                         "corretto":  [
+                                          "Film senza locandina: al posto del riquadro vuoto compare il titolo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.08/AVX-Suite-Windows-2.08.zip",
+                                                           "sha256":  "2ffe3ad7ed5ec165b5d094d1daeb68dad66c0fb613456e68d8ea20abe1276d78",
+                                                           "byte":  8128271
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.08/AVX-Suite-macOS-2.08.zip",
+                                                         "sha256":  "5a1827e75724796c869c45dd3538b2f0b0ca5a4c5d6fd0f2b0175ea2bccc9065",
+                                                         "byte":  10278969
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.07",
                          "data":  "2026-12-19",
                          "nuovo":  [
