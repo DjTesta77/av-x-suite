@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.31",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Coda Donatore + target: la coppia in lavorazione gira in sottofondo e la schermata resta libera. Sullo schermo compare la prossima coppia della Preparazione, da controllare prima che tocchi a lei; puoi anche caricarne e aggiungerne altre mentre la coda lavora.",
+                                       "Se cambi qualcosa nella coppia sullo schermo, resta ferma («in modifica») e la coda passa alle successive; con «Salva modifiche alla coppia in coda» torna in fila."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.31/AVX-Suite-Windows-2.31.zip",
+                                                           "sha256":  "e870a570908f203dd8fc87f895bf2e98b6213fe3ccfa5d429eddfc9cf80db78b",
+                                                           "byte":  8344070
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.31/AVX-Suite-macOS-2.31.zip",
+                                                         "sha256":  "348764965ec66a89d4a70457349becd5bb16dd939eb754429e3012305229ce61",
+                                                         "byte":  10495846
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.30",
                          "data":  "2026-12-19",
                          "nuovo":  [
