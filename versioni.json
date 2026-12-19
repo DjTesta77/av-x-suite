@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.20",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Transcodifica: i sottotitoli esterni accanto al film (.srt, .ass, .ssa, .vtt, .sup, .idx+.sub) compaiono fra le tracce e vengono inseriti nel nuovo file, con lingua e tipo (FULL, FORCED, SDH) letti dal nome del file; i .srt non in UTF-8 vengono convertiti. Con «Rimuovi dalla coda e l\u0027originale» finiscono nel Cestino insieme all\u0027originale.",
+                                       "Libreria › «Titolo italiano da applicare» › «Rinomina i file verificati»: oltre a video, NFO, immagini e sottotitoli, anche il titolo dentro la scheda NFO diventa italiano (il titolo originale resta in \u003coriginaltitle\u003e), così TinyMediaManager, Plex e Kodi mostrano il titolo italiano."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.20/AVX-Suite-Windows-2.20.zip",
+                                                           "sha256":  "1952051f583f0d9b63bb809aacd9183b74c9524c264e520a7eebb90ad582132c",
+                                                           "byte":  8299444
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.20/AVX-Suite-macOS-2.20.zip",
+                                                         "sha256":  "dc7d6c6750eeb740e4c0d7645b78aef2413e110e6a198eba44046d9e4cb6f9d1",
+                                                         "byte":  10451164
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.19",
                          "data":  "2026-12-19",
                          "nuovo":  [
