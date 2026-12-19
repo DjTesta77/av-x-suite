@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.26",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Coda di Donatore + target dentro la schermata stessa, sotto le due schede (come nella Transcodifica): In attesa, In lavorazione e Lavorate affiancate, senza finestra a parte. «Aggiungi alla coda» accanto al pulsante principale; la lavorazione parte da sola e l\u0027avanzamento si vede nella riga «In lavorazione». Finita la coppia che avevi sullo schermo, la schermata si svuota per la prossima."
+                                   ],
+                         "corretto":  [
+                                          "«Avvia coda» con la schermata vuota dava «Cannot read properties of null (reading \u0027donor\u0027)» e la coppia restava in attesa."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.26/AVX-Suite-Windows-2.26.zip",
+                                                           "sha256":  "b3cf2655ecaaaecc8ca93402691bae3318a09757025f5e4ce91a3f3ee05f05df",
+                                                           "byte":  8318016
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.26/AVX-Suite-macOS-2.26.zip",
+                                                         "sha256":  "672121a2a42a163ed70a908abfeab3f1257e2d9f7f4422537a145e38bc98e8d2",
+                                                         "byte":  10469764
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.25",
                          "data":  "2026-12-19",
                          "nuovo":  [
