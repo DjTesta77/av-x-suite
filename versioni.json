@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.25",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Coda Donatore + target rifatta: niente più «Preparazione» e «Aggiungi alla coda finale». «Aggiungi alla coda» mette la coppia in attesa e la lavorazione parte da sola (dopo quella in corso, se c\u0027è); con «Lavora solo negli orari della coda notturna» aspetta quegli orari.",
+                                       "Ogni coppia in coda mostra cosa contengono i due file (durata, video, peso, lingue di audio e sottotitoli) e cosa verrà fatto (tracce prese dal donatore, tracce conservate del target, mux diretto o sincronizzazione). Le coppie aggiunte solo con i percorsi si configurano da sole come nella schermata principale; «Modifica tracce e opzioni» resta per le scelte a mano.",
+                                       "Le coppie rimaste nella vecchia Preparazione passano in attesa e vengono lavorate."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.25/AVX-Suite-Windows-2.25.zip",
+                                                           "sha256":  "742c84c3f72483aa75d9f840769579d3f63b4147fc5eb2c20063c3062568de29",
+                                                           "byte":  8316222
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.25/AVX-Suite-macOS-2.25.zip",
+                                                         "sha256":  "6653d3e192ee86ba268cdb091151d394430d0592337d849810bc868f8feb7994",
+                                                         "byte":  10468000
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.24",
                          "data":  "2026-12-19",
                          "nuovo":  [
