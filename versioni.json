@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.22",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Film la cui scheda TMDb è stata eliminata o unita a un\u0027altra: i film della Libreria vengono ritrovati dall\u0027ID IMDb della scheda NFO, quelli di premi e liste cercandoli su TMDb per titolo e anno; si usa il nuovo ID e il riepilogo lo indica (per la Libreria va poi aggiornata la scheda con TinyMediaManager)."
+                                   ],
+                         "corretto":  [
+                                          "Registi con il nome in giapponese, cinese, russo…: la persona su TMDb si riconosce dall\u0027ID scritto da TinyMediaManager nella scheda NFO (\u003cdirector tmdbid\u003e), non più cercandola per nome. Risolve i film con più registi (es. Animatrix, Godzilla anime) e i nomi rimasti non leggibili; quelli già letti senza risultato vengono riletti da soli."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.22/AVX-Suite-Windows-2.22.zip",
+                                                           "sha256":  "2c783607a4e22ba427a5cb08c86d6c01f1b39411f3b57737cb9ee80afbc4454b",
+                                                           "byte":  8305892
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.22/AVX-Suite-macOS-2.22.zip",
+                                                         "sha256":  "9d15a836b69db8a7b44d9120c50ac6d47476426fb6bf8e7cc7abf3473bca12be",
+                                                         "byte":  10457587
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.21",
                          "data":  "2026-12-19",
                          "nuovo":  [
