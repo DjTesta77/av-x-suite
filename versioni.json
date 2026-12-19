@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.29",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Duplicati: le scritte TARGET (verde) e DONATORE (rosso) e i + verdi sulle tracce non comparivano per un errore; ora ci sono.",
+                                          "Libreria, copie dello stesso film: stesse scritte TARGET e DONATORE e + verdi; la coppia proposta in «Aggiungi entrambi a donatore e target» mette come target la copia con il video migliore. «▶ Play» è il primo pulsante di ogni copia.",
+                                          "Donatore + target: titoli DONATORE in rosso e TARGET in verde; se il donatore ha il video migliore compare un avviso per scambiarli."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.29/AVX-Suite-Windows-2.29.zip",
+                                                           "sha256":  "aef03db213066484002b29439ae32386861df561bff9381c261b5d286224205f",
+                                                           "byte":  8334594
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.29/AVX-Suite-macOS-2.29.zip",
+                                                         "sha256":  "f197de1e73f2c832cdd4ba7f105da536392c5e918475998279e942fcf9c31d4e",
+                                                         "byte":  10486330
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.28",
                          "data":  "2026-12-19",
                          "nuovo":  [
