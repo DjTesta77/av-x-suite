@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.17",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Registi: i nomi non latini si traducono da soli in sottofondo all\u0027apertura dei Registi (con il profilo sbloccato), una volta sola; se su TMDb il nome è anch\u0027esso non latino si usa la sua forma latina (es. 瀬下寛之 → Hiroyuki Seshita)."
+                                   ],
+                         "corretto":  [
+                                          "Raccolta o premio aperti: gli ordinamenti (titolo, decennio, dimensione, regista…) ora funzionano; prima la raccolta restava sempre in ordine di anno. All\u0027apertura l\u0027ordine è per anno e si può cambiare; tornando alle Raccolte si ritrova l\u0027ordine di prima. Anche i film che mancano seguono l\u0027ordine scelto.",
+                                          "Raccolte con nome non latino anche dopo il nome inglese di TMDb (o raccolte del NFO): ora prendono il nome dal primo film della raccolta («Titolo - Collezione»).",
+                                          "Descrizione corretta per Film della Critica, Sight and Sound dell\u0027anno e The New Yorker (prima diceva «secondo Wikidata»)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.17/AVX-Suite-Windows-2.17.zip",
+                                                           "sha256":  "fd24784c74cd9ed86635658061f31ea6be82e740149e345686b663237faa4bdc",
+                                                           "byte":  8288914
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.17/AVX-Suite-macOS-2.17.zip",
+                                                         "sha256":  "566e23add84c0875f2b39fd75eaa15fc7039ddbcd83fc82370ed995f79695f55",
+                                                         "byte":  10440613
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.16",
                          "data":  "2026-12-19",
                          "nuovo":  [
