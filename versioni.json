@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.24",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Donatore + target: le tracce si confrontano come nella finestra Duplicati (verde se ci sono in entrambi i file, rosso se solo in uno; ▲ e ▼ sul file migliore e peggiore per audio di ogni lingua e numero di tracce). Sono già scelte solo le tracce che mancano al target, sottotitoli compresi (stessa lingua e tipo).",
+                                       "Donatore + target con lo stesso video (durata, FPS, risoluzione e bitrate identici): «Consiglia la modalità» passa da sola al mux diretto, senza sincronizzare; il pulsante diventa «Crea il file · mux diretto».",
+                                       "Titolo italiano da applicare: oltre ai file con il titolo inglese, anche quelli con il titolo originale (es. francese, coreano, giapponese traslitterato) quando TMDb ha un titolo italiano diverso; esclusi i film parlati in italiano. Dopo la rinomina i film escono subito dall\u0027elenco."
+                                   ],
+                         "corretto":  [
+                                          "Registi con il nome in un altro alfabeto anche senza ID nella scheda NFO (librerie non create con TinyMediaManager): nei film con più registi si riconosce quello che ha diretto anche gli altri film della Libreria attribuiti allo stesso nome."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.24/AVX-Suite-Windows-2.24.zip",
+                                                           "sha256":  "825988c0cb8bb8979fc2753864b70fcbb9ff567d4e4671e1d98cb77ffd78ff13",
+                                                           "byte":  8312094
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.24/AVX-Suite-macOS-2.24.zip",
+                                                         "sha256":  "a19628027ce3e1ffa12158bdb56fd7cd7bba7f8057a7794840a5394f9c6fef9b",
+                                                         "byte":  10463788
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.23",
                          "data":  "2026-12-19",
                          "nuovo":  [
