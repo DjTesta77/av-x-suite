@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.13",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Premi e liste: un premio o una lista che non si riesce a scaricare (per esempio perché Wikidata è sovraccarico) viene riprovato alla prossima apertura della Libreria, invece che dopo 30 giorni."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.13/AVX-Suite-Windows-2.13.zip",
+                                                           "sha256":  "1b1ced1a3588ed109317b7b203f5f676b2914644a71e566f729438221fd46e17",
+                                                           "byte":  8266026
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.13/AVX-Suite-macOS-2.13.zip",
+                                                         "sha256":  "e1dbc42b55e671268102f70ae9b5976c4fbd9a490266ebab29cc62cd897c66aa",
+                                                         "byte":  10417891
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.12",
                          "data":  "2026-12-19",
                          "nuovo":  [
