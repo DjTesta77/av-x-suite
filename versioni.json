@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.14",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Premi e liste si aggiornano come l\u0027archivio della Libreria: si rileggono solo le liste mancanti o scadute (ogni 30 giorni; AFI, Sight and Sound di sempre e 100 film italiani ogni 180), e di queste solo le voci nuove. I film già abbinati restano in memoria e ogni lista si salva appena letta, così un\u0027interruzione non fa perdere il lavoro."
+                                   ],
+                         "corretto":  [
+                                          "Le ricerche su TMDb non riuscite si riprovano dopo 7 giorni, non a ogni apertura."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.14/AVX-Suite-Windows-2.14.zip",
+                                                           "sha256":  "7a0978d282447529e94f420e254a8a40752794d74251d5c0b91487b99f61e3ed",
+                                                           "byte":  8267964
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.14/AVX-Suite-macOS-2.14.zip",
+                                                         "sha256":  "779edace4da4444df2ba667fc8b4971f33afb7eab0c0ea4c8f7919f71436b63d",
+                                                         "byte":  10419775
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.13",
                          "data":  "2026-12-19",
                          "nuovo":  [
