@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.06",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Transcodifica: NVEnc usa «Slow» come predefinito. Misurato su tre film 4K: dal 31 al 54% più veloce di «Slowest», qualità identica a vista (VMAF da 0,02 a 0,04 punti in meno, sotto 1 punto non si vede), file circa l’1% più grande. «Slower» e «Slowest» restano sceglibili; il CQ imparato vale per tutti e tre.",
+                                       "Libreria, copie dello stesso film: durata con i secondi e FPS in una riga a parte, in verde se le copie coincidono e in rosso se no. Sotto, «Differenze fra le copie» spiega cosa cambia: velocità PAL o NTSC e di quanto, la differenza di durata che dipende dalla sola velocità e i minuti che restano (tagli o scene in più).",
+                                       "Le differenze lette nella Libreria accompagnano la coppia scelta con «Aggiungi entrambi a donatore e target» e compaiono nelle note dell’analisi di SXS.",
+                                       "Pulsanti: «Film duplicati» in alto a destra, a sinistra di «Libreria»; «Transcodifica AV1 e H.265» fra le schede al posto di SubPolyLab, che passa a destra."
+                                   ],
+                         "corretto":  [
+                                          "Sincronizzazione con lingue diverse: le oscillazioni riunite in un livello ora sono quelle entro 0,1 s (prima 0,2 s), per non togliere precisione dove lo scarto cambia davvero."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.06/AVX-Suite-Windows-2.06.zip",
+                                                           "sha256":  "83652ad7c8ad9189e270b373a087cf9f1db24152971d86c8d2b84b159fa5b222",
+                                                           "byte":  8081395
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.06/AVX-Suite-macOS-2.06.zip",
+                                                         "sha256":  "022d1d502c5f58d3327d5373c2db559e7aa621a9372709c9ef834e65fb90186e",
+                                                         "byte":  10231900
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.05",
                          "data":  "2026-12-18",
                          "nuovo":  [
