@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.12",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Libreria: nuova sezione «Registi» (tra Film e Serie TV): un riquadro per ogni regista con il numero di film; aprendolo, sotto i suoi film compaiono quelli che ha diretto e che mancano (da TMDb), con «Ignora» e «Aggiorna da TMDb».",
+                                       "Raccolte: nuova scheda «Registi» (tra Tutte e Saghe), per completare le filmografie; «Leggi le filmografie da TMDb» le legge tutte insieme e mostra quanti film mancano a ogni regista.",
+                                       "Premi: Orso d\u0027Oro del Festival di Berlino.",
+                                       "Premi: Film della Critica del SNCCI (Sindacato Nazionale Critici Cinematografici Italiani), designazioni dal 2013 a oggi da CineCriticaWeb.",
+                                       "Liste: Sight and Sound, i migliori film dell\u0027anno (sondaggio della critica), tutte le edizioni dal 2011 al 2026 con la posizione in classifica.",
+                                       "Liste: The New Yorker, i migliori film dell\u0027anno, con la posizione di ciascun critico (Richard Brody dal 2011, Justin Chang dal 2024).",
+                                       "Film della Critica, Sight and Sound dell\u0027anno e The New Yorker si abbinano ai film con la ricerca di TMDb (titolo, anno e regista): serve il profilo di SubPolyLab sbloccato, altrimenti si riprova da soli alla prossima apertura."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.12/AVX-Suite-Windows-2.12.zip",
+                                                           "sha256":  "0aa54da88e42cbed6e1fb77ec771b71f907ffc694ff8190dd04d5b1286a54005",
+                                                           "byte":  8265475
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.12/AVX-Suite-macOS-2.12.zip",
+                                                         "sha256":  "55f07720562f4f1e19e99ec548fede4df4418832ca55a9d412bf17d3b55034a7",
+                                                         "byte":  10417312
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.11",
                          "data":  "2026-12-19",
                          "nuovo":  [
