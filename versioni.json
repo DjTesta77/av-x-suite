@@ -5,21 +5,23 @@
                          "versione":  "2.15",
                          "data":  "2026-12-19",
                          "nuovo":  [
-                                       "Saghe (Completa le raccolte): si controllano solo i film nuovi; i film senza saga si ricontrollano dopo 90 giorni e le saghe si rileggono solo se lette da più di 30 giorni (per i film usciti nel frattempo). Il lavoro si salva ogni 50 passaggi, così un\u0027interruzione non fa ricominciare da capo."
+                                       "Raccolte in Plex: si lavora solo sulle novità, come per l\u0027archivio della Libreria. Si leggono soltanto i film aggiunti o cambiati in Plex dall\u0027ultima volta e si ricontrollano solo le raccolte di SXS cambiate; quelle già allineate si saltano. Senza novità l\u0027anteprima richiede pochi secondi invece di qualche minuto. «Ricontrolla tutto» rilegge tutto quando serve.",
+                                       "Raccolte in Plex: le raccolte da confrontare si leggono in parallelo (8 alla volta).",
+                                       "Registi: la filmografia si rilegge da TMDb solo quando arriva in Libreria un nuovo film di quel regista, oppure dopo 90 giorni per i film usciti nel frattempo. Un errore non si ripete da solo: c\u0027è «Riprova»."
                                    ],
                          "corretto":  [
-                                          "Rileggendo una saga resta il suo nome leggibile (per i nomi non in caratteri latini)."
+
                                       ],
                          "pacchetti":  {
                                            "windows":  {
                                                            "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.15/AVX-Suite-Windows-2.15.zip",
-                                                           "sha256":  "78cf4cd774d9b23d8bf96972544582dbe310a086c59947155706c2028d148263",
-                                                           "byte":  8269531
+                                                           "sha256":  "2c51066d8fe2a95a6acb19b35e19291681e45262208438c731d2c90121e4aaff",
+                                                           "byte":  8279212
                                                        },
                                            "macos":  {
                                                          "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.15/AVX-Suite-macOS-2.15.zip",
-                                                         "sha256":  "92b40ab1e33369008b04b9e0fa442752015aec8a60a0fcd1d98fc7b7cbb8e0d9",
-                                                         "byte":  10421320
+                                                         "sha256":  "16351c953aaba8064dca2426678f46e1c114d054bac2aba7d89da1dfe9940926",
+                                                         "byte":  10431061
                                                      }
                                        }
                      },
