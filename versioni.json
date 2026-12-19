@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.18",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Premi e liste: Sight and Sound dell\u0027anno e The New Yorker ora vengono salvati, e «Completa le raccolte» non rifà più ogni volta la ricerca su TMDb di centinaia di titoli. Il salvataggio falliva per titoli scritti con maiuscole diverse nelle varie fonti (es. Nouvelle vague / Nouvelle Vague)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.18/AVX-Suite-Windows-2.18.zip",
+                                                           "sha256":  "315888532686712cab584e51d151510bc4432578dc17696a9d9df37b1a3fef15",
+                                                           "byte":  8290205
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.18/AVX-Suite-macOS-2.18.zip",
+                                                         "sha256":  "71d5a81e015f3bd8398ea43617cd2544764bfad1926c10af04339e5a64d9483c",
+                                                         "byte":  10441891
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.17",
                          "data":  "2026-12-19",
                          "nuovo":  [
