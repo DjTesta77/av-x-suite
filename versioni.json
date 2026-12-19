@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.32",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Coda Donatore + target: «Elimina lavorate con successo e l\u0027originale» sopra Lavorate e «Elimina dalla coda e l\u0027originale» su ogni coppia lavorata: donatore e target vanno nel Cestino e il nuovo file prende il nome del target (schede e immagini restano abbinate). Prima una conferma con l\u0027elenco dei file.",
+                                       "Coda: errori e coppie da rivedere scritti in rosso.",
+                                       "Sottotitoli mancanti scaricati da soli prima del mux: per le lingue dell\u0027audio del file finale, l\u0027italiano e l\u0027inglese, e la lingua originale se spagnolo, portoghese o francese. Si aggiungono solo quelli verificati (edizione riconosciuta o tempi allineati); serve il profilo sbloccato con OpenSubtitles o SubDL configurati."
+                                   ],
+                         "corretto":  [
+                                          "Audio sotto il minimo del suo formato (bitrate per canale: AC3 64 kbps, AAC ed E-AC3 48, Opus 32, DTS 128) non prende il posto di un\u0027altra traccia della stessa lingua: es. AAC 5.1 a 224 kbps e AC3 2.0 a 448 si tengono entrambi.",
+                                          "«Sospendi dopo il lavoro in corso» (dalla 2.31): la coppia in corso finisce e le altre restano in Preparazione finché non premi «Avvia coda»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.32/AVX-Suite-Windows-2.32.zip",
+                                                           "sha256":  "d68cdf89a39f208c9da1da485de9d948cfdf321c082278de2599c1a6d0335ba6",
+                                                           "byte":  8354511
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.32/AVX-Suite-macOS-2.32.zip",
+                                                         "sha256":  "4bf94aa578face00897ac0ace612b3f45ae0972ba207e014cbd113dc643b2620",
+                                                         "byte":  10506262
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.31",
                          "data":  "2026-12-19",
                          "nuovo":  [
