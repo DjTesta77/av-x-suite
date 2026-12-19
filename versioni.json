@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.33",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Duplicati e Libreria: ora si vede il + verde accanto alle tracce che SXS aggiungerà al target. C\u0027era già, ma una regola della schermata Donatore + target lo nascondeva."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.33/AVX-Suite-Windows-2.33.zip",
+                                                           "sha256":  "eb113efe351fac0eb44d940c859e26effcdb14b460522400c365f2768105f3e0",
+                                                           "byte":  8354692
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.33/AVX-Suite-macOS-2.33.zip",
+                                                         "sha256":  "7cf61ad275a17afbeb833b13144b3131000dd9129a5f29c79fb63df4a8a4cf4f",
+                                                         "byte":  10506430
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.32",
                          "data":  "2026-12-19",
                          "nuovo":  [
