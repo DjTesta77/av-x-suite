@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.09",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+                                       "Duplicati e Libreria (copie dello stesso film): confronto nell’ordine Durata, FPS, Bitrate video, Codec video, Qualità video (SDR, HDR10, HLG, Dolby Vision e bit di colore), Dimensioni e formato (720p, 1080p, 4K), Capitoli, Audio (con le dimensioni di ogni traccia) e Sottotitoli. Verde se uguale in tutte le copie, rosso se diverso; ▲ verde sulla copia migliore, ▼ rossa sulla peggiore. Il bitrate si confronta pesato sul codec (AV1 rende circa il doppio di H.264); FPS ha solo il colore.",
+                                       "«Scarica le locandine mancanti» anche in Film (locandine da TMDb salvate nella cartella del film) e in Raccolte (locandina, anno e trama di tutti i film che mancano a saghe, premi e liste). Le locandine dei film mancanti di una raccolta arrivano tutte, non più solo le prime 60.",
+                                       "Liste: ordine «Per posto in classifica» quando si apre una lista o si filtra per una lista. AFI 100 con le posizioni del 1998 e del 2007, Sight and Sound con il 2022 e i primi dieci di ogni edizione dal 1952, Cahiers con la posizione nella lista dell’anno.",
+                                       "Nelle liste compaiono anche i film che erano in classifica nelle edizioni precedenti e non ci sono più nell’ultima (23 per l’AFI, 11 per Sight and Sound), con la scritta «non più nel 2007» o «non più nel 2022».",
+                                       "Premi e liste si aggiornano da soli al primo avvio della 2.09 (nuovo formato con le posizioni)."
+                                   ],
+                         "corretto":  [
+                                          "Libreria: la barra di scorrimento finiva sotto il bordo della finestra in Film, Serie TV e Raccolte (la colonna dei titoli era spostata di 50 pixel)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.09/AVX-Suite-Windows-2.09.zip",
+                                                           "sha256":  "5f259d2e374342bf0ec893d783abb373ed6fb5823eb07678c66f16c14c13fbdf",
+                                                           "byte":  8153210
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.09/AVX-Suite-macOS-2.09.zip",
+                                                         "sha256":  "16344f5eb9fc7e40dfeb6433157eab1e59f96137b0e419372f194f490eff4aa3",
+                                                         "byte":  10304225
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.08",
                          "data":  "2026-12-19",
                          "nuovo":  [
