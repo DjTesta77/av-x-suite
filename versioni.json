@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.11",
+                         "data":  "2026-12-19",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Raccolte in Plex: i nomi con lettere accentate (Venerdì, Totò…) vengono riconosciuti, senza creare raccolte doppie.",
+                                          "Raccolte in Plex: una raccolta di Plex rimasta vuota (che Plex non lascia più riempire) viene sostituita da una nuova con lo stesso nome.",
+                                          "Raccolte in Plex: i film già presenti nelle raccolte vengono riconosciuti tutti, anche quando un film è in molte raccolte."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.11/AVX-Suite-Windows-2.11.zip",
+                                                           "sha256":  "5144d8f1f1f3fe2f023b2a1d19c831248ce031d91c0629edd06aa2da55724c30",
+                                                           "byte":  8183134
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.11/AVX-Suite-macOS-2.11.zip",
+                                                         "sha256":  "e85e480556a593fd59c44392c8cded7e115661942cc208154359c6923e662a53",
+                                                         "byte":  10334746
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.10",
                          "data":  "2026-12-19",
                          "nuovo":  [
