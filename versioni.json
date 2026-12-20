@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.48",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "«Leggi le filmografie da TMDb» legge tutti i registi della Libreria, anche quelli con un solo film (prima solo chi aveva almeno due film, così la maggior parte restava da leggere a mano aprendoli uno per uno). Sempre incrementale: solo i registi nuovi, con un nuovo film o letti da più di 90 giorni.",
+                                          "Filmografie salvate senza le trame: il file delle raccolte TMDb era arrivato a quasi 28 MB (24 per i registi) ed era vicino al limite oltre il quale non si sarebbe più salvato; ora è molto più leggero e si salva più in fretta. Limite alzato comunque a 128 MB."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.48/AVX-Suite-Windows-2.48.zip",
+                                                           "sha256":  "2a73a0bd6a0c7bb80e761221eba9a3a938d478cf8cbc718878427edd0d138e8e",
+                                                           "byte":  8444861
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.48/AVX-Suite-macOS-2.48.zip",
+                                                         "sha256":  "262e772a62e64ebba2ebe32c55ed286240d81e054366d8849aef84af876fe2be",
+                                                         "byte":  10596941
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.47",
                          "data":  "2026-12-21",
                          "nuovo":  [
