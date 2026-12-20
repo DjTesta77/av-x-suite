@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.42",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Duplicati: un video senza scheda NFO propria nella cartella di un film (es. il file appena creato da Donatore + target) compare fra le copie se il nome ha lo stesso ID TMDb («[tmdb-6077]») o inizia con «Titolo (anno)».",
+                                          "Donatore + target: il nuovo file creato nella cartella del target riceve una copia della scheda NFO e delle immagini del target, così Libreria, Duplicati, TMM, Kodi e Plex lo riconoscono subito senza associarlo di nuovo.",
+                                          "«Elimina dalla coda e l\u0027originale»: quando il nuovo file prende il nome del target, le sue copie di scheda e immagini vanno nel Cestino (restano quelle del target) e il rapporto .syncmap.json prende il nuovo nome."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.42/AVX-Suite-Windows-2.42.zip",
+                                                           "sha256":  "6dffd1ed2b8fd0a2bdfb93a854a6a52218cdc9c547441ddbce164f51353e8865",
+                                                           "byte":  8436932
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.42/AVX-Suite-macOS-2.42.zip",
+                                                         "sha256":  "08b0e138e5923489c25b5d64c105053a1842f62efbda59e6573febc2bd11e6e9",
+                                                         "byte":  10589090
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.41",
                          "data":  "2026-12-20",
                          "nuovo":  [
