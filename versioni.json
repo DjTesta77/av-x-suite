@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.50",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: «Elimina tutte le copie che non offrono nulla» sposta nel Cestino, con una sola conferma, tutte le copie che non hanno niente da dare al target, in tutti i film già analizzati (anche con tre o più copie). Usa i risultati già salvati, quindi è immediato; salta i film non ancora analizzati e quelli da guardare a occhio. Il target resta sempre."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.50/AVX-Suite-Windows-2.50.zip",
+                                                           "sha256":  "f0748ffc3517fc1a3c3c671f3827a1fa2e4c670ad4adeacae8e476ef1b1c3a52",
+                                                           "byte":  8448867
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.50/AVX-Suite-macOS-2.50.zip",
+                                                         "sha256":  "c1fe2bd794e54ea19b110d0cc79d35faee0cca538f9a180155087a7e18f7889f",
+                                                         "byte":  10600946
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.49",
                          "data":  "2026-12-21",
                          "nuovo":  [
