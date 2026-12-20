@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.47",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Errore «La raccolta è stata modificata» durante il controllo dei lavori in corso: la lettura dell\u0027elenco dei lavori ora è protetta mentre un altro lavoro parte (succedeva con la lettura in sottofondo dei Duplicati, due copie alla volta).",
+                                          "Archivio dei Duplicati: i file eliminati o spostati dopo l\u0027ultimo «Aggiorna elenco» non vengono più letti (prima davano «File non trovato» nel registro degli errori)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.47/AVX-Suite-Windows-2.47.zip",
+                                                           "sha256":  "d52b4b90c593a1b5ae3d8c95ba33e6fed74ea33024b36a73db8ff2b7d02e6ca0",
+                                                           "byte":  8443605
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.47/AVX-Suite-macOS-2.47.zip",
+                                                         "sha256":  "e36d81a6b4ef79a743d6c17d92ae5d9b92251512e929863d68c43ee3397118d1",
+                                                         "byte":  10595693
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.46",
                          "data":  "2026-12-20",
                          "nuovo":  [
