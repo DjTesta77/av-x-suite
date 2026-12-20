@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.49",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Serie TV, «Scarica le locandine mancanti»: le serie già controllate e non cambiate si saltano, senza richieste a TMDb. Si ricontrolla una serie solo se ha nuovi episodi, se le sue locandine sono state tolte, o dopo 30 giorni quando TMDb non ne aveva."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.49/AVX-Suite-Windows-2.49.zip",
+                                                           "sha256":  "1de2026846a12ab1cc83b1c8704f2905d242ee3c8f4064ef412bf76a54718617",
+                                                           "byte":  8446379
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.49/AVX-Suite-macOS-2.49.zip",
+                                                         "sha256":  "12d9e0ef2c2785d0d288dd6eb5a76f134774b53b5bb3d3c4106d650d73431af1",
+                                                         "byte":  10598447
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.48",
                          "data":  "2026-12-21",
                          "nuovo":  [
