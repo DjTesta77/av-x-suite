@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.35",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Libreria, Raccolte: nuova scheda «Generi» accanto a Registi, Saghe, Premi e Liste. Un film compare in tutte le categorie a cui appartiene: Avventura, Azione, Biografici, Cartoon (animazione e anime), Commedia, Cortometraggi (tag Corto o fino a 60 minuti), Distopici, Documentari, Drammatico, Erotico, Famiglia, Fantascienza, Fantastico, Film Tv, Fughe, Guerra, Horror, Mistero, Musicali, Natale, Noir (anche neo-noir), Poliziesco, Rapine, Sentimentale, Spionaggio, Sport, Storico, Supereroi e fumetti, Thriller, Truffe, Western.",
+                                       "I generi vengono dal NFO di TMM (in mancanza da Kodi, Jellyfin o Plex); le categorie che non sono generi di TMDb (rapine, spionaggio, truffe, fughe, distopici, Natale, supereroi, noir) dalle parole chiave che TMM scrive nei tag. Nessuna richiesta a internet. Le raccolte per genere restano in SXS e non vanno in Plex.",
+                                       "La prima volta l\u0027archivio della Libreria si rilegge per intero, per aggiungere le parole chiave; poi torna incrementale."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.35/AVX-Suite-Windows-2.35.zip",
+                                                           "sha256":  "0910fe427d8eac1654b6af4a659635b16b776d068ee9f7ae71583949e796fa34",
+                                                           "byte":  8402844
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.35/AVX-Suite-macOS-2.35.zip",
+                                                         "sha256":  "d6db53836864b093ce48bfb317f8e312b8aeb496a735620c44b9616beeaa2f3b",
+                                                         "byte":  10554687
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.34",
                          "data":  "2026-12-20",
                          "nuovo":  [
