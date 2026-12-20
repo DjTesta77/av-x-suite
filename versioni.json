@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.52",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Duplicati, «Confronta i fotogrammi»: la finestra si apre a tutto schermo (prima mostrava il segno per ridimensionarla, che però non funzionava). I fotogrammi sono in qualità più alta, fino a 1920 punti di larghezza, e non vengono mai ingranditi: una copia a bassa risoluzione si vede per quello che è."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.52/AVX-Suite-Windows-2.52.zip",
+                                                           "sha256":  "01209fcd532fc2c2d45a5143cbf659dfd48dcd073d07ee0d6a4c01c683b7c905",
+                                                           "byte":  8450788
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.52/AVX-Suite-macOS-2.52.zip",
+                                                         "sha256":  "82d6a5308a36f85d7ce758e1b5a50c3d4c923ed1b2a328308d619ad911663e77",
+                                                         "byte":  10602854
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.51",
                          "data":  "2026-12-21",
                          "nuovo":  [
