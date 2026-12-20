@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.40",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Libreria → Raccolte → «Jellyfin, Emby e Kodi…»: le raccolte di SXS (saghe, premi, liste, generi e raccolte tue) vanno anche in Jellyfin ed Emby come raccolte vere, con anteprima prima di applicare. Le raccolte per genere oltre 1500 film si dividono in parti («Drammatico 1», «Drammatico 2»…) e restano esatte; le altre non perdono mai film.",
+                                       "Kodi: un film può stare in un solo «set», quindi le raccolte diventano tag dei film (Film → Tag). I tag che non sono di SXS restano com\u0027erano. Serve Kodi aperto con «Consenti il controllo remoto via HTTP».",
+                                       "Impostazioni (opzioni avanzate): nuovi collegamenti per Emby (indirizzo e chiave API) e Kodi (indirizzo, utente e password), cifrati con la passphrase come gli altri."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.40/AVX-Suite-Windows-2.40.zip",
+                                                           "sha256":  "fcc2a52e779b32818544cbce8f2c55916f9a5928483251147f173f3cb3d601c8",
+                                                           "byte":  8431721
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.40/AVX-Suite-macOS-2.40.zip",
+                                                         "sha256":  "fe98b06efd33bdcaae495fdf6f8901749741909e078f57b3ba52c69af75b4e13",
+                                                         "byte":  10583903
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.39",
                          "data":  "2026-12-20",
                          "nuovo":  [
