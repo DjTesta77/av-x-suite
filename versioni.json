@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.38",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "«Raccolte in Plex…»: tutte le raccolte per genere vanno in Plex. Quelle con più di 1500 film si dividono in parti quasi uguali in ordine alfabetico («Drammatico 1», «Drammatico 2»…, nella descrizione da quale titolo a quale), perché le app di Plex rallentano con raccolte di migliaia di titoli.",
+                                       "Le raccolte per genere in Plex restano esatte: se un film passa a un\u0027altra parte (o non è più del genere) viene tolto da quella vecchia. Le altre raccolte continuano a non perdere mai film."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.38/AVX-Suite-Windows-2.38.zip",
+                                                           "sha256":  "2e02f70d2dd6785295956e9df94cfeda4f699156cda12cdb64f143d22cbe2de3",
+                                                           "byte":  8407577
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.38/AVX-Suite-macOS-2.38.zip",
+                                                         "sha256":  "2a48fc8d2d5e64d4f3eda6ad54709cca0915026851dc029bf5855bee27aaf893",
+                                                         "byte":  10559430
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.37",
                          "data":  "2026-12-20",
                          "nuovo":  [
