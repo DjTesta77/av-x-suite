@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.41",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Risoluzione nei nomi dei file e nelle schede: si calcola dalle righe effettive (altezza, o larghezza riportata a 16:9), con una regola unica per tutta la suite. Un 1024×512 ora è 576p e non più 720p (bastava la larghezza oltre 1000 per dire 720p); 1920×800 resta 1080p, 704×432 è 480p."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.41/AVX-Suite-Windows-2.41.zip",
+                                                           "sha256":  "d2fa7c63624b800ae25d61e08a1e6a57adc210fb7a6b79d7c8b554f120cc52c4",
+                                                           "byte":  8433429
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.41/AVX-Suite-macOS-2.41.zip",
+                                                         "sha256":  "50121e8146b7827cad9dd05b98a0dba8f6598ea465b45082f6c7bb2aaa1913e8",
+                                                         "byte":  10585604
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.40",
                          "data":  "2026-12-20",
                          "nuovo":  [
