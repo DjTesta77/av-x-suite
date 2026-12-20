@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.54",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: tutto quello che vale per i film ora vale anche per gli episodi delle serie. La lettura in sottofondo delle tracce e l\u0027analisi del video comprendono gli episodi doppi; «Analizza tutte le coppie» mette in coda o elimina anche le coppie di episodi; «Elimina tutte le copie che non offrono nulla» lavora anche sugli episodi, con la stessa regola di sicurezza (solo con l\u0027analisi del video completa)."
+                                   ],
+                         "corretto":  [
+                                          "L\u0027archivio delle copie non toglie più i dati degli episodi quando fa pulizia dei file che non esistono più."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.54/AVX-Suite-Windows-2.54.zip",
+                                                           "sha256":  "4612a8c20d0ebcf804632f168f7d10ad84c75cc1bb42d41c2e7d620ac7058fd5",
+                                                           "byte":  8453381
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.54/AVX-Suite-macOS-2.54.zip",
+                                                         "sha256":  "c284baed08bc55fc3b2e1ce02e3b6d66d12d0d249741921775b41a74331206e9",
+                                                         "byte":  10605440
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.53",
                          "data":  "2026-12-21",
                          "nuovo":  [
