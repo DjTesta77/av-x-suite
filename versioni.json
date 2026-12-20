@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.46",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Confronto delle copie (Duplicati, Libreria, Donatore + target): la dimensione totale del file è la prima voce, con verde/rosso e ▲ sulla copia più grande, ▼ sulla più piccola."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.46/AVX-Suite-Windows-2.46.zip",
+                                                           "sha256":  "f3734d8bfe9e4758bc1a63696a4db78f20d6122906d47dcdd94b1f5f169fac6d",
+                                                           "byte":  8442470
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.46/AVX-Suite-macOS-2.46.zip",
+                                                         "sha256":  "4371f864335b9fc060cb71ec713c57c3e84c5733d7076a748b6e2565a0fed895",
+                                                         "byte":  10594580
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.45",
                          "data":  "2026-12-20",
                          "nuovo":  [
