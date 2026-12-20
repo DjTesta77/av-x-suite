@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.39",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Raccolte per genere per chiunque, con qualunque programma: i generi vengono dalla scheda di TMM, poi da Kodi, Jellyfin, Emby o Plex; per i film che non hanno generi, o che non hanno una scheda NFO con le parole chiave, SXS li legge da TMDb (con la chiave TMDb delle impostazioni) una volta sola, in sottofondo quando apri Raccolte → Generi, e li conserva.",
+                                       "Generi riconosciuti anche in spagnolo, francese, tedesco, portoghese e olandese; quelli letti da TMDb valgono in qualunque lingua."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.39/AVX-Suite-Windows-2.39.zip",
+                                                           "sha256":  "e7360af1d00372df0ff7b7627db54178e0c172fdd148bb2e941656a484e67d6f",
+                                                           "byte":  8412004
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.39/AVX-Suite-macOS-2.39.zip",
+                                                         "sha256":  "7168a56fc868c3f91bc34fa00ee53fdf3bf9b7527a396c1ab7e7972e94ac1e93",
+                                                         "byte":  10563816
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.38",
                          "data":  "2026-12-20",
                          "nuovo":  [
