@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.43",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Nomi dei file: una sola regola in tutta la suite. Le rinomine della Libreria (anche «Rinomina i file verificati») usano ora lo stesso calcolo dei file creati da Donatore + target, della transcodifica e di «Rinomina file» nei Duplicati: stessa edizione e fonte (anche dalla scheda di TMM, es. UHD Blu-ray, Director\u0027s Cut), stesso HDR (anche HDR10+), stesse lingue.",
+                                          "Lingue nel nome: prima la rinomina della Libreria contava le tracce e non le lingue (due tracce ITA e una ENG davano «Multi»); ora «Ita-Eng».",
+                                          "Iniziali maiuscole come TMM ovunque: L\u0027Uomo, Spider-Man, sigle intatte (UFO non diventa Ufo); «:» diventa « -» in tutti i nomi.",
+                                          "Audio doppi nella stessa lingua (motore di sincronizzazione): se una delle due versioni dello stesso doppiaggio è sotto il minimo di bitrate per canale e l\u0027altra no, restano entrambe, come già nella scelta delle tracce."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.43/AVX-Suite-Windows-2.43.zip",
+                                                           "sha256":  "62caa9c0f76d1c0094f1fa70e5473b69a7836388710b7b1c48bdfd2d72153bf4",
+                                                           "byte":  8438110
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.43/AVX-Suite-macOS-2.43.zip",
+                                                         "sha256":  "3d9c65644c4746ee1390b2dccccc896771117630c6da711564b32e76828163d3",
+                                                         "byte":  10590197
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.42",
                          "data":  "2026-12-20",
                          "nuovo":  [
