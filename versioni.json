@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.36",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Donatore + target: Preparazione, In lavorazione e Lavorate ci sono sempre, anche quando lavori una coppia sola. La coppia avviata a mano compare in «In lavorazione» («in corso su questo schermo») e poi in «Lavorate», con «Elimina dalla coda e l\u0027originale» o, se va controllata, «Apri per la revisione»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.36/AVX-Suite-Windows-2.36.zip",
+                                                           "sha256":  "94a7bdbecb995a75ffbc314fb0e61ce4abf273ca5a3c008c059e7790596fe9e1",
+                                                           "byte":  8404836
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.36/AVX-Suite-macOS-2.36.zip",
+                                                         "sha256":  "add79224ab3ea50b66069692e3848e40fefc328a2ab63fcb5a4964371cf6d0f3",
+                                                         "byte":  10556670
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.35",
                          "data":  "2026-12-20",
                          "nuovo":  [
