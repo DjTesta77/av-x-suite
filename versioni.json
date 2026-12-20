@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.53",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati → Serie TV: ogni episodio doppio si confronta come i film. In cima la serie con gli episodi doppi divisi per stagione; un clic su un episodio mostra le schede delle sue copie con TARGET, DONATORE e NULLA DA OFFRIRE, tracce audio e sottotitoli, analisi del video, confronto dei fotogrammi, coda e Cestino."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.53/AVX-Suite-Windows-2.53.zip",
+                                                           "sha256":  "a66a1d2d15e8160c71c8341f65f39c0b72887c9187085f2c7465855ddd9bd608",
+                                                           "byte":  8452271
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.53/AVX-Suite-macOS-2.53.zip",
+                                                         "sha256":  "432307074fae1e719660317f47b5fa0eb7adfcd42a0c23739bd106c3a8371fc0",
+                                                         "byte":  10604336
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.52",
                          "data":  "2026-12-21",
                          "nuovo":  [
