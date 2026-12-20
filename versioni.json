@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.44",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Duplicati: «Sospendi la lettura» / «Riprendi la lettura» accanto all\u0027avanzamento dell\u0027archivio delle tracce e dell\u0027analisi del video (la scelta resta anche alla prossima apertura)."
+                                   ],
+                         "corretto":  [
+                                          "Aggiornamento bloccato su «Attendo la fine dei lavori in corso»: la lettura in sottofondo dei Duplicati avviava una copia dopo l\u0027altra e l\u0027app non risultava mai libera. Ora, appena parte un aggiornamento, la lettura in sottofondo e la coda Donatore + target non avviano più nulla di nuovo: finito il lavoro in corso, l\u0027app si chiude e si riapre aggiornata, poi tutto riprende da dove era."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.44/AVX-Suite-Windows-2.44.zip",
+                                                           "sha256":  "862d368d80ad3dd9e8df8a5e049460907af0a5983849bf00bb673d9acca74bd3",
+                                                           "byte":  8440441
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.44/AVX-Suite-macOS-2.44.zip",
+                                                         "sha256":  "afb99dc5e31308d678dce39ed8c03a371fc407b111495fe91394b84714b47032",
+                                                         "byte":  10592513
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.43",
                          "data":  "2026-12-20",
                          "nuovo":  [
