@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.34",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "Analisi della qualità del video: una ventina di brevi spezzoni, negli stessi punti del film per tutte le copie, misurano dettaglio, nitidezza, blocchi di compressione, righe da interlacciato, bande nere incise e video ingranditi da una risoluzione più bassa. Quando l\u0027esito è netto prevale su risoluzione, codec e bitrate nella scelta del target; se i segnali si contraddicono la coppia non viene lavorata in automatico e «Confronta i fotogrammi» mostra le copie affiancate negli stessi istanti.",
+                                       "Duplicati: «Analizza la qualità del video» per ogni film e righe ◆ con i risultati nelle schede delle copie. «Analizza tutte le coppie» fa l\u0027analisi prima di decidere cosa eliminare o mettere in coda.",
+                                       "Archivio delle copie: SXS legge da solo in secondo piano le tracce di tutte le copie dei Duplicati, poi ne analizza il video, e conserva tutto nella cartella dati (archivio-copie). Scorrere i titoli e analizzare le coppie diventa immediato; si rilegge solo un file cambiato. Si ferma mentre la coda, l\u0027analisi o il mux lavorano."
+                                   ],
+                         "corretto":  [
+                                          "Audio copiato senza ricodifica a tratti: le giunzioni fra un tratto e l\u0027altro si chiudono sempre (prima alcune restavano aperte di pochi millisecondi e lo scarto si sommava lungo il film, fino a 30 ms in 13 Tzameti).",
+                                          "Verifica del sincronismo: con scarto massimo entro 40 ms e andamento graduale il file viene creato ma la coppia va in «Da rivedere», in rosso, con lo scarto indicato: va ascoltato prima di eliminare gli originali. Oltre, o con salti, il file non viene scritto come prima.",
+                                          "Libreria: un file spostato o eliminato non dà più errore; l\u0027archivio si aggiorna da solo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.34/AVX-Suite-Windows-2.34.zip",
+                                                           "sha256":  "5c7d503e0f8e814cab1cba546403c50de3d70769ff4c6f7cb6362ffe8447ae26",
+                                                           "byte":  8393558
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.34/AVX-Suite-macOS-2.34.zip",
+                                                         "sha256":  "4bb48288473cbcaaab22fa527e2704678d3dc0d5ccf313f80fe125d480a26c16",
+                                                         "byte":  10545456
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.33",
                          "data":  "2026-12-19",
                          "nuovo":  [
