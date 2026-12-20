@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.37",
+                         "data":  "2026-12-20",
+                         "nuovo":  [
+                                       "«Raccolte in Plex…» crea anche le raccolte per genere fino a 1500 film (Rapine, Spionaggio, Natale, Noir, Mistero, Fantascienza…). Quelle più grandi (Drammatico, Commedia, Thriller, Sentimentale, Poliziesco, Azione, Avventura, Horror) restano solo in SXS: in Plex rallenterebbero molto le app e Plex ha già il filtro per genere."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.37/AVX-Suite-Windows-2.37.zip",
+                                                           "sha256":  "f953a420053a0c7333f50b532b832f1586d790dcb12765caa5c67e7aee8ae688",
+                                                           "byte":  8405761
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.37/AVX-Suite-macOS-2.37.zip",
+                                                         "sha256":  "54e6f24ab8541e2e2b8d70c76106474daad2df81b9b3f92df3af7e7a2e8c7618",
+                                                         "byte":  10557600
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.36",
                          "data":  "2026-12-20",
                          "nuovo":  [
