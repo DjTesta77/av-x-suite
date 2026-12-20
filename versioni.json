@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.51",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Duplicati, «Elimina tutte le copie che non offrono nulla»: elimina solo le copie confrontate col target con l\u0027analisi del video completa (stessi punti del film misurati in tutte e due, nessun errore, nessun segnale contrastante). I film ancora da analizzare non si toccano, e alla fine sai quante copie sono state lasciate e perché."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.51/AVX-Suite-Windows-2.51.zip",
+                                                           "sha256":  "2b9fb98d4e7d72e4e5e2158ca3daee40a8821e6477dde995c9f2ccadad481535",
+                                                           "byte":  8450020
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.51/AVX-Suite-macOS-2.51.zip",
+                                                         "sha256":  "3055d30dc09fe4f1c34b509e36bed77b79433ae422d92fdae98c6e0d76efea5f",
+                                                         "byte":  10602092
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.50",
                          "data":  "2026-12-21",
                          "nuovo":  [
