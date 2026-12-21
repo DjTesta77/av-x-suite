@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.69",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "ffmpeg per tutti (Windows): all\u0027avvio la Suite controlla che ffmpeg abbia il decodificatore AV1 veloce (dav1d). Se manca, scarica ffmpeg n9.1 pubblicato insieme alla Suite, ne verifica l\u0027impronta SHA-256 e lo installa in SXS, AudioX Ultra e SubX Ultra; lo stato si vede in basso nella finestra. Con dav1d i file AV1 si leggono circa 6 volte più in fretta.",
+                                       "Duplicati: mentre l\u0027archivio si prepara si legge cosa sta facendo (elenco degli episodi doppi, controllo delle copie già lette, dischi che si rimettono in moto) invece di «0 di 0»; durante l\u0027analisi del video compaiono il titolo e il passaggio in corso (allineamento delle copie, misura, aggiunta dell\u0027indice)."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.69/AVX-Suite-Windows-2.69.zip",
+                                                           "sha256":  "4eed74c5e44d3193c68528bfd15f2c74a729b04360f22be3262a47347c809eb6",
+                                                           "byte":  8523882
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.69/AVX-Suite-macOS-2.69.zip",
+                                                         "sha256":  "b6a326fea2efe51e0f9dddf67eabf87515e4a7c6cbf28597974b8751867af502",
+                                                         "byte":  10676607
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.68",
                          "data":  "2026-12-21",
                          "nuovo":  [
