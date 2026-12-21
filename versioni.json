@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.56",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: «Edizione» su ogni copia (Cinematografica, Censurata, Unrated, Integrale, Estesa, Director\u0027s Cut, Fan edit, Versione soft, Versione hard, Ridotta, Montaggio diverso). Ogni copia si confronta solo con quelle della stessa edizione: target, donatori ed eliminazioni restano sempre dentro l\u0027edizione.",
+                                       "Versioni diverse, indagine automatica solo quando la durata non torna: prima il nome del file (Unrated, Extended, Director\u0027s Cut, Fan edit, {edition-…} di Plex…), poi il confronto delle scene col motore di SyncX. La copia a cui mancano scene diventa «Ridotta», con l\u0027elenco dei minutaggi mancanti; nel dubbio nessuna etichetta. Si fa in sottofondo dopo l\u0027analisi del video, oppure col pulsante «Indaga sulle versioni». Collegamenti di ricerca a Movie-Censorship, dvdcompare e IMDb."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.56/AVX-Suite-Windows-2.56.zip",
+                                                           "sha256":  "2c5b8906f10e307d2c8054b3c239feab3c8fed904be669b66808526c7779a4a3",
+                                                           "byte":  8467536
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.56/AVX-Suite-macOS-2.56.zip",
+                                                         "sha256":  "25d434142f1aafc3c8aafb67dd9b4bace9944b07d0023efa42f86a7c58109907",
+                                                         "byte":  10619570
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.55",
                          "data":  "2026-12-21",
                          "nuovo":  [
