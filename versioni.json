@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.65",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video: un file senza indice per la ricerca (MKV senza «Cues») si riconosce in un secondo e si salta, invece di bloccare l\u0027analisi per molti minuti decodificando il film da capo a ogni punto. La copia resta senza giudizio sul video (nessuna scelta automatica né eliminazione) e la scheda dice che si risolve riscrivendo il file con «Pulisci MKV».",
+                                          "Duplicati: nel menu dell\u0027edizione «uguale alle altre» al posto di «stessa delle altre»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.65/AVX-Suite-Windows-2.65.zip",
+                                                           "sha256":  "b4a8100e22adbdff59c274fa23363ea3ff0587488b15a298a0cb41966dd50821",
+                                                           "byte":  8504405
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.65/AVX-Suite-macOS-2.65.zip",
+                                                         "sha256":  "964d793153c6f53b6b2981e0094ee27ee99a287e29d33b316cbadf3289d7f900",
+                                                         "byte":  10656503
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.64",
                          "data":  "2026-12-21",
                          "nuovo":  [
