@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.81",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Richiesta di licenza: sotto il nome anche il nickname o soprannome (facoltativo), per riconoscere subito chi scrive."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.81/AVX-Suite-Windows-2.81.zip",
+                                                           "sha256":  "436debfccb0c62fc26e66cc663bfc1a6401e9be6d44a6ff6b8af4221b3bdfbe8",
+                                                           "byte":  8596762
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.81/AVX-Suite-macOS-2.81.zip",
+                                                         "sha256":  "e753271b706c65095a3dd082881062cd556c4df1c7ddf8b13a03d951fbf1398e",
+                                                         "byte":  10750288
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.80",
                          "data":  "2026-12-21",
                          "nuovo":  [
