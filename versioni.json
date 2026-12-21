@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.87",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video, copie di risoluzione diversa: un 720p poteva risultare «con più dettaglio» di un 1080p con il triplo del bitrate, solo perché rimpicciolendo il video le fasce medie vengono accentuate. Ora quel vantaggio non conta: vince la copia a risoluzione più alta, salvo quando il divario è così grande da far pensare a un video ingrandito (e allora la coppia resta da decidere con te).",
+                                          "Una copia a risoluzione più bassa non diventa mai target da sola al posto di una a risoluzione più alta, qualunque sia il motivo (dettaglio, grana, contrasto): se l\u0027analisi la preferisce, la coppia resta da decidere con te.",
+                                          "Dolby Vision senza base HDR10: il video non veniva riconosciuto come HDR dall\u0027analisi e poteva risultare «con il contrasto aumentato» rispetto a una copia SDR.",
+                                          "Nel confronto delle copie la riga «Risoluzione reale» si chiama «Dettaglio fine fino a»: su film vecchi o morbidi può fermarsi sotto la risoluzione del file senza che il video sia ingrandito, e ora la spiegazione lo dice."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.87/AVX-Suite-Windows-2.87.zip",
+                                                           "sha256":  "418f3c482ab56d0f135389129e37eb548436dfd9e6d9e731b23c46e00de48551",
+                                                           "byte":  8666631
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.87/AVX-Suite-macOS-2.87.zip",
+                                                         "sha256":  "d52b74b9ed021ba89e6bbc7c544ba835517949cca0e8a924aaf3235088b491e0",
+                                                         "byte":  10800617
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.86",
                          "data":  "2026-12-21",
                          "nuovo":  [
