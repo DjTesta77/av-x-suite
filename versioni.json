@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.71",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Libreria: come in TinyMediaManager ogni film ha tre titoli, italiano, originale e inglese. Il titolo inglese si legge dalla scheda NFO (\u003cenglish_title\u003e di TMM 5.2 e successivi) e, se manca, da TMDb in sottofondo una sola volta. La prima volta «Aggiorna archivio» rilegge tutte le schede.",
+                                       "Ricerca: in Film, Serie TV, Raccolte e nei film di un regista si trova un film con uno qualunque dei tre titoli; in Registi e Raccolte si trova il regista o la raccolta anche dal titolo di un suo film (es. «reserv» trova Quentin Tarantino).",
+                                       "Film mancanti di un regista: se un film mancante ha lo stesso titolo di uno che hai, la scheda lo dice (es. il cortometraggio «Reservoir Dogs» del 1991 non è «Le Iene» del 1992)."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.71/AVX-Suite-Windows-2.71.zip",
+                                                           "sha256":  "bc71dff748a8e2f13a2eb65d564473880b9b1c6a75871fdbcb117c28baf5ea5b",
+                                                           "byte":  8530149
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.71/AVX-Suite-macOS-2.71.zip",
+                                                         "sha256":  "76d1d803a9dcfe38381fdbcfeaf8356fa460dd3239159a8404682a34b256fb76",
+                                                         "byte":  10682880
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.70",
                          "data":  "2026-12-21",
                          "nuovo":  [
