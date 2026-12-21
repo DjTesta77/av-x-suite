@@ -32,19 +32,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.82/AVX-Suite-Windows-2.82.zip",
-                                                           "sha256":  "38e84467040437d0379110281785a6dbf4c365012f2d9a4071394215eff0396d",
-                                                           "byte":  8597012
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.82/AVX-Suite-macOS-2.82.zip",
-                                                         "sha256":  "9986682518c17453e7f62c2a08e512aec86adb8b448ab108e6ed643245cbd260",
-                                                         "byte":  10750537
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.81",
@@ -54,19 +42,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.81/AVX-Suite-Windows-2.81.zip",
-                                                           "sha256":  "436debfccb0c62fc26e66cc663bfc1a6401e9be6d44a6ff6b8af4221b3bdfbe8",
-                                                           "byte":  8596762
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.81/AVX-Suite-macOS-2.81.zip",
-                                                         "sha256":  "e753271b706c65095a3dd082881062cd556c4df1c7ddf8b13a03d951fbf1398e",
-                                                         "byte":  10750288
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.80",
@@ -76,19 +52,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.80/AVX-Suite-Windows-2.80.zip",
-                                                           "sha256":  "9ef1a66b65945c3344af68d4cbd370ce0851cb662e6c18fc4d702738923d5ce3",
-                                                           "byte":  8596404
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.80/AVX-Suite-macOS-2.80.zip",
-                                                         "sha256":  "790e2680e557a77ed75da49bc5f4ae446b1465657bb05c68e98992801d07ef20",
-                                                         "byte":  10749928
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.79",
@@ -98,19 +62,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.79/AVX-Suite-Windows-2.79.zip",
-                                                           "sha256":  "19c01f63a4f91ed734f2400cf08af6007d0a5953066e34c6744d7b04275be35f",
-                                                           "byte":  8593365
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.79/AVX-Suite-macOS-2.79.zip",
-                                                         "sha256":  "4169cce5cd5f6a12113692ad2a887fb1ec105d892f6661864de654ddb752da60",
-                                                         "byte":  10746865
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.78",
@@ -120,19 +72,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.78/AVX-Suite-Windows-2.78.zip",
-                                                           "sha256":  "d4421d41362eacd97a7bdad1bba4002a547270bce44060334320378908feb402",
-                                                           "byte":  8592149
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.78/AVX-Suite-macOS-2.78.zip",
-                                                         "sha256":  "af0e82318ac52c4f7bd183b5ef13a2484be842ec9ecce0c053a252a1db9a89fb",
-                                                         "byte":  10745662
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.77",
@@ -142,19 +82,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.77/AVX-Suite-Windows-2.77.zip",
-                                                           "sha256":  "c6025c549b0bcf41c3238f4dbb763cd392f88130ab1beb9f801bf64bd9d13df3",
-                                                           "byte":  8590120
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.77/AVX-Suite-macOS-2.77.zip",
-                                                         "sha256":  "013f2b3f87c6ff550483b2e72defdae31e8c1ba7f5c7f7e55553929dad8c958d",
-                                                         "byte":  10743628
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.76",
@@ -164,19 +92,7 @@
                                    ],
                          "corretto":  [
                                           "Nell\u0027avviso «Ignora» è diventato «Più tardi»: l\u0027avviso torna alla prossima apertura dell\u0027app, nessun file viene escluso per sempre."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.76/AVX-Suite-Windows-2.76.zip",
-                                                           "sha256":  "848c786b334d2178fa4b3d04a518bec5a74a8f7f903aa9ad17f4c6a0bfb413d4",
-                                                           "byte":  8569228
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.76/AVX-Suite-macOS-2.76.zip",
-                                                         "sha256":  "a180cc74bb39afbc444bea0397283b11067ba44600556f53f862993156bf14c9",
-                                                         "byte":  10722093
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.75",
@@ -186,19 +102,7 @@
                                    ],
                          "corretto":  [
                                           "Donatore + target: il logo di SyncX Studio torna sotto la coda e resta visibile finché la coda è vuota (prima spariva appena compariva il pannello della coda)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.75/AVX-Suite-Windows-2.75.zip",
-                                                           "sha256":  "426f314c898486bda6ef487eb5587bc527dcc8c2454c3a971cc045301397deb8",
-                                                           "byte":  8566006
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.75/AVX-Suite-macOS-2.75.zip",
-                                                         "sha256":  "e2c9f7d66b1056de42e60292117c36567e436ac4c460399489cd18fa921a0666",
-                                                         "byte":  10718886
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.74",
@@ -209,19 +113,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.74/AVX-Suite-Windows-2.74.zip",
-                                                           "sha256":  "837b225e4ff9eadf17ecb59cad5c442c210634e456f27f82285c1060ef2f950c",
-                                                           "byte":  8565488
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.74/AVX-Suite-macOS-2.74.zip",
-                                                         "sha256":  "c4faba23000d24b7dc6211ce0d4fa150948c712f462a4279d15cc0c297632472",
-                                                         "byte":  10718364
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.73",
@@ -233,19 +125,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.73/AVX-Suite-Windows-2.73.zip",
-                                                           "sha256":  "148a146a34d23b13495d0a4da39907d06773eb357e2cc9f3108b98531a2fa824",
-                                                           "byte":  8549763
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.73/AVX-Suite-macOS-2.73.zip",
-                                                         "sha256":  "83a7bf5f9d550806b89607433ec03c84bf361756e6c981bc9947f7e355f4585e",
-                                                         "byte":  10702485
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.72",
@@ -256,19 +136,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.72/AVX-Suite-Windows-2.72.zip",
-                                                           "sha256":  "2bee155130b661814fa89ba00e8e79f948e78c8419e8107e8a56f7e9f4fb287e",
-                                                           "byte":  8532597
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.72/AVX-Suite-macOS-2.72.zip",
-                                                         "sha256":  "68f7b6fc6c5e67b6c24751b5e0412327c4086334082e390191795d624b973017",
-                                                         "byte":  10685340
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.71",
@@ -280,19 +148,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.71/AVX-Suite-Windows-2.71.zip",
-                                                           "sha256":  "bc71dff748a8e2f13a2eb65d564473880b9b1c6a75871fdbcb117c28baf5ea5b",
-                                                           "byte":  8530149
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.71/AVX-Suite-macOS-2.71.zip",
-                                                         "sha256":  "76d1d803a9dcfe38381fdbcfeaf8356fa460dd3239159a8404682a34b256fb76",
-                                                         "byte":  10682880
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.70",
@@ -304,19 +160,7 @@
                                           "Registi: se il film usato per trovare il regista non è più su TMDb, la filmografia si legge dall\u0027ID del regista nella scheda NFO o dagli altri suoi film, invece di fallire.",
                                           "I contatori di avanzamento (registi, generi, raccolte) non hanno più i puntini finali, che facevano sembrare «3» un «30» o un «300».",
                                           "Aggiornamenti: la finestra si apre con le novità in cima."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.70/AVX-Suite-Windows-2.70.zip",
-                                                           "sha256":  "778a9914d0f867cbdc989767ed719d9c67f2e058ba25aa206c957196eb88d227",
-                                                           "byte":  8525645
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.70/AVX-Suite-macOS-2.70.zip",
-                                                         "sha256":  "4c0f043428b7cfe497dd20a92d28db432d3b72a102397077c7d681ec8ae875e0",
-                                                         "byte":  10678401
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.69",
@@ -327,19 +171,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.69/AVX-Suite-Windows-2.69.zip",
-                                                           "sha256":  "4eed74c5e44d3193c68528bfd15f2c74a729b04360f22be3262a47347c809eb6",
-                                                           "byte":  8523882
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.69/AVX-Suite-macOS-2.69.zip",
-                                                         "sha256":  "b6a326fea2efe51e0f9dddf67eabf87515e4a7c6cbf28597974b8751867af502",
-                                                         "byte":  10676607
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.68",
@@ -350,19 +182,7 @@
                          "corretto":  [
                                           "Libreria, «Aggiorna archivio»: risolto l\u0027errore «Archivio non creato: impossibile aggiungere il tipo» della 2.64 (una riga non accettata dal compilatore di Windows PowerShell). Controllato con lo stesso compilatore di Windows.",
                                           "Analisi del video: niente più lunghe attese su copie di edizioni diverse (es. Director\u0027s Cut contro versione cinematografica): l\u0027allineamento veloce prova tutte le tracce audio della copia, e quando le edizioni sono diverse non si lancia più il confronto completo di SyncX (minuti) solo per l\u0027analisi. Una copia non allineata resta senza giudizio solo lei, le altre del titolo no."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.68/AVX-Suite-Windows-2.68.zip",
-                                                           "sha256":  "70a083a149ff1b98ec5e9ef63e1057d93708d528e756f283e470760a50edc58b",
-                                                           "byte":  8511294
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.68/AVX-Suite-macOS-2.68.zip",
-                                                         "sha256":  "f79000a8edd4b8b79a49675e53b6d134d397dd2eccbe1f26806930dce0f6e2df",
-                                                         "byte":  10663400
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.67",
@@ -372,19 +192,7 @@
                                    ],
                          "corretto":  [
                                           "Impostazioni: dopo lo sblocco con la passphrase la selezione passa su «Chiudi», così un secondo Invio chiude la finestra."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.67/AVX-Suite-Windows-2.67.zip",
-                                                           "sha256":  "f1caa8e745e02caf5f2168fcb192413cc39fe43d507d77c26f893202ea3c22dc",
-                                                           "byte":  8509650
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.67/AVX-Suite-macOS-2.67.zip",
-                                                         "sha256":  "2f38b79f9f686a748cd5be4e1049f215101e378f0ced2408c121b8d48e5c7918",
-                                                         "byte":  10661759
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.66",
@@ -395,19 +203,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.66/AVX-Suite-Windows-2.66.zip",
-                                                           "sha256":  "ee037b3c8fe204b5b4daea8378c732a9a2691a32918c083e4d4e194633f1282f",
-                                                           "byte":  8509446
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.66/AVX-Suite-macOS-2.66.zip",
-                                                         "sha256":  "d086d0cbe4071f91d86eaaa7615b7c6902b54551a3d0d362a6a174242f98bf5f",
-                                                         "byte":  10661558
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.65",
@@ -418,19 +214,7 @@
                          "corretto":  [
                                           "Analisi del video: un file senza indice per la ricerca (MKV senza «Cues») si riconosce in un secondo e si salta, invece di bloccare l\u0027analisi per molti minuti decodificando il film da capo a ogni punto. La copia resta senza giudizio sul video (nessuna scelta automatica né eliminazione) e la scheda dice che si risolve riscrivendo il file con «Pulisci MKV».",
                                           "Duplicati: nel menu dell\u0027edizione «uguale alle altre» al posto di «stessa delle altre»."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.65/AVX-Suite-Windows-2.65.zip",
-                                                           "sha256":  "b4a8100e22adbdff59c274fa23363ea3ff0587488b15a298a0cb41966dd50821",
-                                                           "byte":  8504405
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.65/AVX-Suite-macOS-2.65.zip",
-                                                         "sha256":  "964d793153c6f53b6b2981e0094ee27ee99a287e29d33b316cbadf3289d7f900",
-                                                         "byte":  10656503
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.64",
@@ -442,19 +226,7 @@
                                           "Analisi delle coppie: quando donatore e target stanno su dischi diversi, l\u0027audio dei due si legge insieme invece che uno dopo l\u0027altro (sullo stesso disco resta una lettura alla volta, per non rallentare i dischi meccanici).",
                                           "Scansione della Libreria: le cartelle di dischi diversi si leggono insieme.",
                                           "SubPolyLab: riconoscimento del testo dei sottotitoli in immagine (PGS, VobSub) fino a 6 lavori insieme invece di 4, sui computer con molti processori."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.64/AVX-Suite-Windows-2.64.zip",
-                                                           "sha256":  "3b35d756b5d4ab8c9982b52272371595dafb5befede064fa88ee6c745beb76ae",
-                                                           "byte":  8502381
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.64/AVX-Suite-macOS-2.64.zip",
-                                                         "sha256":  "5c0d67ad5b02eabf38d49a555285e0f0c8f9fefb7b6ca184fb8966be5457a01a",
-                                                         "byte":  10654490
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.63",
@@ -467,19 +239,7 @@
                                           "Lettura delle tracce dei Duplicati: 12 copie per ogni avvio del motore invece di una (in prova da 2,8 a 0,55 secondi per copia).",
                                           "Il motore in C# si compila una volta sola e resta pronto per tutti i lavori (coppie, mux, verifiche, pulizia, estrazione): ogni avvio risparmia la compilazione.",
                                           "Finestra di SXS: i lavori in sottofondo non rallentano più quando la finestra è coperta, ridotta a icona o lo schermo è spento (di notte)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.63/AVX-Suite-Windows-2.63.zip",
-                                                           "sha256":  "d900996ad08fe525f49ff542c90451f7a44c31e769ea6d59a3ceac47d628cfad",
-                                                           "byte":  8499991
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.63/AVX-Suite-macOS-2.63.zip",
-                                                         "sha256":  "255f0a9f4de0082c09384df2f784b49fe34c91b07ff917c2a6aa5c73401290bf",
-                                                         "byte":  10652096
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.62",
@@ -490,19 +250,7 @@
                          "corretto":  [
                                           "Aggiornamento: non aspetta più le letture in sottofondo dei Duplicati (tracce, bitrate, mappa delle scene). Sono solo letture: si interrompono e ripartono da dove erano dopo il riavvio. Mux, analisi delle coppie e coda continuano a essere attesi.",
                                           "Più veloce: lettura delle tracce dei Duplicati fino a 4 copie insieme; analisi del video fino a 6 spezzoni insieme sui computer con molti processori; quando il bitrate va misurato leggendo tutto il file, nella stessa lettura si contano anche le battute dei sottotitoli (prima erano due letture)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.62/AVX-Suite-Windows-2.62.zip",
-                                                           "sha256":  "d705e28ac822ef7d6b202d8c8c01c2761335b06b9a2d4608cb269c8f3568db3e",
-                                                           "byte":  8489351
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.62/AVX-Suite-macOS-2.62.zip",
-                                                         "sha256":  "27f5feccbb5d901869bc12640df6ce0bc6410948713d126286bbd51ba89dfb5e",
-                                                         "byte":  10641434
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.61",
@@ -513,19 +261,7 @@
                          "corretto":  [
                                           "Analisi del video più veloce: gli spezzoni di ogni copia si misurano in parallelo (da 2 a 4 insieme, secondo i processori). Prova su due copie Full HD con 2 processori: da 64 a 37 secondi; con più processori il guadagno è maggiore.",
                                           "In sottofondo si analizzano prima i titoli con le copie sugli stessi tempi, poi quelli da allineare col motore di SyncX (più lenti)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.61/AVX-Suite-Windows-2.61.zip",
-                                                           "sha256":  "d8a79645e30125c04495d3cb13380307f88132ed9e059751096e19448ac6ab7b",
-                                                           "byte":  8486335
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.61/AVX-Suite-macOS-2.61.zip",
-                                                         "sha256":  "7cf009b8e4b9cd2633db6ff0af58c8d9b63f33f7288119c3fe662a8a0e8f0656",
-                                                         "byte":  10638431
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.60",
@@ -535,19 +271,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.60/AVX-Suite-Windows-2.60.zip",
-                                                           "sha256":  "362682cebb846be66190ccec495178344e68b1878fdcec65c6bc2a2eafb4e3c9",
-                                                           "byte":  8485154
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.60/AVX-Suite-macOS-2.60.zip",
-                                                         "sha256":  "c7fb72842421183b83a8ef14b8dc919756bf55ff42321c1b8025fc2adef68ffe",
-                                                         "byte":  10637258
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.59",
@@ -558,19 +282,7 @@
                                    ],
                          "corretto":  [
                                           "Lo stesso sottotitolo (es. italiano forzato) non viene più proposto da due donatori: lo dà solo il migliore. I capitoli contano come qualcosa da dare quando il target non ne ha."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.59/AVX-Suite-Windows-2.59.zip",
-                                                           "sha256":  "b733a5008a57a62f428ef281fd9ad4e91b2b799d86f3ba8cb38b64d33e57019c",
-                                                           "byte":  8482315
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.59/AVX-Suite-macOS-2.59.zip",
-                                                         "sha256":  "03823337fb73262e908686f74273cdcf12a9b6750cfb040b0b64ad56c01909cb",
-                                                         "byte":  10634411
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.58",
@@ -581,19 +293,7 @@
                          "corretto":  [
                                           "Analisi del video e confronto dei fotogrammi: con copie dai tempi diversi (25 contro 23,976 fps, loghi iniziali diversi, scene in più o in meno) prima si misuravano gli stessi secondi, cioè scene diverse. Ora gli istanti si traducono con la mappa del motore di SyncX: si misurano e si mostrano gli stessi fotogrammi in tutte le copie, e i punti che cadono in una scena assente in una copia si saltano. Se la mappa non si trova, l\u0027analisi non decide nulla e restano i numeri.",
                                           "Le analisi già fatte su copie con tempi diversi vengono rifatte da sole in sottofondo; quelle su copie con gli stessi tempi restano valide."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.58/AVX-Suite-Windows-2.58.zip",
-                                                           "sha256":  "3af239568a9d757c827e03f24f2ecc3d69e9c70646e5e90bb168158e2f1696f3",
-                                                           "byte":  8475896
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.58/AVX-Suite-macOS-2.58.zip",
-                                                         "sha256":  "3efe86cf1ca0afc66690d394b9a56685be43e8235cbfa662918542cab04cc939",
-                                                         "byte":  10628012
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.57",
@@ -604,19 +304,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.57/AVX-Suite-Windows-2.57.zip",
-                                                           "sha256":  "9fee4eb8e8de56fd56ef0743c10818a288cd114bbde62771ea0f0d3701c13641",
-                                                           "byte":  8470097
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.57/AVX-Suite-macOS-2.57.zip",
-                                                         "sha256":  "45fa1efdc5861be3642d7f0ac98a471045ce235d41a9fb1e92898d1fbb6c050a",
-                                                         "byte":  10622138
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.56",
@@ -627,19 +315,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.56/AVX-Suite-Windows-2.56.zip",
-                                                           "sha256":  "2c5b8906f10e307d2c8054b3c239feab3c8fed904be669b66808526c7779a4a3",
-                                                           "byte":  8467536
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.56/AVX-Suite-macOS-2.56.zip",
-                                                         "sha256":  "25d434142f1aafc3c8aafb67dd9b4bace9944b07d0023efa42f86a7c58109907",
-                                                         "byte":  10619570
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.55",
@@ -649,19 +325,7 @@
                                    ],
                          "corretto":  [
                                           "Versioni diverse riconosciute da sole: se la durata non torna nemmeno contando gli FPS (25 contro 23,976), la copia è segnata «ALTRA VERSIONE DEL FILM», non si abbina, non va in coda e non si elimina in automatico. Avviso anche in Libreria e nella coppia donatore/target."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.55/AVX-Suite-Windows-2.55.zip",
-                                                           "sha256":  "2e353f95254828f35309b8edfaf546491a7b3bdbbb1e612dad69015909883574",
-                                                           "byte":  8457838
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.55/AVX-Suite-macOS-2.55.zip",
-                                                         "sha256":  "a8c3e0df4b364e8c6d8279d2976ccaaae373a0bb2d158c16d1f4bd2dde951780",
-                                                         "byte":  10609943
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.54",
@@ -671,19 +335,7 @@
                                    ],
                          "corretto":  [
                                           "L\u0027archivio delle copie non toglie più i dati degli episodi quando fa pulizia dei file che non esistono più."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.54/AVX-Suite-Windows-2.54.zip",
-                                                           "sha256":  "4612a8c20d0ebcf804632f168f7d10ad84c75cc1bb42d41c2e7d620ac7058fd5",
-                                                           "byte":  8453381
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.54/AVX-Suite-macOS-2.54.zip",
-                                                         "sha256":  "c284baed08bc55fc3b2e1ce02e3b6d66d12d0d249741921775b41a74331206e9",
-                                                         "byte":  10605440
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.53",
@@ -693,19 +345,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.53/AVX-Suite-Windows-2.53.zip",
-                                                           "sha256":  "a66a1d2d15e8160c71c8341f65f39c0b72887c9187085f2c7465855ddd9bd608",
-                                                           "byte":  8452271
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.53/AVX-Suite-macOS-2.53.zip",
-                                                         "sha256":  "432307074fae1e719660317f47b5fa0eb7adfcd42a0c23739bd106c3a8371fc0",
-                                                         "byte":  10604336
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.52",
@@ -715,19 +355,7 @@
                                    ],
                          "corretto":  [
                                           "Duplicati, «Confronta i fotogrammi»: la finestra si apre a tutto schermo (prima mostrava il segno per ridimensionarla, che però non funzionava). I fotogrammi sono in qualità più alta, fino a 1920 punti di larghezza, e non vengono mai ingranditi: una copia a bassa risoluzione si vede per quello che è."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.52/AVX-Suite-Windows-2.52.zip",
-                                                           "sha256":  "01209fcd532fc2c2d45a5143cbf659dfd48dcd073d07ee0d6a4c01c683b7c905",
-                                                           "byte":  8450788
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.52/AVX-Suite-macOS-2.52.zip",
-                                                         "sha256":  "82d6a5308a36f85d7ce758e1b5a50c3d4c923ed1b2a328308d619ad911663e77",
-                                                         "byte":  10602854
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.51",
@@ -737,19 +365,7 @@
                                    ],
                          "corretto":  [
                                           "Duplicati, «Elimina tutte le copie che non offrono nulla»: elimina solo le copie confrontate col target con l\u0027analisi del video completa (stessi punti del film misurati in tutte e due, nessun errore, nessun segnale contrastante). I film ancora da analizzare non si toccano, e alla fine sai quante copie sono state lasciate e perché."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.51/AVX-Suite-Windows-2.51.zip",
-                                                           "sha256":  "2b9fb98d4e7d72e4e5e2158ca3daee40a8821e6477dde995c9f2ccadad481535",
-                                                           "byte":  8450020
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.51/AVX-Suite-macOS-2.51.zip",
-                                                         "sha256":  "3055d30dc09fe4f1c34b509e36bed77b79433ae422d92fdae98c6e0d76efea5f",
-                                                         "byte":  10602092
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.50",
@@ -759,19 +375,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.50/AVX-Suite-Windows-2.50.zip",
-                                                           "sha256":  "f0748ffc3517fc1a3c3c671f3827a1fa2e4c670ad4adeacae8e476ef1b1c3a52",
-                                                           "byte":  8448867
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.50/AVX-Suite-macOS-2.50.zip",
-                                                         "sha256":  "c1fe2bd794e54ea19b110d0cc79d35faee0cca538f9a180155087a7e18f7889f",
-                                                         "byte":  10600946
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.49",
@@ -781,19 +385,7 @@
                                    ],
                          "corretto":  [
                                           "Serie TV, «Scarica le locandine mancanti»: le serie già controllate e non cambiate si saltano, senza richieste a TMDb. Si ricontrolla una serie solo se ha nuovi episodi, se le sue locandine sono state tolte, o dopo 30 giorni quando TMDb non ne aveva."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.49/AVX-Suite-Windows-2.49.zip",
-                                                           "sha256":  "1de2026846a12ab1cc83b1c8704f2905d242ee3c8f4064ef412bf76a54718617",
-                                                           "byte":  8446379
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.49/AVX-Suite-macOS-2.49.zip",
-                                                         "sha256":  "12d9e0ef2c2785d0d288dd6eb5a76f134774b53b5bb3d3c4106d650d73431af1",
-                                                         "byte":  10598447
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.48",
@@ -804,19 +396,7 @@
                          "corretto":  [
                                           "«Leggi le filmografie da TMDb» legge tutti i registi della Libreria, anche quelli con un solo film (prima solo chi aveva almeno due film, così la maggior parte restava da leggere a mano aprendoli uno per uno). Sempre incrementale: solo i registi nuovi, con un nuovo film o letti da più di 90 giorni.",
                                           "Filmografie salvate senza le trame: il file delle raccolte TMDb era arrivato a quasi 28 MB (24 per i registi) ed era vicino al limite oltre il quale non si sarebbe più salvato; ora è molto più leggero e si salva più in fretta. Limite alzato comunque a 128 MB."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.48/AVX-Suite-Windows-2.48.zip",
-                                                           "sha256":  "2a73a0bd6a0c7bb80e761221eba9a3a938d478cf8cbc718878427edd0d138e8e",
-                                                           "byte":  8444861
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.48/AVX-Suite-macOS-2.48.zip",
-                                                         "sha256":  "262e772a62e64ebba2ebe32c55ed286240d81e054366d8849aef84af876fe2be",
-                                                         "byte":  10596941
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.47",
@@ -827,19 +407,7 @@
                          "corretto":  [
                                           "Errore «La raccolta è stata modificata» durante il controllo dei lavori in corso: la lettura dell\u0027elenco dei lavori ora è protetta mentre un altro lavoro parte (succedeva con la lettura in sottofondo dei Duplicati, due copie alla volta).",
                                           "Archivio dei Duplicati: i file eliminati o spostati dopo l\u0027ultimo «Aggiorna elenco» non vengono più letti (prima davano «File non trovato» nel registro degli errori)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.47/AVX-Suite-Windows-2.47.zip",
-                                                           "sha256":  "d52b4b90c593a1b5ae3d8c95ba33e6fed74ea33024b36a73db8ff2b7d02e6ca0",
-                                                           "byte":  8443605
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.47/AVX-Suite-macOS-2.47.zip",
-                                                         "sha256":  "e36d81a6b4ef79a743d6c17d92ae5d9b92251512e929863d68c43ee3397118d1",
-                                                         "byte":  10595693
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.46",
@@ -849,19 +417,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.46/AVX-Suite-Windows-2.46.zip",
-                                                           "sha256":  "f3734d8bfe9e4758bc1a63696a4db78f20d6122906d47dcdd94b1f5f169fac6d",
-                                                           "byte":  8442470
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.46/AVX-Suite-macOS-2.46.zip",
-                                                         "sha256":  "4371f864335b9fc060cb71ec713c57c3e84c5733d7076a748b6e2565a0fed895",
-                                                         "byte":  10594580
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.45",
@@ -871,19 +427,7 @@
                                    ],
                          "corretto":  [
                                           "Nomi dei file: l\u0027apostrofo segue quello del nome di partenza. Se la libreria usa «ˈ» al posto di «\u0027» (come i nomi dati da TinyMediaManager, «LˈAnno Del Contatto»), anche i file creati e rinominati da SXS lo usano, così due copie dello stesso film non hanno più nomi quasi uguali."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.45/AVX-Suite-Windows-2.45.zip",
-                                                           "sha256":  "1f4300e1dddfedfeaac79da6b0cfff73341d0a2aa75d19962619deee55ecd783",
-                                                           "byte":  8441671
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.45/AVX-Suite-macOS-2.45.zip",
-                                                         "sha256":  "4dbfa12f44c150bcb0a850e09c0d6e3f16b52069b17ccae35b884aeaa24da052",
-                                                         "byte":  10593755
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.44",
@@ -893,19 +437,7 @@
                                    ],
                          "corretto":  [
                                           "Aggiornamento bloccato su «Attendo la fine dei lavori in corso»: la lettura in sottofondo dei Duplicati avviava una copia dopo l\u0027altra e l\u0027app non risultava mai libera. Ora, appena parte un aggiornamento, la lettura in sottofondo e la coda Donatore + target non avviano più nulla di nuovo: finito il lavoro in corso, l\u0027app si chiude e si riapre aggiornata, poi tutto riprende da dove era."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.44/AVX-Suite-Windows-2.44.zip",
-                                                           "sha256":  "862d368d80ad3dd9e8df8a5e049460907af0a5983849bf00bb673d9acca74bd3",
-                                                           "byte":  8440441
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.44/AVX-Suite-macOS-2.44.zip",
-                                                         "sha256":  "afb99dc5e31308d678dce39ed8c03a371fc407b111495fe91394b84714b47032",
-                                                         "byte":  10592513
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.43",
@@ -918,19 +450,7 @@
                                           "Lingue nel nome: prima la rinomina della Libreria contava le tracce e non le lingue (due tracce ITA e una ENG davano «Multi»); ora «Ita-Eng».",
                                           "Iniziali maiuscole come TMM ovunque: L\u0027Uomo, Spider-Man, sigle intatte (UFO non diventa Ufo); «:» diventa « -» in tutti i nomi.",
                                           "Audio doppi nella stessa lingua (motore di sincronizzazione): se una delle due versioni dello stesso doppiaggio è sotto il minimo di bitrate per canale e l\u0027altra no, restano entrambe, come già nella scelta delle tracce."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.43/AVX-Suite-Windows-2.43.zip",
-                                                           "sha256":  "62caa9c0f76d1c0094f1fa70e5473b69a7836388710b7b1c48bdfd2d72153bf4",
-                                                           "byte":  8438110
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.43/AVX-Suite-macOS-2.43.zip",
-                                                         "sha256":  "3d9c65644c4746ee1390b2dccccc896771117630c6da711564b32e76828163d3",
-                                                         "byte":  10590197
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.42",
@@ -942,19 +462,7 @@
                                           "Duplicati: un video senza scheda NFO propria nella cartella di un film (es. il file appena creato da Donatore + target) compare fra le copie se il nome ha lo stesso ID TMDb («[tmdb-6077]») o inizia con «Titolo (anno)».",
                                           "Donatore + target: il nuovo file creato nella cartella del target riceve una copia della scheda NFO e delle immagini del target, così Libreria, Duplicati, TMM, Kodi e Plex lo riconoscono subito senza associarlo di nuovo.",
                                           "«Elimina dalla coda e l\u0027originale»: quando il nuovo file prende il nome del target, le sue copie di scheda e immagini vanno nel Cestino (restano quelle del target) e il rapporto .syncmap.json prende il nuovo nome."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.42/AVX-Suite-Windows-2.42.zip",
-                                                           "sha256":  "6dffd1ed2b8fd0a2bdfb93a854a6a52218cdc9c547441ddbce164f51353e8865",
-                                                           "byte":  8436932
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.42/AVX-Suite-macOS-2.42.zip",
-                                                         "sha256":  "08b0e138e5923489c25b5d64c105053a1842f62efbda59e6573febc2bd11e6e9",
-                                                         "byte":  10589090
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.41",
@@ -964,19 +472,7 @@
                                    ],
                          "corretto":  [
                                           "Risoluzione nei nomi dei file e nelle schede: si calcola dalle righe effettive (altezza, o larghezza riportata a 16:9), con una regola unica per tutta la suite. Un 1024×512 ora è 576p e non più 720p (bastava la larghezza oltre 1000 per dire 720p); 1920×800 resta 1080p, 704×432 è 480p."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.41/AVX-Suite-Windows-2.41.zip",
-                                                           "sha256":  "d2fa7c63624b800ae25d61e08a1e6a57adc210fb7a6b79d7c8b554f120cc52c4",
-                                                           "byte":  8433429
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.41/AVX-Suite-macOS-2.41.zip",
-                                                         "sha256":  "50121e8146b7827cad9dd05b98a0dba8f6598ea465b45082f6c7bb2aaa1913e8",
-                                                         "byte":  10585604
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.40",
@@ -988,19 +484,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.40/AVX-Suite-Windows-2.40.zip",
-                                                           "sha256":  "fcc2a52e779b32818544cbce8f2c55916f9a5928483251147f173f3cb3d601c8",
-                                                           "byte":  8431721
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.40/AVX-Suite-macOS-2.40.zip",
-                                                         "sha256":  "fe98b06efd33bdcaae495fdf6f8901749741909e078f57b3ba52c69af75b4e13",
-                                                         "byte":  10583903
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.39",
@@ -1011,19 +495,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.39/AVX-Suite-Windows-2.39.zip",
-                                                           "sha256":  "e7360af1d00372df0ff7b7627db54178e0c172fdd148bb2e941656a484e67d6f",
-                                                           "byte":  8412004
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.39/AVX-Suite-macOS-2.39.zip",
-                                                         "sha256":  "7168a56fc868c3f91bc34fa00ee53fdf3bf9b7527a396c1ab7e7972e94ac1e93",
-                                                         "byte":  10563816
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.38",
@@ -1034,19 +506,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.38/AVX-Suite-Windows-2.38.zip",
-                                                           "sha256":  "2e02f70d2dd6785295956e9df94cfeda4f699156cda12cdb64f143d22cbe2de3",
-                                                           "byte":  8407577
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.38/AVX-Suite-macOS-2.38.zip",
-                                                         "sha256":  "2a48fc8d2d5e64d4f3eda6ad54709cca0915026851dc029bf5855bee27aaf893",
-                                                         "byte":  10559430
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.37",
@@ -1056,19 +516,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.37/AVX-Suite-Windows-2.37.zip",
-                                                           "sha256":  "f953a420053a0c7333f50b532b832f1586d790dcb12765caa5c67e7aee8ae688",
-                                                           "byte":  8405761
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.37/AVX-Suite-macOS-2.37.zip",
-                                                         "sha256":  "54e6f24ab8541e2e2b8d70c76106474daad2df81b9b3f92df3af7e7a2e8c7618",
-                                                         "byte":  10557600
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.36",
@@ -1078,19 +526,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.36/AVX-Suite-Windows-2.36.zip",
-                                                           "sha256":  "94a7bdbecb995a75ffbc314fb0e61ce4abf273ca5a3c008c059e7790596fe9e1",
-                                                           "byte":  8404836
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.36/AVX-Suite-macOS-2.36.zip",
-                                                         "sha256":  "add79224ab3ea50b66069692e3848e40fefc328a2ab63fcb5a4964371cf6d0f3",
-                                                         "byte":  10556670
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.35",
@@ -1102,19 +538,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.35/AVX-Suite-Windows-2.35.zip",
-                                                           "sha256":  "0910fe427d8eac1654b6af4a659635b16b776d068ee9f7ae71583949e796fa34",
-                                                           "byte":  8402844
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.35/AVX-Suite-macOS-2.35.zip",
-                                                         "sha256":  "d6db53836864b093ce48bfb317f8e312b8aeb496a735620c44b9616beeaa2f3b",
-                                                         "byte":  10554687
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.34",
@@ -1128,19 +552,7 @@
                                           "Audio copiato senza ricodifica a tratti: le giunzioni fra un tratto e l\u0027altro si chiudono sempre (prima alcune restavano aperte di pochi millisecondi e lo scarto si sommava lungo il film, fino a 30 ms in 13 Tzameti).",
                                           "Verifica del sincronismo: con scarto massimo entro 40 ms e andamento graduale il file viene creato ma la coppia va in «Da rivedere», in rosso, con lo scarto indicato: va ascoltato prima di eliminare gli originali. Oltre, o con salti, il file non viene scritto come prima.",
                                           "Libreria: un file spostato o eliminato non dà più errore; l\u0027archivio si aggiorna da solo."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.34/AVX-Suite-Windows-2.34.zip",
-                                                           "sha256":  "5c7d503e0f8e814cab1cba546403c50de3d70769ff4c6f7cb6362ffe8447ae26",
-                                                           "byte":  8393558
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.34/AVX-Suite-macOS-2.34.zip",
-                                                         "sha256":  "4bb48288473cbcaaab22fa527e2704678d3dc0d5ccf313f80fe125d480a26c16",
-                                                         "byte":  10545456
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.33",
@@ -1150,19 +562,7 @@
                                    ],
                          "corretto":  [
                                           "Duplicati e Libreria: ora si vede il + verde accanto alle tracce che SXS aggiungerà al target. C\u0027era già, ma una regola della schermata Donatore + target lo nascondeva."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.33/AVX-Suite-Windows-2.33.zip",
-                                                           "sha256":  "eb113efe351fac0eb44d940c859e26effcdb14b460522400c365f2768105f3e0",
-                                                           "byte":  8354692
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.33/AVX-Suite-macOS-2.33.zip",
-                                                         "sha256":  "7cf61ad275a17afbeb833b13144b3131000dd9129a5f29c79fb63df4a8a4cf4f",
-                                                         "byte":  10506430
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.32",
@@ -1175,19 +575,7 @@
                          "corretto":  [
                                           "Audio sotto il minimo del suo formato (bitrate per canale: AC3 64 kbps, AAC ed E-AC3 48, Opus 32, DTS 128) non prende il posto di un\u0027altra traccia della stessa lingua: es. AAC 5.1 a 224 kbps e AC3 2.0 a 448 si tengono entrambi.",
                                           "«Sospendi dopo il lavoro in corso» (dalla 2.31): la coppia in corso finisce e le altre restano in Preparazione finché non premi «Avvia coda»."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.32/AVX-Suite-Windows-2.32.zip",
-                                                           "sha256":  "d68cdf89a39f208c9da1da485de9d948cfdf321c082278de2599c1a6d0335ba6",
-                                                           "byte":  8354511
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.32/AVX-Suite-macOS-2.32.zip",
-                                                         "sha256":  "4bf94aa578face00897ac0ace612b3f45ae0972ba207e014cbd113dc643b2620",
-                                                         "byte":  10506262
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.31",
@@ -1198,19 +586,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.31/AVX-Suite-Windows-2.31.zip",
-                                                           "sha256":  "e870a570908f203dd8fc87f895bf2e98b6213fe3ccfa5d429eddfc9cf80db78b",
-                                                           "byte":  8344070
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.31/AVX-Suite-macOS-2.31.zip",
-                                                         "sha256":  "348764965ec66a89d4a70457349becd5bb16dd939eb754429e3012305229ce61",
-                                                         "byte":  10495846
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.30",
@@ -1222,19 +598,7 @@
                                           "Scelta del target (video migliore): i 10 bit di un video SDR non contano più più del bitrate. Ordine: risoluzione, HDR, bitrate pesato sul codec (AV1 vale circa 2 volte H.264, HEVC 1,6), poi bit di colore a parità. Es. 10 Cloverfield Lane: HEVC a 2189 kbps batte AV1 a 1576 kbps.",
                                           "Donatore + target: l\u0027audio del target superato da quello scelto nel donatore (stessa lingua, migliore) viene tolto da solo e torna se togli la traccia del donatore.",
                                           "Sottotitoli da passare al target: un SRT (testo) si aggiunge anche se il target ha già un PGS (immagine) della stessa lingua; tracce uguali per lingua e tipo si distinguono dal numero di battute, quindi una seconda traccia diversa passa al target. Stesse regole in Duplicati e Libreria (+ verde)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.30/AVX-Suite-Windows-2.30.zip",
-                                                           "sha256":  "f351dc90e39941f0e570ed7e15f6040475e55d9eccd8282916329583bf6411c3",
-                                                           "byte":  8339623
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.30/AVX-Suite-macOS-2.30.zip",
-                                                         "sha256":  "2f2021795c977d0d0f20fe7003cfb02da419f4bca5d6d043dfddbed4f2bb72dd",
-                                                         "byte":  10491448
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.29",
@@ -1246,19 +610,7 @@
                                           "Duplicati: le scritte TARGET (verde) e DONATORE (rosso) e i + verdi sulle tracce non comparivano per un errore; ora ci sono.",
                                           "Libreria, copie dello stesso film: stesse scritte TARGET e DONATORE e + verdi; la coppia proposta in «Aggiungi entrambi a donatore e target» mette come target la copia con il video migliore. «▶ Play» è il primo pulsante di ogni copia.",
                                           "Donatore + target: titoli DONATORE in rosso e TARGET in verde; se il donatore ha il video migliore compare un avviso per scambiarli."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.29/AVX-Suite-Windows-2.29.zip",
-                                                           "sha256":  "aef03db213066484002b29439ae32386861df561bff9381c261b5d286224205f",
-                                                           "byte":  8334594
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.29/AVX-Suite-macOS-2.29.zip",
-                                                         "sha256":  "f197de1e73f2c832cdd4ba7f105da536392c5e918475998279e942fcf9c31d4e",
-                                                         "byte":  10486330
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.28",
@@ -1268,19 +620,7 @@
                                    ],
                          "corretto":  [
                                           "Duplicati: TARGET in verde (la copia migliore, che resta) e DONATORE in rosso, come i colori del confronto."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.28/AVX-Suite-Windows-2.28.zip",
-                                                           "sha256":  "140cdff098d1325bd7bc85cc83ad9e30c3a50fe085bb091dcd5adc3c3f8d46b0",
-                                                           "byte":  8331982
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.28/AVX-Suite-macOS-2.28.zip",
-                                                         "sha256":  "d6684ea10b6eefe6463b78c1d6e497dfbe41c37db455636c5cb1a9f3c0a1f511",
-                                                         "byte":  10483624
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.27",
@@ -1293,19 +633,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.27/AVX-Suite-Windows-2.27.zip",
-                                                           "sha256":  "7c5d7a10f22c0d786202800822997a9a7ea00193bd2c5af88b9a71bedea87b98",
-                                                           "byte":  8331860
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.27/AVX-Suite-macOS-2.27.zip",
-                                                         "sha256":  "6e74bc4b69f330cf8fbc34e8689b081a3e6e2f6286b382a5b85598bebc8a6b2a",
-                                                         "byte":  10483504
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.26",
@@ -1315,19 +643,7 @@
                                    ],
                          "corretto":  [
                                           "«Avvia coda» con la schermata vuota dava «Cannot read properties of null (reading \u0027donor\u0027)» e la coppia restava in attesa."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.26/AVX-Suite-Windows-2.26.zip",
-                                                           "sha256":  "b3cf2655ecaaaecc8ca93402691bae3318a09757025f5e4ce91a3f3ee05f05df",
-                                                           "byte":  8318016
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.26/AVX-Suite-macOS-2.26.zip",
-                                                         "sha256":  "672121a2a42a163ed70a908abfeab3f1257e2d9f7f4422537a145e38bc98e8d2",
-                                                         "byte":  10469764
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.25",
@@ -1339,19 +655,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.25/AVX-Suite-Windows-2.25.zip",
-                                                           "sha256":  "742c84c3f72483aa75d9f840769579d3f63b4147fc5eb2c20063c3062568de29",
-                                                           "byte":  8316222
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.25/AVX-Suite-macOS-2.25.zip",
-                                                         "sha256":  "6653d3e192ee86ba268cdb091151d394430d0592337d849810bc868f8feb7994",
-                                                         "byte":  10468000
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.24",
@@ -1363,19 +667,7 @@
                                    ],
                          "corretto":  [
                                           "Registi con il nome in un altro alfabeto anche senza ID nella scheda NFO (librerie non create con TinyMediaManager): nei film con più registi si riconosce quello che ha diretto anche gli altri film della Libreria attribuiti allo stesso nome."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.24/AVX-Suite-Windows-2.24.zip",
-                                                           "sha256":  "825988c0cb8bb8979fc2753864b70fcbb9ff567d4e4671e1d98cb77ffd78ff13",
-                                                           "byte":  8312094
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.24/AVX-Suite-macOS-2.24.zip",
-                                                         "sha256":  "a19628027ce3e1ffa12158bdb56fd7cd7bba7f8057a7794840a5394f9c6fef9b",
-                                                         "byte":  10463788
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.23",
@@ -1385,19 +677,7 @@
                                    ],
                          "corretto":  [
                                           "Registi con il nome in giapponese, cinese o russo: nella 2.22 quelli già letti senza risultato non venivano riletti, per cui il nuovo riconoscimento dall\u0027ID della scheda NFO non partiva. Ora vengono riletti da soli all\u0027apertura di «Registi»."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.23/AVX-Suite-Windows-2.23.zip",
-                                                           "sha256":  "1380fd28c1980b11f12e016fa7013678820e682de6d6596c2bb44985d5ca744a",
-                                                           "byte":  8306103
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.23/AVX-Suite-macOS-2.23.zip",
-                                                         "sha256":  "d884ff07cbe2f8f068057ed09a17b70d1368362b3a0b54b0eecd6d6649f46dc4",
-                                                         "byte":  10457794
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.22",
@@ -1407,19 +687,7 @@
                                    ],
                          "corretto":  [
                                           "Registi con il nome in giapponese, cinese, russo…: la persona su TMDb si riconosce dall\u0027ID scritto da TinyMediaManager nella scheda NFO (\u003cdirector tmdbid\u003e), non più cercandola per nome. Risolve i film con più registi (es. Animatrix, Godzilla anime) e i nomi rimasti non leggibili; quelli già letti senza risultato vengono riletti da soli."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.22/AVX-Suite-Windows-2.22.zip",
-                                                           "sha256":  "2c783607a4e22ba427a5cb08c86d6c01f1b39411f3b57737cb9ee80afbc4454b",
-                                                           "byte":  8305892
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.22/AVX-Suite-macOS-2.22.zip",
-                                                         "sha256":  "9d15a836b69db8a7b44d9120c50ac6d47476426fb6bf8e7cc7abf3473bca12be",
-                                                         "byte":  10457587
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.21",
@@ -1429,19 +697,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.21/AVX-Suite-Windows-2.21.zip",
-                                                           "sha256":  "ea8d5feb415d58e2a4bd615cdd3f0591572339e67d0078bc584d565619c87168",
-                                                           "byte":  8301329
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.21/AVX-Suite-macOS-2.21.zip",
-                                                         "sha256":  "b57840a8659b7cf02c8b7eafe3216311bbe9bc21c066217d9d956b4be135015d",
-                                                         "byte":  10453036
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.20",
@@ -1452,19 +708,7 @@
                                    ],
                          "corretto":  [
                                           null
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.20/AVX-Suite-Windows-2.20.zip",
-                                                           "sha256":  "1952051f583f0d9b63bb809aacd9183b74c9524c264e520a7eebb90ad582132c",
-                                                           "byte":  8299444
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.20/AVX-Suite-macOS-2.20.zip",
-                                                         "sha256":  "dc7d6c6750eeb740e4c0d7645b78aef2413e110e6a198eba44046d9e4cb6f9d1",
-                                                         "byte":  10451164
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.19",
@@ -1476,19 +720,7 @@
                                           "Scarica le locandine mancanti: alla fine il riepilogo con i titoli non riusciti restava visibile solo per un istante e spariva; ora resta, con titolo, ID TMDb e motivo, e il pulsante «Riprova».",
                                           "Film che TMDb non ha più (scheda eliminata o unita a un\u0027altra): vengono indicati come tali e ricontrollati dopo 30 giorni, invece di risultare «non riusciti» a ogni clic.",
                                           "Completa le raccolte: oltre al numero delle richieste non riuscite, ora dice quali sono e perché."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.19/AVX-Suite-Windows-2.19.zip",
-                                                           "sha256":  "bd760e78cf1de648cbb13d23911fa49bb8dd2b4ec9d43e12a209ab8b521f962c",
-                                                           "byte":  8292058
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.19/AVX-Suite-macOS-2.19.zip",
-                                                         "sha256":  "aaca2272422f2d619b3dc95ae9178e40270d5c7929de2db292ea500897ee811e",
-                                                         "byte":  10443754
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.18",
@@ -1498,19 +730,7 @@
                                    ],
                          "corretto":  [
                                           "Premi e liste: Sight and Sound dell\u0027anno e The New Yorker ora vengono salvati, e «Completa le raccolte» non rifà più ogni volta la ricerca su TMDb di centinaia di titoli. Il salvataggio falliva per titoli scritti con maiuscole diverse nelle varie fonti (es. Nouvelle vague / Nouvelle Vague)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.18/AVX-Suite-Windows-2.18.zip",
-                                                           "sha256":  "315888532686712cab584e51d151510bc4432578dc17696a9d9df37b1a3fef15",
-                                                           "byte":  8290205
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.18/AVX-Suite-macOS-2.18.zip",
-                                                         "sha256":  "71d5a81e015f3bd8398ea43617cd2544764bfad1926c10af04339e5a64d9483c",
-                                                         "byte":  10441891
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.17",
@@ -1522,19 +742,7 @@
                                           "Raccolta o premio aperti: gli ordinamenti (titolo, decennio, dimensione, regista…) ora funzionano; prima la raccolta restava sempre in ordine di anno. All\u0027apertura l\u0027ordine è per anno e si può cambiare; tornando alle Raccolte si ritrova l\u0027ordine di prima. Anche i film che mancano seguono l\u0027ordine scelto.",
                                           "Raccolte con nome non latino anche dopo il nome inglese di TMDb (o raccolte del NFO): ora prendono il nome dal primo film della raccolta («Titolo - Collezione»).",
                                           "Descrizione corretta per Film della Critica, Sight and Sound dell\u0027anno e The New Yorker (prima diceva «secondo Wikidata»)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.17/AVX-Suite-Windows-2.17.zip",
-                                                           "sha256":  "fd24784c74cd9ed86635658061f31ea6be82e740149e345686b663237faa4bdc",
-                                                           "byte":  8288914
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.17/AVX-Suite-macOS-2.17.zip",
-                                                         "sha256":  "566e23add84c0875f2b39fd75eaa15fc7039ddbcd83fc82370ed995f79695f55",
-                                                         "byte":  10440613
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.16",
@@ -1549,19 +757,7 @@
                                           "Film non in libreria ben visibili, non più sbiaditi: la sezione si riconosce dal bordo giallo.",
                                           "Richieste a TMDb: se TMDb chiede di rallentare o non risponde in tempo si riprova da soli (prima risultavano centinaia di «richieste non riuscite»).",
                                           "Registi con nome non latino: la persona su TMDb si riconosce anche con gli altri nomi (prima con più registi nello stesso film poteva essere presa quella sbagliata); queste filmografie si rileggono una volta."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.16/AVX-Suite-Windows-2.16.zip",
-                                                           "sha256":  "31498368669bd18f0e6153b579a1e19bfebca423b7f6b11f0b48c4e50fb596d8",
-                                                           "byte":  8285825
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.16/AVX-Suite-macOS-2.16.zip",
-                                                         "sha256":  "9c6f74832e461ca3329220f222d2f9d81ef2c0e9e8a85f4216ea9e18d24249a8",
-                                                         "byte":  10437790
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.15",
@@ -1573,19 +769,7 @@
                                    ],
                          "corretto":  [
 
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.15/AVX-Suite-Windows-2.15.zip",
-                                                           "sha256":  "2c51066d8fe2a95a6acb19b35e19291681e45262208438c731d2c90121e4aaff",
-                                                           "byte":  8279212
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.15/AVX-Suite-macOS-2.15.zip",
-                                                         "sha256":  "16351c953aaba8064dca2426678f46e1c114d054bac2aba7d89da1dfe9940926",
-                                                         "byte":  10431061
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.14",
@@ -1595,19 +779,7 @@
                                    ],
                          "corretto":  [
                                           "Le ricerche su TMDb non riuscite si riprovano dopo 7 giorni, non a ogni apertura."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.14/AVX-Suite-Windows-2.14.zip",
-                                                           "sha256":  "7a0978d282447529e94f420e254a8a40752794d74251d5c0b91487b99f61e3ed",
-                                                           "byte":  8267964
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.14/AVX-Suite-macOS-2.14.zip",
-                                                         "sha256":  "779edace4da4444df2ba667fc8b4971f33afb7eab0c0ea4c8f7919f71436b63d",
-                                                         "byte":  10419775
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.13",
@@ -1617,19 +789,7 @@
                                    ],
                          "corretto":  [
                                           "Premi e liste: un premio o una lista che non si riesce a scaricare (per esempio perché Wikidata è sovraccarico) viene riprovato alla prossima apertura della Libreria, invece che dopo 30 giorni."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.13/AVX-Suite-Windows-2.13.zip",
-                                                           "sha256":  "1b1ced1a3588ed109317b7b203f5f676b2914644a71e566f729438221fd46e17",
-                                                           "byte":  8266026
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.13/AVX-Suite-macOS-2.13.zip",
-                                                         "sha256":  "e1dbc42b55e671268102f70ae9b5976c4fbd9a490266ebab29cc62cd897c66aa",
-                                                         "byte":  10417891
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.12",
@@ -1645,19 +805,7 @@
                                    ],
                          "corretto":  [
 
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.12/AVX-Suite-Windows-2.12.zip",
-                                                           "sha256":  "0aa54da88e42cbed6e1fb77ec771b71f907ffc694ff8190dd04d5b1286a54005",
-                                                           "byte":  8265475
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.12/AVX-Suite-macOS-2.12.zip",
-                                                         "sha256":  "55f07720562f4f1e19e99ec548fede4df4418832ca55a9d412bf17d3b55034a7",
-                                                         "byte":  10417312
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.11",
@@ -1669,19 +817,7 @@
                                           "Raccolte in Plex: i nomi con lettere accentate (Venerdì, Totò…) vengono riconosciuti, senza creare raccolte doppie.",
                                           "Raccolte in Plex: una raccolta di Plex rimasta vuota (che Plex non lascia più riempire) viene sostituita da una nuova con lo stesso nome.",
                                           "Raccolte in Plex: i film già presenti nelle raccolte vengono riconosciuti tutti, anche quando un film è in molte raccolte."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.11/AVX-Suite-Windows-2.11.zip",
-                                                           "sha256":  "5144d8f1f1f3fe2f023b2a1d19c831248ce031d91c0629edd06aa2da55724c30",
-                                                           "byte":  8183134
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.11/AVX-Suite-macOS-2.11.zip",
-                                                         "sha256":  "e85e480556a593fd59c44392c8cded7e115661942cc208154359c6923e662a53",
-                                                         "byte":  10334746
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.10",
@@ -1697,19 +833,7 @@
                                           "Raccolte: nel filtro dei premi e delle liste compaiono solo le raccolte dei premi o delle liste (Oscar, Golden Globe, AFI…), non tutte le raccolte.",
                                           "Raccolte: le saghe TMDb doppie (stesso ID con nomi diversi) diventano una sola.",
                                           "Raccolte: i nomi in alfabeti non latini (giapponese, cinese, russo…) diventano il nome italiano o inglese di TMDb."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.10/AVX-Suite-Windows-2.10.zip",
-                                                           "sha256":  "f38a3b34935fc57f6ffb5b48d97d396d2470581a76409f5d2795b574e1e8f4c1",
-                                                           "byte":  8181718
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.10/AVX-Suite-macOS-2.10.zip",
-                                                         "sha256":  "82b32bb4db6e34fc8edd49012b6ef8131966f733dc7832ed335da4ad77745172",
-                                                         "byte":  10333330
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.09",
@@ -1723,19 +847,7 @@
                                    ],
                          "corretto":  [
                                           "Libreria: la barra di scorrimento finiva sotto il bordo della finestra in Film, Serie TV e Raccolte (la colonna dei titoli era spostata di 50 pixel)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.09/AVX-Suite-Windows-2.09.zip",
-                                                           "sha256":  "5f259d2e374342bf0ec893d783abb373ed6fb5823eb07678c66f16c14c13fbdf",
-                                                           "byte":  8153210
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.09/AVX-Suite-macOS-2.09.zip",
-                                                         "sha256":  "16344f5eb9fc7e40dfeb6433157eab1e59f96137b0e419372f194f490eff4aa3",
-                                                         "byte":  10304225
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.08",
@@ -1751,19 +863,7 @@
                                    ],
                          "corretto":  [
                                           "Film senza locandina: al posto del riquadro vuoto compare il titolo."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.08/AVX-Suite-Windows-2.08.zip",
-                                                           "sha256":  "2ffe3ad7ed5ec165b5d094d1daeb68dad66c0fb613456e68d8ea20abe1276d78",
-                                                           "byte":  8128271
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.08/AVX-Suite-macOS-2.08.zip",
-                                                         "sha256":  "5a1827e75724796c869c45dd3538b2f0b0ca5a4c5d6fd0f2b0175ea2bccc9065",
-                                                         "byte":  10278969
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.07",
@@ -1777,19 +877,7 @@
                                    ],
                          "corretto":  [
                                           "Sincronizzazione con lingue diverse: dopo la prova d’ascolto i livelli tornano più ampi (entro 0,45 s) e i pezzi brevi isolati, che deviavano dallo scarto vicino, vi vengono riportati. Su A bruciapelo e Katia lo scarto scelto è ora quello giudicato migliore all’ascolto; tratti da 108 a 74 e da 96 a 68, zone da controllare invariate."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.07/AVX-Suite-Windows-2.07.zip",
-                                                           "sha256":  "2fed907002a19b26ae0036010e5cd68f432858d145b5617261aa8da17c615377",
-                                                           "byte":  8108418
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.07/AVX-Suite-macOS-2.07.zip",
-                                                         "sha256":  "10518a08ffa6d3f0dcb513e21637b0c124cae5bb52540f17409a1e652262b9a2",
-                                                         "byte":  10259130
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.06",
@@ -1802,19 +890,7 @@
                                    ],
                          "corretto":  [
                                           "Sincronizzazione con lingue diverse: le oscillazioni riunite in un livello ora sono quelle entro 0,1 s (prima 0,2 s), per non togliere precisione dove lo scarto cambia davvero."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.06/AVX-Suite-Windows-2.06.zip",
-                                                           "sha256":  "83652ad7c8ad9189e270b373a087cf9f1db24152971d86c8d2b84b159fa5b222",
-                                                           "byte":  8081395
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.06/AVX-Suite-macOS-2.06.zip",
-                                                         "sha256":  "022d1d502c5f58d3327d5373c2db559e7aa621a9372709c9ef834e65fb90186e",
-                                                         "byte":  10231900
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.05",
@@ -1827,19 +903,7 @@
                          "corretto":  [
                                           "Sincronizzazione: le registrazioni da satellite o TV con salti nei tempi dell’audio (es. «Il Segno del Leone» satrip) fermavano l’analisi con «Anomalia timestamp». Ora l’analisi prosegue e la verifica continua misura l’allineamento; per i file del risultato l’anomalia resta un errore.",
                                           "Rinomina: «THEATRICAL_EDITION», «DIRECTORS_CUT» e simili di TinyMediaManager diventano «Theatrical Edition», «Director\u0027s Cut»…; «UHD Blu-ray» non perde più «UHD»."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.05/AVX-Suite-Windows-2.05.zip",
-                                                           "sha256":  "7f53ae4b26cdecfdd3b1776b6ab9bd53f7a3886d9117ce35353e1a097fac3677",
-                                                           "byte":  8074327
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.05/AVX-Suite-macOS-2.05.zip",
-                                                         "sha256":  "36d3a2cf8cb5137b7a9f07a2f99ec981c416dea9e17563f354dcc80ef883be24",
-                                                         "byte":  10224715
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.04",
@@ -1851,19 +915,7 @@
                                    ],
                          "corretto":  [
 
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.04/AVX-Suite-Windows-2.04.zip",
-                                                           "sha256":  "fdb50ecd73570822323a546cf49c6313a631b19c0fe1df7f2a4afc3660350272",
-                                                           "byte":  8066710
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.04/AVX-Suite-macOS-2.04.zip",
-                                                         "sha256":  "611ce5f49d65843e5ad50262a6d7b1c0bfb7a06b50dc686b85aeb43ce372827a",
-                                                         "byte":  10217146
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.03",
@@ -1875,19 +927,7 @@
                                    ],
                          "corretto":  [
 
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.03/AVX-Suite-Windows-2.03.zip",
-                                                           "sha256":  "2544f35532a4fdb286364d4caf09b7d2af46cd79515706f2909bca431d26555b",
-                                                           "byte":  8063459
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.03/AVX-Suite-macOS-2.03.zip",
-                                                         "sha256":  "db78c11afbc33538e835dfa79419dd3d50584e83c017bf8a3c44ad92c99d43d0",
-                                                         "byte":  10213918
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.02",
@@ -1902,19 +942,7 @@
                                    ],
                          "corretto":  [
                                           "Rinomina: niente più «NONE» nel nome del file quando la scheda di TinyMediaManager non ha un’edizione (es. «Colazione Da Tiffany (1961) [tmdb-164] Blu-ray 1080p.av1 Ita-Eng»)."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.02/AVX-Suite-Windows-2.02.zip",
-                                                           "sha256":  "6697931584dc4c4c1ec47b1604e6f8d563df1e8537511290afd3a02afa935639",
-                                                           "byte":  8059857
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.02/AVX-Suite-macOS-2.02.zip",
-                                                         "sha256":  "89809b40192d3076c5c6fd7aaf75ae395554ac9d356d7318b240913dbf9704ef",
-                                                         "byte":  10210363
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.01",
@@ -1925,19 +953,7 @@
                                    ],
                          "corretto":  [
                                           "macOS: «Aggiorna ora» non partiva (errore sulle uscite del processo di aggiornamento). Chi ha la 2.0 su Mac installa la 2.01 a mano una volta; dalla 2.01 l\u0027aggiornamento con un clic funziona anche su Mac."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-Windows-2.01.zip",
-                                                           "sha256":  "53191c3b1cf12dcc381ab119d4fe7c4e8c194105ee98c9e8fb89a4e7b8934e9e",
-                                                           "byte":  8025230
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.01/AVX-Suite-macOS-2.01.zip",
-                                                         "sha256":  "3d05d19e12ac56e3880b9c4482e3cafc8dcd8af899ee54267fa6b1a0ade7244e",
-                                                         "byte":  10175474
-                                                     }
-                                       }
+                                      ]
                      },
                      {
                          "versione":  "2.0",
@@ -1954,19 +970,7 @@
                                           "macOS: «Non puoi aprire l\u0027applicazione perché non risponde» al secondo doppio clic.",
                                           "macOS: chiusura con errore all\u0027avvio con PowerShell 7.7 (.NET 11).",
                                           "macOS: dopo «Apri comunque» non serve più il Terminale."
-                                      ],
-                         "pacchetti":  {
-                                           "windows":  {
-                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-Windows-2.0.zip",
-                                                           "sha256":  "ea2da1db509be8e5a9530bbaa8484166739b6018108ebe0b9f54701d6ec91002",
-                                                           "byte":  8007154
-                                                       },
-                                           "macos":  {
-                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.0/AV-X-Suite-macOS-2.0.zip",
-                                                         "sha256":  "410f61ad87375249a625747587c9b383abd178b7d4bfed66571555ea50425f93",
-                                                         "byte":  10157061
-                                                     }
-                                       }
+                                      ]
                      }
                  ]
 }
