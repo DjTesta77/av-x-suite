@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.72",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: anche qui i tre titoli, italiano, originale e inglese. Si cerca con uno qualunque dei tre e un video senza scheda il cui nome inizia con «Titolo (anno)» viene riconosciuto come copia anche col titolo originale o inglese (es. un file appena scaricato col nome inglese).",
+                                       "Il titolo inglese si legge dalla scheda NFO (\u003cenglish_title\u003e di TMM) o, se manca, da quelli letti da TMDb in Libreria, ora salvati in un file piccolo a parte (titoli-inglesi.json). La prima lettura dell\u0027indice delle schede dopo l\u0027aggiornamento le rilegge tutte una volta."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.72/AVX-Suite-Windows-2.72.zip",
+                                                           "sha256":  "2bee155130b661814fa89ba00e8e79f948e78c8419e8107e8a56f7e9f4fb287e",
+                                                           "byte":  8532597
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.72/AVX-Suite-macOS-2.72.zip",
+                                                         "sha256":  "68f7b6fc6c5e67b6c24751b5e0412327c4086334082e390191795d624b973017",
+                                                         "byte":  10685340
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.71",
                          "data":  "2026-12-21",
                          "nuovo":  [
