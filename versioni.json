@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.84",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Tutta l\u0027app risponde più in fretta: ogni richiesta dell\u0027interfaccia (apertura della pagina, Libreria, elenchi, stato delle code, pulsanti) perdeva più di un decimo di secondo in un passaggio inutile, ora tolto. Anche a riposo l\u0027app usa meno processore, che resta libero per i lavori sui file.",
+                                       "Avvio più rapido: le parti compilate si preparano una volta sola e dalle aperture successive si caricano subito. Vale anche per la finestra di scelta dei file, «Mostra nella cartella» e l\u0027avvio della riproduzione."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.84/AVX-Suite-Windows-2.84.zip",
+                                                           "sha256":  "3e16e05158b6c3e1d4ad3d6c45e935737074e3c68d877d05d82cc45d6bf90fea",
+                                                           "byte":  8643902
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.84/AVX-Suite-macOS-2.84.zip",
+                                                         "sha256":  "d871f0c2a7d935011cd57bfa1b562c90a1d862fae12621ad4dedae3cf7b0e130",
+                                                         "byte":  10777886
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.83",
                          "data":  "2026-12-21",
                          "nuovo":  [
