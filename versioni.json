@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.63",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video su copie con tempi diversi: allineamento veloce punto per punto sull\u0027audio (secondi invece di minuti per titolo). La mappa completa del motore di SyncX si usa solo se l\u0027allineamento veloce trova meno della metà dei punti. Prova con una copia a 25 fps e due scene tagliate: 16 punti su 16 giusti entro 20 millisecondi, analisi completa in 24 secondi.",
+                                          "Lettura delle tracce dei Duplicati: 12 copie per ogni avvio del motore invece di una (in prova da 2,8 a 0,55 secondi per copia).",
+                                          "Il motore in C# si compila una volta sola e resta pronto per tutti i lavori (coppie, mux, verifiche, pulizia, estrazione): ogni avvio risparmia la compilazione.",
+                                          "Finestra di SXS: i lavori in sottofondo non rallentano più quando la finestra è coperta, ridotta a icona o lo schermo è spento (di notte)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.63/AVX-Suite-Windows-2.63.zip",
+                                                           "sha256":  "d900996ad08fe525f49ff542c90451f7a44c31e769ea6d59a3ceac47d628cfad",
+                                                           "byte":  8499991
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.63/AVX-Suite-macOS-2.63.zip",
+                                                         "sha256":  "255f0a9f4de0082c09384df2f784b49fe34c91b07ff917c2a6aa5c73401290bf",
+                                                         "byte":  10652096
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.62",
                          "data":  "2026-12-21",
                          "nuovo":  [
