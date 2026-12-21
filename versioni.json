@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.78",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Licenza: nella finestra si possono scrivere il proprio nome, chi ha passato la suite (vuoto se l\u0027hai avuta da Valerio) e perché la si vorrebbe; finiscono nella mail di richiesta. Nella mail il prodotto è scritto SXS oppure SXU + AXU."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.78/AVX-Suite-Windows-2.78.zip",
+                                                           "sha256":  "d4421d41362eacd97a7bdad1bba4002a547270bce44060334320378908feb402",
+                                                           "byte":  8592149
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.78/AVX-Suite-macOS-2.78.zip",
+                                                         "sha256":  "af0e82318ac52c4f7bd183b5ef13a2484be842ec9ecce0c053a252a1db9a89fb",
+                                                         "byte":  10745662
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.77",
                          "data":  "2026-12-21",
                          "nuovo":  [
