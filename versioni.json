@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.83",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Licenza: da questa versione SyncX Studio, SubX Ultra e AudioX Ultra si aprono con la licenza di questo computer. Chi non l\u0027ha ancora la chiede dalla finestra che compare all\u0027avvio («Richiedi la licenza») e la attiva incollando la risposta di Valerio.",
+                                       "Dalla finestra della licenza si può anche installare una versione più recente, quando c\u0027è."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.83/AVX-Suite-Windows-2.83.zip",
+                                                           "sha256":  "b4088d3636002de3bb245368f07655ce9f774d6ceaa21c7ee8111d20dad056ac",
+                                                           "byte":  8638942
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.83/AVX-Suite-macOS-2.83.zip",
+                                                         "sha256":  "edd8ad6c04f856cabb15dbd30e043432b5d183eb96acf62a257e63539fc10406",
+                                                         "byte":  10772927
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.82",
                          "data":  "2026-12-21",
                          "nuovo":  [
