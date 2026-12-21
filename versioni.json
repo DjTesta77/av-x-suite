@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.62",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Aggiornamento: non aspetta più le letture in sottofondo dei Duplicati (tracce, bitrate, mappa delle scene). Sono solo letture: si interrompono e ripartono da dove erano dopo il riavvio. Mux, analisi delle coppie e coda continuano a essere attesi.",
+                                          "Più veloce: lettura delle tracce dei Duplicati fino a 4 copie insieme; analisi del video fino a 6 spezzoni insieme sui computer con molti processori; quando il bitrate va misurato leggendo tutto il file, nella stessa lettura si contano anche le battute dei sottotitoli (prima erano due letture)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.62/AVX-Suite-Windows-2.62.zip",
+                                                           "sha256":  "d705e28ac822ef7d6b202d8c8c01c2761335b06b9a2d4608cb269c8f3568db3e",
+                                                           "byte":  8489351
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.62/AVX-Suite-macOS-2.62.zip",
+                                                         "sha256":  "27f5feccbb5d901869bc12640df6ce0bc6410948713d126286bbd51ba89dfb5e",
+                                                         "byte":  10641434
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.61",
                          "data":  "2026-12-21",
                          "nuovo":  [
