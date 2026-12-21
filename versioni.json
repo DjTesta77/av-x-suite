@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.67",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Impostazioni: dopo lo sblocco con la passphrase la selezione passa su «Chiudi», così un secondo Invio chiude la finestra."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.67/AVX-Suite-Windows-2.67.zip",
+                                                           "sha256":  "f1caa8e745e02caf5f2168fcb192413cc39fe43d507d77c26f893202ea3c22dc",
+                                                           "byte":  8509650
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.67/AVX-Suite-macOS-2.67.zip",
+                                                         "sha256":  "2f38b79f9f686a748cd5be4e1049f215101e378f0ced2408c121b8d48e5c7918",
+                                                         "byte":  10661759
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.66",
                          "data":  "2026-12-21",
                          "nuovo":  [
