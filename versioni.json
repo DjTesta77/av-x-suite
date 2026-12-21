@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.61",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video più veloce: gli spezzoni di ogni copia si misurano in parallelo (da 2 a 4 insieme, secondo i processori). Prova su due copie Full HD con 2 processori: da 64 a 37 secondi; con più processori il guadagno è maggiore.",
+                                          "In sottofondo si analizzano prima i titoli con le copie sugli stessi tempi, poi quelli da allineare col motore di SyncX (più lenti)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.61/AVX-Suite-Windows-2.61.zip",
+                                                           "sha256":  "d8a79645e30125c04495d3cb13380307f88132ed9e059751096e19448ac6ab7b",
+                                                           "byte":  8486335
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.61/AVX-Suite-macOS-2.61.zip",
+                                                         "sha256":  "7cf009b8e4b9cd2633db6ff0af58c8d9b63f33f7288119c3fe662a8a0e8f0656",
+                                                         "byte":  10638431
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.60",
                          "data":  "2026-12-21",
                          "nuovo":  [
