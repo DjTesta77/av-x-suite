@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.80",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Segnala un problema: dopo aver creato il pacchetto di diagnosi, «Invia per email» apre la posta con la mail già scritta per Valerio (versione, sistema e spazio per raccontare cosa è successo) e apre la cartella del pacchetto da allegare; «Segnala su GitHub» apre una segnalazione sulla pagina della Suite."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.80/AVX-Suite-Windows-2.80.zip",
+                                                           "sha256":  "9ef1a66b65945c3344af68d4cbd370ce0851cb662e6c18fc4d702738923d5ce3",
+                                                           "byte":  8596404
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.80/AVX-Suite-macOS-2.80.zip",
+                                                         "sha256":  "790e2680e557a77ed75da49bc5f4ae446b1465657bb05c68e98992801d07ef20",
+                                                         "byte":  10749928
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.79",
                          "data":  "2026-12-21",
                          "nuovo":  [
