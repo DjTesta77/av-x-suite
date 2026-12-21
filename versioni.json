@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.76",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Cartelle «Da elaborare»: quando arriva un film che hai già in libreria, SXS analizza subito tutte le copie come per i duplicati (tracce, battute dei sottotitoli, qualità del video, versioni diverse) e nell\u0027avviso scrive chi fa da target, chi da donatore e chi non ha nulla da dare. «Scegli donatore e target» si apre ad analisi finita, con tutto già deciso."
+                                   ],
+                         "corretto":  [
+                                          "Nell\u0027avviso «Ignora» è diventato «Più tardi»: l\u0027avviso torna alla prossima apertura dell\u0027app, nessun file viene escluso per sempre."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.76/AVX-Suite-Windows-2.76.zip",
+                                                           "sha256":  "848c786b334d2178fa4b3d04a518bec5a74a8f7f903aa9ad17f4c6a0bfb413d4",
+                                                           "byte":  8569228
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.76/AVX-Suite-macOS-2.76.zip",
+                                                         "sha256":  "a180cc74bb39afbc444bea0397283b11067ba44600556f53f862993156bf14c9",
+                                                         "byte":  10722093
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.75",
                          "data":  "2026-12-21",
                          "nuovo":  [
