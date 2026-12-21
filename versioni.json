@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.89",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Capitoli: non c\u0027è più niente da scegliere. Nel file finale vanno sempre i capitoli della copia che ne ha di più, donatore o target; a parità restano quelli del target. Il menu è stato tolto."
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video, film con molta grana: un 1080p molto granuloso poteva perdere contro un 720p più liscio. Ora la grana non conta contro una copia che ha comunque più immagine vera dell\u0027altra."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.89/AVX-Suite-Windows-2.89.zip",
+                                                           "sha256":  "00739f11204386628d72140ca99053f02a6206c3577a9bc0d09bbd125eeef7ae",
+                                                           "byte":  8672296
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.89/AVX-Suite-macOS-2.89.zip",
+                                                         "sha256":  "1227921a7467c939bbd3a17b14c6ad097db151723f3011854cf792321c510372",
+                                                         "byte":  10806281
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.88",
                          "data":  "2026-12-21",
                          "nuovo":  [
