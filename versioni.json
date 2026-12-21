@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.58",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video e confronto dei fotogrammi: con copie dai tempi diversi (25 contro 23,976 fps, loghi iniziali diversi, scene in più o in meno) prima si misuravano gli stessi secondi, cioè scene diverse. Ora gli istanti si traducono con la mappa del motore di SyncX: si misurano e si mostrano gli stessi fotogrammi in tutte le copie, e i punti che cadono in una scena assente in una copia si saltano. Se la mappa non si trova, l\u0027analisi non decide nulla e restano i numeri.",
+                                          "Le analisi già fatte su copie con tempi diversi vengono rifatte da sole in sottofondo; quelle su copie con gli stessi tempi restano valide."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.58/AVX-Suite-Windows-2.58.zip",
+                                                           "sha256":  "3af239568a9d757c827e03f24f2ecc3d69e9c70646e5e90bb168158e2f1696f3",
+                                                           "byte":  8475896
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.58/AVX-Suite-macOS-2.58.zip",
+                                                         "sha256":  "3efe86cf1ca0afc66690d394b9a56685be43e8235cbfa662918542cab04cc939",
+                                                         "byte":  10628012
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.57",
                          "data":  "2026-12-21",
                          "nuovo":  [
