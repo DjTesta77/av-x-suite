@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.59",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Un target con più donatori: quando più copie hanno qualcosa da dare, «Aggiungi alla coda» in Duplicati crea un lavoro solo con più passi. Ogni traccia si prende una volta sola, dalla copia migliore (es. audio italiano da una, inglese da un\u0027altra, capitoli da una terza); ogni donatore si sincronizza per conto suo. Finita la catena, i file intermedi vanno nel Cestino; se un passo non riesce resta il file dell\u0027ultimo passo riuscito. «Elimina lavorate con successo e l\u0027originale» manda nel Cestino target e tutti i donatori.",
+                                       "Sottotitoli: accanto a ogni traccia il numero di battute, con ▲ sulla copia che ne ha di più e ▼ su quella che ne ha di meno (stessa lingua e stesso tipo)."
+                                   ],
+                         "corretto":  [
+                                          "Lo stesso sottotitolo (es. italiano forzato) non viene più proposto da due donatori: lo dà solo il migliore. I capitoli contano come qualcosa da dare quando il target non ne ha."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.59/AVX-Suite-Windows-2.59.zip",
+                                                           "sha256":  "b733a5008a57a62f428ef281fd9ad4e91b2b799d86f3ba8cb38b64d33e57019c",
+                                                           "byte":  8482315
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.59/AVX-Suite-macOS-2.59.zip",
+                                                         "sha256":  "03823337fb73262e908686f74273cdcf12a9b6750cfb040b0b64ad56c01909cb",
+                                                         "byte":  10634411
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.58",
                          "data":  "2026-12-21",
                          "nuovo":  [
