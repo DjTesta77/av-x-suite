@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.66",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Donatore + target: pulsante «Mostra nella cartella» accanto a ogni file: apre Esplora file in primo piano, con il file selezionato.",
+                                       "Analisi del video: un MKV senza indice per la ricerca viene riscritto da SXS con l\u0027indice (stesse tracce, capitoli e allegati, controllo di tracce e durata), l\u0027originale va nel Cestino e l\u0027analisi riparte subito. Solo su dischi locali, dove il Cestino protegge l\u0027originale; se non riesce, la copia resta senza giudizio sul video."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.66/AVX-Suite-Windows-2.66.zip",
+                                                           "sha256":  "ee037b3c8fe204b5b4daea8378c732a9a2691a32918c083e4d4e194633f1282f",
+                                                           "byte":  8509446
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.66/AVX-Suite-macOS-2.66.zip",
+                                                         "sha256":  "d086d0cbe4071f91d86eaaa7615b7c6902b54551a3d0d362a6a174242f98bf5f",
+                                                         "byte":  10661558
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.65",
                          "data":  "2026-12-21",
                          "nuovo":  [
