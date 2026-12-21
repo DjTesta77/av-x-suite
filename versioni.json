@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.90",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video, file AVI: venivano scambiati per «file senza indice» e scartati per sempre, anche se la ricerca al loro interno funziona benissimo. Ora si analizzano come gli altri, e quelli già scartati vengono ripresi da soli.",
+                                          "Un MKV davvero senza indice, già segnato con la versione vecchia, non veniva più riscritto con l\u0027indice: ora SXS lo sistema e lo analizza.",
+                                          "Una copia con molto più bitrate non viene più accusata di «contrasto aumentato» rispetto a una copia poverissima (meno di un terzo del bitrate): quelle coppie non finiscono più fra i dubbi.",
+                                          "Il doppio del bitrate torna a decidere quando l\u0027altra copia ha solo un piccolo vantaggio di dettaglio (sotto il 40%)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.90/AVX-Suite-Windows-2.90.zip",
+                                                           "sha256":  "4d3d3399dbfb896af51098ebabbbdaeee6c350337a2a7a747459c11ec75841b3",
+                                                           "byte":  8673928
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.90/AVX-Suite-macOS-2.90.zip",
+                                                         "sha256":  "8a98b61be3e131d0b8e74244f51371bb015eef7f7a7df2cd178e37f460d06244",
+                                                         "byte":  10807913
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.89",
                          "data":  "2026-12-22",
                          "nuovo":  [
