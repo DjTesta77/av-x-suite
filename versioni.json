@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.64",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi delle coppie: quando donatore e target stanno su dischi diversi, l\u0027audio dei due si legge insieme invece che uno dopo l\u0027altro (sullo stesso disco resta una lettura alla volta, per non rallentare i dischi meccanici).",
+                                          "Scansione della Libreria: le cartelle di dischi diversi si leggono insieme.",
+                                          "SubPolyLab: riconoscimento del testo dei sottotitoli in immagine (PGS, VobSub) fino a 6 lavori insieme invece di 4, sui computer con molti processori."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.64/AVX-Suite-Windows-2.64.zip",
+                                                           "sha256":  "3b35d756b5d4ab8c9982b52272371595dafb5befede064fa88ee6c745beb76ae",
+                                                           "byte":  8502381
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.64/AVX-Suite-macOS-2.64.zip",
+                                                         "sha256":  "5c0d67ad5b02eabf38d49a555285e0f0c8f9fefb7b6ca184fb8966be5457a01a",
+                                                         "byte":  10654490
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.63",
                          "data":  "2026-12-21",
                          "nuovo":  [
