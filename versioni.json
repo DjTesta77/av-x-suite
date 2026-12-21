@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.88",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Confronto delle copie, «Dettaglio vero»: il numero si calcola in un altro modo. Prima misurava quanto sono marcati i contorni, e un 720p (che rimpicciolendo li accentua) poteva segnare più di un 1080p migliore. Ora conta quanta immagine vera c\u0027è fascia per fascia, fino alla risoluzione del file, pesando di più il dettaglio fine: non dipende più dal contrasto. Non serve rifare le analisi."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.88/AVX-Suite-Windows-2.88.zip",
+                                                           "sha256":  "58363d64b18e3f4efe0867b738bd319b88a76ce0c565dcb7302b405e00b870ca",
+                                                           "byte":  8667638
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.88/AVX-Suite-macOS-2.88.zip",
+                                                         "sha256":  "82b5ba04a1b4c2513834e91a7d891579352855de6af8e54675e03401b729a3a9",
+                                                         "byte":  10801625
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.87",
                          "data":  "2026-12-21",
                          "nuovo":  [
