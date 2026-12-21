@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.70",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Registi: a fine lettura delle filmografie si leggono i nomi dei registi non riusciti; aprendo il regista si vede il motivo (es. nessun film associato a TMDb)."
+                                   ],
+                         "corretto":  [
+                                          "Registi: se il film usato per trovare il regista non è più su TMDb, la filmografia si legge dall\u0027ID del regista nella scheda NFO o dagli altri suoi film, invece di fallire.",
+                                          "I contatori di avanzamento (registi, generi, raccolte) non hanno più i puntini finali, che facevano sembrare «3» un «30» o un «300».",
+                                          "Aggiornamenti: la finestra si apre con le novità in cima."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.70/AVX-Suite-Windows-2.70.zip",
+                                                           "sha256":  "778a9914d0f867cbdc989767ed719d9c67f2e058ba25aa206c957196eb88d227",
+                                                           "byte":  8525645
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.70/AVX-Suite-macOS-2.70.zip",
+                                                         "sha256":  "4c0f043428b7cfe497dd20a92d28db432d3b72a102397077c7d681ec8ae875e0",
+                                                         "byte":  10678401
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.69",
                          "data":  "2026-12-21",
                          "nuovo":  [
