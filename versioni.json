@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.73",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: i film divisi in più file (DVD1/DVD2, CD1/CD2, Parte 1/Parte 2, pt1…) sono riconosciuti come parti dello stesso film, non come copie doppie, e non vengono mai toccati da «Elimina tutte le copie che non offrono nulla».",
+                                       "«Unisci in un solo file» (nel film) e «Unisci i film divisi in parti» (per tutti): le parti diventano un solo MKV senza ricodifica, solo se su TMDb il film è un\u0027unica opera della durata di tutte le parti insieme e se ogni parte ha le stesse tracce. Dopo il controllo della durata le parti vanno nel Cestino; scheda, locandina e sottotitoli della prima passano al nuovo file.",
+                                       "Libreria: «Titoli inglesi nelle schede» aggiunge alle schede NFO vecchie solo la riga \u003cenglish_title\u003e, nel punto e con le maiuscole di TinyMediaManager; le schede che lo hanno già non si toccano."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.73/AVX-Suite-Windows-2.73.zip",
+                                                           "sha256":  "148a146a34d23b13495d0a4da39907d06773eb357e2cc9f3108b98531a2fa824",
+                                                           "byte":  8549763
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.73/AVX-Suite-macOS-2.73.zip",
+                                                         "sha256":  "83a7bf5f9d550806b89607433ec03c84bf361756e6c981bc9947f7e355f4585e",
+                                                         "byte":  10702485
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.72",
                          "data":  "2026-12-21",
                          "nuovo":  [
