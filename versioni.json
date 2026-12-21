@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.57",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: i titoli in cui ogni copia è un\u0027edizione diversa non sono più doppioni e spariscono dall\u0027elenco normale (film ed episodi). Li ritrovi spuntando «Edizioni diverse». Se in un titolo restano due copie della stessa edizione, resta fra i duplicati per confrontarle.",
+                                       "Libreria: nelle copie di un film compare l\u0027edizione di ognuna; il confronto (TARGET, DONATORE…) si fa solo fra copie della stessa edizione, e quando ogni copia è un\u0027edizione diversa la sezione si chiama «Edizioni del film»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.57/AVX-Suite-Windows-2.57.zip",
+                                                           "sha256":  "9fee4eb8e8de56fd56ef0743c10818a288cd114bbde62771ea0f0d3701c13641",
+                                                           "byte":  8470097
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.57/AVX-Suite-macOS-2.57.zip",
+                                                         "sha256":  "45fa1efdc5861be3642d7f0ac98a471045ce235d41a9fb1e92898d1fbb6c050a",
+                                                         "byte":  10622138
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.56",
                          "data":  "2026-12-21",
                          "nuovo":  [
