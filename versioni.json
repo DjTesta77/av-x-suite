@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.79",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Richiesta di licenza: anche la propria email e, facoltativo, di cosa ci si occupa o cosa ci appassiona; nella mail compaiono anche il sistema (Windows o macOS) e la versione. Nella finestra è scritto che questi dati arrivano solo a Valerio, nella mail che invia la persona stessa."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.79/AVX-Suite-Windows-2.79.zip",
+                                                           "sha256":  "19c01f63a4f91ed734f2400cf08af6007d0a5953066e34c6744d7b04275be35f",
+                                                           "byte":  8593365
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.79/AVX-Suite-macOS-2.79.zip",
+                                                         "sha256":  "4169cce5cd5f6a12113692ad2a887fb1ec105d892f6661864de654ddb752da60",
+                                                         "byte":  10746865
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.78",
                          "data":  "2026-12-21",
                          "nuovo":  [
