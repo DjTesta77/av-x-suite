@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.68",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Libreria, «Aggiorna archivio»: risolto l\u0027errore «Archivio non creato: impossibile aggiungere il tipo» della 2.64 (una riga non accettata dal compilatore di Windows PowerShell). Controllato con lo stesso compilatore di Windows.",
+                                          "Analisi del video: niente più lunghe attese su copie di edizioni diverse (es. Director\u0027s Cut contro versione cinematografica): l\u0027allineamento veloce prova tutte le tracce audio della copia, e quando le edizioni sono diverse non si lancia più il confronto completo di SyncX (minuti) solo per l\u0027analisi. Una copia non allineata resta senza giudizio solo lei, le altre del titolo no."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.68/AVX-Suite-Windows-2.68.zip",
+                                                           "sha256":  "70a083a149ff1b98ec5e9ef63e1057d93708d528e756f283e470760a50edc58b",
+                                                           "byte":  8511294
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.68/AVX-Suite-macOS-2.68.zip",
+                                                         "sha256":  "f79000a8edd4b8b79a49675e53b6d134d397dd2eccbe1f26806930dce0f6e2df",
+                                                         "byte":  10663400
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.67",
                          "data":  "2026-12-21",
                          "nuovo":  [
