@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.60",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Duplicati: battute dei sottotitoli anche per i file che non le dichiarano. Si contano in sottofondo solo dove servono al confronto (sottotitoli in italiano, inglese, spagnolo, portoghese o francese presenti in più copie dello stesso titolo), leggendo il file una volta sola; il risultato resta salvato. In pausa quando SXS lavora."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.60/AVX-Suite-Windows-2.60.zip",
+                                                           "sha256":  "362682cebb846be66190ccec495178344e68b1878fdcec65c6bc2a2eafb4e3c9",
+                                                           "byte":  8485154
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.60/AVX-Suite-macOS-2.60.zip",
+                                                         "sha256":  "c7fb72842421183b83a8ef14b8dc919756bf55ff42321c1b8025fc2adef68ffe",
+                                                         "byte":  10637258
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.59",
                          "data":  "2026-12-21",
                          "nuovo":  [
