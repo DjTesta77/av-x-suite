@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.74",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Libreria, Serie TV: «Dividi le puntate doppie» trova i file con più episodi, sia dal nome (1x01-02, S01E01-E02, S01E01E02…) sia perché durano quanto due episodi e quello dopo manca anche se il nome ne indica uno solo, e li divide in un file per episodio.",
+                                       "Divisione senza ricodifica e solo dove il confine è sicuro: capitolo del file oppure stacco nero con silenzio vicino al punto indicato dalle durate degli episodi su TMDb. Controlli prima di toccare l\u0027originale: durate degli episodi, somma uguale al file intero, tutte le tracce in ogni parte. Poi l\u0027originale va nel Cestino, ogni episodio prende nome (regole di rinomina) e scheda NFO da TMDb. I file incerti restano come sono, con il motivo."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.74/AVX-Suite-Windows-2.74.zip",
+                                                           "sha256":  "837b225e4ff9eadf17ecb59cad5c442c210634e456f27f82285c1060ef2f950c",
+                                                           "byte":  8565488
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.74/AVX-Suite-macOS-2.74.zip",
+                                                         "sha256":  "c4faba23000d24b7dc6211ce0d4fa150948c712f462a4279d15cc0c297632472",
+                                                         "byte":  10718364
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.73",
                          "data":  "2026-12-21",
                          "nuovo":  [
