@@ -2,6 +2,28 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.77",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Licenza: in basso a destra «Licenza da attivare» apre la finestra della licenza con il codice di questo computer, «Copia il codice» e «Richiedi la licenza» (mail già scritta per Valerio: basta premere Invia). La licenza ricevuta si incolla nella stessa finestra. Due licenze separate: SyncX Studio, e SubX Ultra + AudioX Ultra. Il controllo avviene una volta all\u0027avvio, senza rete, e non rallenta nessun lavoro. In questa versione la licenza non è ancora obbligatoria."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.77/AVX-Suite-Windows-2.77.zip",
+                                                           "sha256":  "c6025c549b0bcf41c3238f4dbb763cd392f88130ab1beb9f801bf64bd9d13df3",
+                                                           "byte":  8590120
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.77/AVX-Suite-macOS-2.77.zip",
+                                                         "sha256":  "013f2b3f87c6ff550483b2e72defdae31e8c1ba7f5c7f7e55553929dad8c958d",
+                                                         "byte":  10743628
+                                                     }
+                                       }
+                     },
+                     {
                          "versione":  "2.76",
                          "data":  "2026-12-21",
                          "nuovo":  [
