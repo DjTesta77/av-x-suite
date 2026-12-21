@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.85",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Analisi del video rifatta da capo: le copie si confrontano fra loro negli stessi fotogrammi. Si misura il dettaglio vero (quello che segue il movimento dell\u0027immagine) fascia per fascia, fino al 4K; grana o rumore aggiunti e contrasto aumentato non vengono più scambiati per dettaglio, e un video ingrandito da una risoluzione più bassa si riconosce.",
+                                       "Nel confronto delle copie: «Risoluzione reale» (quanto dettaglio c\u0027è davvero, non quello dichiarato), «Dettaglio vero» e «Pulizia».",
+                                       "Riconosce da sola l\u0027area utile (bande nere), le copie con quadro diverso (una ritagliata rispetto all\u0027altra), quelle a 25 fotogrammi contro 24 e i tratti sfasati, ritrovati con l\u0027audio. A parità di immagine preferisce la copia alla velocità originale del film.",
+                                       "Coppie con dubbi: quando l\u0027analisi non può decidere con sicurezza (segnali contrastanti, copia migliore ma senza HDR o ritagliata, video non confrontabile) la coppia viene saltata nei lavori automatici e resta nell\u0027elenco da decidere con te. Nessuna copia viene eliminata né usata come target nel dubbio.",
+                                       "Le analisi del video fatte con le versioni precedenti non sono più considerate valide: si rifanno da sole con il metodo nuovo."
+                                   ],
+                         "corretto":  [
+                                          "Sincronizzazione, audio con poca dinamica (registrazioni TV molto compresse): la verifica continua scambiava quasi tutto per silenzio e poteva spostare un tratto giusto di decine di secondi. Ora il suono udibile non è più trattato come silenzio e un tratto lungo dove non si è potuto misurare nulla resta com\u0027era."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.85/AVX-Suite-Windows-2.85.zip",
+                                                           "sha256":  "e22ac13e912a6597c8af755427038892ef9c0c5cb6191d395563c75073261ba0",
+                                                           "byte":  8659452
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.85/AVX-Suite-macOS-2.85.zip",
+                                                         "sha256":  "e81856ff9f71e0544e0349445a021d601fa768bd1d43b61c08efb8b446d32f87",
+                                                         "byte":  10793438
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.84",
                          "data":  "2026-12-21",
                          "nuovo":  [
