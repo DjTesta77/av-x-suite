@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.86",
+                         "data":  "2026-12-21",
+                         "nuovo":  [
+                                       "Analisi del video, più prudente dove serve: se una copia ha più bitrate ma l\u0027altra ha chiaramente più dettaglio, la coppia va fra quelle da decidere con te invece di scegliere per il bitrate. Lo stesso quando la copia che risulta migliore ha una risoluzione più bassa dell\u0027altra.",
+                                       "La grana conta contro una copia solo quando è davvero tanta: la grana normale di un Blu-ray non la fa più perdere contro una copia lisciata.",
+                                       "Copie pari all\u0027analisi: la risoluzione si conta sull\u0027area utile dell\u0027immagine, non sulle bande nere dentro il file.",
+                                       "Windows: le cartelle delle app e della Suite hanno la loro icona in Esplora file anche nelle copie installate dal pacchetto (compare al primo avvio)."
+                                   ],
+                         "corretto":  [
+                                          "Il motivo «rumore o grana aggiunti» compariva anche per copie con la sola grana del film: ora dice «molta grana o rumore» e solo nei casi netti."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.86/AVX-Suite-Windows-2.86.zip",
+                                                           "sha256":  "8e087d10ae08ae0096ec67733b2643ac1466246e60d017aef1411a22480eb6b6",
+                                                           "byte":  8663945
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.86/AVX-Suite-macOS-2.86.zip",
+                                                         "sha256":  "e4fa2e5ecb0ab19ad5e8eae503183056d7acea79c5cb2e50fc1d9aadcce2dcf3",
+                                                         "byte":  10797929
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.85",
                          "data":  "2026-12-21",
                          "nuovo":  [
