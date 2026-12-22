@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.97",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Battute dei sottotitoli: prima comparivano solo quando il file le dichiarava (file scritti da MKVToolNix). Ora, quando il numero manca, SXS lo ricava dall\u0027indice del file, senza leggerne i dati: è immediato e vale per tutti i sottotitoli, in tutte le lingue, nella pagina di donatore e target e nei Duplicati.",
+                                       "Il numero preso dall\u0027indice è esatto nei file scritti da MKVToolNix. Negli altri (HandBrake, ffmpeg) può essere di poco inferiore, perché due battute con lo stesso inizio possono contare per una: lì compare come «circa», finché la lettura intera del file, che i Duplicati fanno in sottofondo, non lo conferma.",
+                                       "Sottotitoli a immagini PGS: ogni battuta occupa due blocchi (comparsa e scomparsa). Il numero mostrato ora è la metà dei blocchi, con «circa», così si confronta con quello dei sottotitoli di testo.",
+                                       "Nella pagina di donatore e target le battute compaiono anche accanto ai sottotitoli del target.",
+                                       "Duplicati: per le copie già in archivio le battute dall\u0027indice si aggiungono da sole alla prima apertura, prima dell\u0027analisi del video. Con numeri «circa» la freccia del più completo compare solo se la differenza supera il 3%, e un numero «circa» non basta per dire che due tracce sono la stessa."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.97/AVX-Suite-Windows-2.97.zip",
+                                                           "sha256":  "c322e75d5ec1362478cdd18f1ea79368e990a88b68be267d2f1aca595529aff8",
+                                                           "byte":  8722808
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.97/AVX-Suite-macOS-2.97.zip",
+                                                         "sha256":  "3bbeabeef1fe24667be3f5ae483ac7db10070e1e3f7520889fe62671eff8ff1b",
+                                                         "byte":  10856792
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.96",
                          "data":  "2026-12-22",
                          "nuovo":  [
