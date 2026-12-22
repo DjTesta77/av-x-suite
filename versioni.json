@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.91",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Analisi del video, film scuri o in bianco e nero: le scene buie ai lati potevano essere scambiate per bande nere in una sola delle due copie, e a quel punto i fotogrammi non combaciavano più («troppi pochi punti confrontabili»). Ora l\u0027area utile si misura in più punti del film e, fra copie con le stesse dimensioni, è per forza la stessa. I titoli scartati per questo motivo vengono ripresi da soli."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.91/AVX-Suite-Windows-2.91.zip",
+                                                           "sha256":  "afeaef81236dbd209d0118d13d8403e8e25cc55f190d3be9ec7c7c1ccc78924d",
+                                                           "byte":  8675224
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.91/AVX-Suite-macOS-2.91.zip",
+                                                         "sha256":  "e8729a6455623662191e5b5727087ace941ba3242a7cbf586fc5bc62d4994667",
+                                                         "byte":  10809209
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.90",
                          "data":  "2026-12-22",
                          "nuovo":  [
