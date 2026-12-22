@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.13",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Sottotitoli doppi: se due tracce della stessa lingua hanno lo stesso testo e gli stessi tempi in tutte le battute, SXS ne sceglie una sola e toglie la spunta alle altre. Vale in Donatore + target, File singoli e Transcodifica.",
+                                       "I nomi dei sottotitoli seguono sempre la regola della suite (FULL ENG, SDH ENG, FORCED ENG): le etichette sbagliate o inutili scritte nel file non compaiono più, né sullo schermo né nel file finale.",
+                                       "Commenti e descrizioni vere, come «Latin American» e «Castilian», restano. I sottotitoli a immagini (PGS) non vengono mai tolti da soli.",
+                                       "Donatore + target: con due video uguali non compare più l\u0027invito a scambiarli."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.13/AVX-Suite-Windows-3.13.zip",
+                                                           "sha256":  "3b324dc3cdd34269f677eb78f9ef2be6109dfe22a2c9b9d1ced981b8617cb3db",
+                                                           "byte":  9882546
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.13/AVX-Suite-macOS-3.13.zip",
+                                                         "sha256":  "7476c25ae428c0cdb29741cec9254d27b49787ff1035e1a2826441af52386176",
+                                                         "byte":  12016532
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.12",
                          "data":  "2026-12-23",
                          "nuovo":  [
