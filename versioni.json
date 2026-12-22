@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.02",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Transcodifica più rapida: con NVEnc anche la lettura del film passa alla scheda video, che la fa meglio del processore. Il file ottenuto è identico e il computer resta libero. La velocità predefinita diventa «Medium»: nelle prove il bitrate è lo stesso di «Slow» e la differenza di qualità non si vede. «Slow» resta nel menu.",
+                                       "Transcodifica, fine del lavoro: l\u0027audio si converte e le tracce si copiano mentre la scheda video codifica, leggendo il film una volta sola. Prima, su un disco meccanico, dopo il video servivano altri 15 minuti abbondanti.",
+                                       "Duplicati, «Aggiorna elenco» non si ferma più verso la fine: la pausa nasceva dalle cartelle con migliaia di film, che ora si confrontano subito.",
+                                       "Donatore + target: il target può essere anche AVI, MP4 o TS. Prima il lavoro si fermava con «Questa versione richiede un target Matroska/MKV». Il file finale è un MKV e il video non viene ricodificato.",
+                                       "Donatore + target: corretto un errore di calcolo che ogni tanto interrompeva la sincronizzazione («Impossibile convertire l\u0027argomento val2…»).",
+                                       "Duplicati e Donatore + target: i file incompleti (per esempio una puntata di 3 minuti accanto a una di 58) vengono riconosciuti e segnalati subito, senza tentare la sincronizzazione. Lo stesso per due parti dello stesso film.",
+                                       "Film in più parti: si riconoscono anche «Atto I» e «Atto II», pure quando stanno prima dell\u0027anno."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.02/AVX-Suite-Windows-3.02.zip",
+                                                           "sha256":  "be9463e652ff138884964c4323535f9d4dab8dcfcad53ed0c43455d85e62d518",
+                                                           "byte":  9087028
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.02/AVX-Suite-macOS-3.02.zip",
+                                                         "sha256":  "f926f8b56eca2098a1ae82229bd27bbf6c1aeb6d8f9120df737d35bb7858489e",
+                                                         "byte":  11221013
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.01",
                          "data":  "2026-12-22",
                          "nuovo":  [
