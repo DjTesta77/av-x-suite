@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.98",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Trascrivi audio, rifatto: le battute escono già da sottotitolo. Due righe da 42 caratteri al massimo, una battuta per ogni frase quando c\u0027è una pausa, e ogni battuta comincia quando la voce comincia. Prima whisper scriveva frasi lunghe su una riga sola e, dopo un silenzio, una battuta poteva restare a schermo anche per minuti.",
+                                       "Come: il rilevatore di voce della Suite trova i dialoghi, a whisper vanno solo quelli e ogni frase torna sui tempi veri; nessuna battuta attraversa più un silenzio. Misurato su nove spezzoni di film in cinque lingue, rispetto ai sottotitoli veri: l\u0027inizio delle battute è a 0,16 secondi da quello vero (prima 0,38; con il motore di Subtitle Edit 0,28), le parole scritte dove nessuno parla scendono da 10 a 2 per spezzone, le parole sbagliate restano uguali (24%, come con il motore di Subtitle Edit). Un film di due ore, con una scheda RTX 4060: meno di 4 minuti.",
+                                       "Modello: «Trascrivi audio» usa Whisper Large v3 Turbo su tutti i computer. Prima, senza Off Grid AI, usava il modello Base, che sbaglia quasi il doppio. Se il modello manca, l\u0027app lo scarica da sola alla prima trascrizione (547 MB, una volta).",
+                                       "Più scelte nel riquadro di «Trascrivi audio». Modello: «Automatico» (consigliato) oppure, per i computer senza scheda grafica, Whisper Small (circa il doppio più veloce sul processore, meno preciso) e Whisper Base (oltre quattro volte più veloce, sbaglia molto di più); quelli che mancano si scaricano al primo uso. Su Windows anche dove calcolare: automatico, solo processore, scheda grafica anche se integrata.",
+                                       "Scheda grafica: oltre alle NVIDIA con CUDA, con Off Grid AI installato whisper.cpp usa anche le altre schede dedicate (Vulkan: sulla RTX 4060 va veloce come CUDA). Se la scheda grafica non riesce, la trascrizione riparte da sola sul processore e lo dice.",
+                                       "Faster-Whisper-XXL, il motore di Subtitle Edit: chi lo ha già (serve una scheda NVIDIA) può usarlo da qui. Nel menu del motore si indica una volta dov\u0027è faster-whisper-xxl.exe. Non è nel pacchetto e non viene scaricato dall\u0027app.",
+                                       "Off Grid AI: anche le sue trascrizioni passano dalla stessa divisione in battute e righe. Alla fine il riquadro dice quanto tempo è servito.",
+                                       "Nella barra della sincronizzazione il menu «Trascrizione» sceglie solo fra whisper.cpp della Suite e Off Grid AI (vale per le zone incerte); modello, scheda grafica e Faster-Whisper-XXL si scelgono nel riquadro di «Trascrivi audio».",
+                                       "Duplicati, «Dettaglio vero»: il numero ora misura quanta immagine vera c\u0027è in ogni fascia di finezza e la grana non lo abbassa più. Nei film con molta grana premiava la copia più lisciata: per Il posto delle fragole, Donne in attesa e L\u0027ora del lupo ora il numero più alto è quello del Blu-ray 1080p (103 contro 85, 91 contro 82, 104 contro 91). I numeri cambiano scala: non si confrontano con quelli di prima.",
+                                       "Duplicati, verdetto dell\u0027analisi del video: il bitrate usato nel confronto è quello del solo video. Per i file che non lo dichiarano (per esempio le ricodifiche AV1 di HandBrake) veniva contato anche l\u0027audio, e un AV1 a 1.550 kbps con due audio risultava «più del doppio» di un HEVC a 1.530. Non serve rifare l\u0027analisi: su 647 titoli già analizzati cambiano 45 verdetti.",
+                                       "Duplicati: un 1080p non viene più sospettato di «contrasto aumentato» contro una copia con poco più di metà delle righe (lì è risoluzione vera: 12 dubbi in meno); e una copia con i contorni più marcati ma più del doppio del bitrate dell\u0027altra non perde più da sola contro la copia povera: quella coppia resta da decidere a occhio."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.98/AVX-Suite-Windows-2.98.zip",
+                                                           "sha256":  "2fb63841808a39a6fd32d70e2df8468b6b1cd61d04ca4967ada28c533d0ccf06",
+                                                           "byte":  8783924
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.98/AVX-Suite-macOS-2.98.zip",
+                                                         "sha256":  "354be820774cfc5dce9efe0a0989404a6eea6dbaf42c31e8d95cc4c8ad428155",
+                                                         "byte":  10917911
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.97",
                          "data":  "2026-12-22",
                          "nuovo":  [
