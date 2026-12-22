@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.93",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Duplicati, «Togli le lingue fuori dalle cinque»: per le copie MKV già lette riscrive il file senza l\u0027audio in una lingua diversa da italiano, inglese, spagnolo, portoghese e francese (solo dove c\u0027è l\u0027italiano) e senza i sottotitoli in altre lingue. Nessuna ricodifica: video, altre tracce, capitoli e allegati restano; il file nuovo viene controllato, poi l\u0027originale va nel Cestino e il nuovo prende il suo nome. Prima di partire mostra l\u0027elenco e chiede conferma. Le tracce senza lingua dichiarata non si toccano, e l\u0027analisi del video già fatta resta valida."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.93/AVX-Suite-Windows-2.93.zip",
+                                                           "sha256":  "a8a1b416430b5d861418381fe739deac30f4a0d51b96531d4b9b9e09ae57c781",
+                                                           "byte":  8686985
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.93/AVX-Suite-macOS-2.93.zip",
+                                                         "sha256":  "cf0c618d1a8c7711d8dbea84f69a28bead17ce9a9932073639d7263ed1c1e48b",
+                                                         "byte":  10820969
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.92",
                          "data":  "2026-12-22",
                          "nuovo":  [
