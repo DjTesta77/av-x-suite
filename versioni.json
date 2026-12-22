@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.94",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Riconoscimento della lingua di un audio senza lingua dichiarata, più affidabile. I campioni si scelgono dove c\u0027è davvero parlato: il rilevatore di voce esamina dodici punti del film e si ascoltano i sei con più voce. Si usa il modello più capace che c\u0027è (Whisper Large v3 Turbo di Off Grid AI, se installato, invece del modello base). Se il film ha una lingua originale nota, una lingua vicina riconosciuta per errore (norvegese o danese in un film svedese) viene ricondotta all\u0027originale; una delle cinque lingue riconosciuta non si corregge mai."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.94/AVX-Suite-Windows-2.94.zip",
+                                                           "sha256":  "3b1c73d5d70cf25b3a5673570d9ce7a88398ec995b1cee23bc0722b34fe802a2",
+                                                           "byte":  8691596
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.94/AVX-Suite-macOS-2.94.zip",
+                                                         "sha256":  "00aa19963410f259a1c943efd1cbca0044ffa9146fe66df03b547ccdb8e4c51f",
+                                                         "byte":  10825580
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.93",
                          "data":  "2026-12-22",
                          "nuovo":  [
