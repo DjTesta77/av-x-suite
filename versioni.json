@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.95",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Riconoscimento della lingua dell\u0027audio: il modello preferito è Whisper Large v3 Turbo della Suite (file ggml-large-v3-turbo nella cartella «AV-X Suite\\whisper» dell\u0027utente o in quella dell\u0027app). Se manca o non risponde si passa da soli a quello di Off Grid AI, e in ultima scelta al modello base.",
+                                       "Più rapido: quando tre campioni sono sicuri e d\u0027accordo fra loro, il riconoscimento si ferma lì invece di ascoltarli tutti e sei."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.95/AVX-Suite-Windows-2.95.zip",
+                                                           "sha256":  "e57c328d7aac6dda883d429a6434e5513ecf0f8b211de5f06c47def102c657fb",
+                                                           "byte":  8693479
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.95/AVX-Suite-macOS-2.95.zip",
+                                                         "sha256":  "c5ff9ad01bee638194e1e16851282d813c7a8069220e653f8d8f35acee008b10",
+                                                         "byte":  10827464
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.94",
                          "data":  "2026-12-22",
                          "nuovo":  [
