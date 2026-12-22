@@ -2,6 +2,41 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.01",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Transcodifica, errore «Codec o profondità del campione inattesi» corretto: succedeva con i film che hanno la copertina dentro il file. HandBrake la copiava nel campione e la Suite la scambiava per un secondo video. Ora la copertina viene ignorata.",
+                                       "Transcodifica, nuovo obiettivo «Punto ideale», già scelto in partenza: la Suite prova pochi secondi presi da tutto il film a CQ diversi, misura quanto il risultato somiglia all\u0027originale e si ferma dove salire ancora non si vede più. Non c\u0027è una dimensione uguale per tutti: un cartone animato si ferma presto, un film con molta grana più tardi. Ci sono anche «qualità più alta», per i capolavori, e «file più leggero». Se il file è già al suo punto ideale la Suite lo dice e non lo transcodifica.",
+                                       "Transcodifica, calcolo del CQ rifatto: la Suite prova 100 pezzi da 2 secondi scelti in base alla difficoltà delle scene (48 se lavora la CPU). Li copia dal film una volta sola e i risultati restano in archivio: cambiare obiettivo dopo è quasi immediato e i titoli in coda non vengono più ricalcolati quando arriva il loro turno. A ogni transcodifica finita la previsione si corregge da sola. Con un intervallo di bitrate le AI propongono il loro CQ mentre la scheda video lavora, senza allungare l\u0027attesa, e a decidere è la misura; con il «Punto ideale» le AI non servono.",
+                                       "Transcodifica, ogni film ha il suo obiettivo: si sceglie nella sua scheda e si può cambiare anche dopo aver premuto «Calcola il CQ con le AI e accoda tutti», durante l\u0027analisi oppure nella coda finale finché il film non è partito.",
+                                       "Transcodifica, scheda del film: un solo pulsante «Calcola CQ con le AI e accoda», che usa tutte le AI disponibili. Righe di audio e sottotitoli pulite, senza ripetizioni («ITA - DTS-HD MA · 2.0 stereo · 48 kHz · 24 bit · 1841 kbps»), con gli stessi colori di Duplicati, le lingue mancanti in rosso e sempre il numero delle battute dei sottotitoli. Dimensioni in GB e HEVC scritto H265.",
+                                       "Transcodifica, audio DTS: il formato consigliato è sempre Opus. Restano com\u0027erano solo le tracce con audio a oggetti (Dolby Atmos e DTS:X), che Opus non può conservare.",
+                                       "Libreria, «Modifica scheda»: doppio clic sul nome di un film e si apre a tutto schermo la finestra con tutte le informazioni della scheda NFO, divise in «Dettagli», «Dettagli 2» e «Cast e personale». Si corregge quello che serve e si salva: nel file cambiano solo le voci modificate. Se la modifica riguarda qualcosa che compare nel nome del file, il file viene rinominato; la casella accanto a «Salva» permette di non farlo.",
+                                       "Libreria, «Completa i titoli con IMDb»: per i film a cui manca il titolo originale in caratteri latini o il titolo inglese la Suite legge gli elenchi ufficiali di IMDb e completa i tre titoli (italiano, originale, inglese). Quando un titolo originale in ideogrammi non ha una forma latina si usa il titolo italiano, oppure quello inglese.",
+                                       "Libreria, «Sistema i sottotitoli» anche per i film e per il singolo episodio: un solo pulsante che cerca in rete i sottotitoli mancanti, se non li trova li crea dall\u0027audio e li traduce. Fermando il puntatore c\u0027è la spiegazione. I pulsanti di prima ci sono ancora.",
+                                       "Libreria, tre filtri nuovi su tutti i film: «Senza sottotitoli», «Audio non in italiano» e «Transcodifica suggerita». Le etichette accanto ai pulsanti ora compaiono in ogni scheda, anche quando è tutto a posto («Completi», «Non serve»).",
+                                       "Libreria, film in più parti: si riconoscono anche «Parte 1», «Parte I», «Prima parte», «Blu-ray 1», «Disco 1», «1° tempo» e «1 di 2».",
+                                       "Libreria, «Associa a TMDb»: è tornata la casella per non rinominare il file. Resta come l\u0027hai lasciata l\u0027ultima volta.",
+                                       "Duplicati: la cornice blu della scheda scelta non è più tagliata in alto."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.01/AVX-Suite-Windows-3.01.zip",
+                                                           "sha256":  "9be1b8fec1a2a13922ab3cac514b68fe86c97042eb26c3e442a768d5cd5c4a33",
+                                                           "byte":  9073828
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.01/AVX-Suite-macOS-3.01.zip",
+                                                         "sha256":  "4c02b74de357fac7e55d4d3c35ae329531aaf32031b672472cb377797f1f720a",
+                                                         "byte":  11207813
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.0",
                          "data":  "2026-12-22",
                          "nuovo":  [
