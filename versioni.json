@@ -2,6 +2,44 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.0",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Libreria, film divisi in più file (DVD1 e DVD2, CD1 e CD2, Parte 1 e 2): ora vengono riconosciuti come le parti di una sola copia e non più come doppioni. Sulla locandina compare «2 DVD» (o CD, parti) e nella scheda c\u0027è la sezione «Parti del film», con la dimensione e la durata totali. Valgono anche quando un file ha perso il segno nel nome (per esempio il primo DVD rinominato senza «DVD1») o quando i segni mancano del tutto: in quei casi la Libreria controlla che le durate, sommate, diano la durata del film su TMDb.",
+                                       "Da «Parti del film» si sistemano i nomi con un clic (stesso nome per tutte le parti, con « - DVD1», « - DVD2» in fondo, come li vogliono Plex, Kodi, Jellyfin ed Emby) e si uniscono le parti in un solo file. Anche Duplicati tratta le parti come una copia sola: non le propone più per l\u0027eliminazione né per il confronto.",
+                                       "«Titolo italiano da applicare»: corretti i casi che non si rinominavano. Due film venivano saltati per un avviso innocuo di ffmpeg sull\u0027audio MP3, scambiato per un errore. I film in due DVD venivano rifiutati perché il nome nuovo era lo stesso per i due file: ora si rinominano insieme. Un file che non si apre viene detto in chiaro («è rovinato o incompleto, va scaricato di nuovo») anche nella sua scheda.",
+                                       "Scheda di ogni film: stesse informazioni e stesso ordine del confronto fra copie, per tutta la Libreria e non solo per i doppioni. In cima la dimensione totale, poi durata, FPS, bitrate, codec, qualità, dimensioni, capitoli, audio e sottotitoli. Verde vuol dire bene, giallo attenzione, rosso problema: bitrate basso o molto alto per la risoluzione, durata diversa da quella del film, codec vecchio, risoluzione bassa, lingua non indicata. Fermando il puntatore su un colore si legge il motivo.",
+                                       "Quello che manca è scritto in rosso: «manca: italiano» accanto all\u0027audio, «mancano: italiano, inglese» accanto ai sottotitoli. I pulsanti lo dicono: «Scarica e traduci» su «Sottotitoli con SubPolyLab», «Consigliata» (rosso) o «Utile» (giallo) su «Trascrivi audio e traduci», «Suggerita» su «Prepara transcodifica» quando il file è molto grande per la sua risoluzione. Le lingue che devono esserci si scelgono nella scheda («Lingue richieste … Cambia»): audio nella prima, sottotitoli in tutte.",
+                                       "«Trascrivi audio e traduci»: nel riquadro c\u0027è «Poi traduci in» con la lingua. Finita la trascrizione si apre SubPolyLab con il sottotitolo appena creato e la lingua già scelta.",
+                                       "«Associa a TMDb» per i film: il file viene sempre rinominato con le regole della Suite; la casella «Rinomina il file come TMM» non c\u0027è più. Se la rinomina non riesce l\u0027associazione viene fatta lo stesso e lo si dice alla fine.",
+                                       "Caratteri latini: nomi di registi e attori e titoli originali scritti in cirillico, giapponese, coreano, greco e altri alfabeti ora compaiono in caratteri latini, nella Libreria, nella scelta del film e nelle schede NFO nuove. Si usa la forma latina di TMDb quando c\u0027è, altrimenti la traslitterazione. Per le schede già scritte c\u0027è il pulsante «Caratteri latini nelle schede», che cambia solo quei campi. Gli ideogrammi senza una forma latina su TMDb restano come sono.",
+                                       "Serie TV: sotto ogni titolo c\u0027è il numero delle stagioni presenti, verde se ci sono tutte quelle uscite, giallo se ne mancano («2 stagioni su 3»), e in rosso gli episodi mancanti («mancano 4 episodi»). Nella scheda della serie lo stesso riepilogo, con i numeri degli episodi che mancano stagione per stagione e le stagioni mancanti segnate. Nuovi filtri: «Stagioni o episodi mancanti» per le serie e «Divisi in più file» per i film. Il confronto si fa con TMDb e conta solo gli episodi già andati in onda; se la numerazione dei file non è quella di TMDb la Libreria lo dice e non giudica.",
+                                       "Episodi: scegliendo un episodio si vede la stessa scheda dei film, con colori, mancanze in rosso e gli stessi pulsanti con le etichette. Sulle tessere degli episodi un bollino rosso segna quelli che non si possono seguire (né audio né sottotitoli in una lingua richiesta), giallo quelli senza sottotitoli in una lingua richiesta. Contano anche i sottotitoli nei file accanto all\u0027episodio.",
+                                       "Stagione intera, quattro pulsanti nuovi: «Scarica i sottotitoli mancanti» (li cerca in rete, li confronta con la voce dell\u0027episodio, tiene il migliore per lingua, corregge i tempi e li scrive accanto all\u0027episodio), «Trascrivi audio intera stagione» (anche con la traduzione subito dopo), «Traduci sottotitoli con SubPolyLab» (stessi tempi, testo tradotto; con l\u0027AI locale la stagione si apre in SubPolyLab come serie) e «Verifica sottotitoli e audio» (misura i tempi di tutti i sottotitoli e, se vuoi, scrive le copie corrette). Ogni pulsante mostra a quanti episodi serve; nella finestra gli episodi a cui serve sono già scelti e si possono aggiungere o togliere; le lingue si scelgono lì. Gli episodi non vengono mai modificati: i sottotitoli nuovi sono file accanto.",
+                                       "Trascrizione sulla scheda grafica per tutti: la Suite ha ora il suo pacchetto Vulkan (whisper.cpp 1.9.6), che si scarica da solo su Windows (12 MB) quando il computer ha una scheda video con i driver Vulkan e non usa già CUDA con Off Grid AI. Funziona con le schede NVIDIA, AMD e Intel Arc senza installare altro. Sul PC di prova (RTX 4060) cinque minuti di audio si trascrivono in 7-10 secondi; con il solo processore serve più di un minuto. Se la scheda non riesce, la trascrizione riparte da sola sul processore.",
+                                       "Sincronizzazione, zone incerte: i dialoghi si trascrivono con il modello più preciso che c\u0027è sul computer (Whisper Large v3 Turbo), sulla scheda grafica se c\u0027è. Prima, senza Off Grid AI, si usava il modello Base del pacchetto, che sbaglia molto di più.",
+                                       "Pulizia automatica: le cartelle di lavoro lasciate dai lavori interrotti (motore, trascrizione, programmi) si cancellano da sole all\u0027avvio e all\u0027inizio di ogni lavoro. Non vengono mai toccate quelle di un lavoro in corso.",
+                                       "Dischi meccanici: su uno stesso disco meccanico parte un solo lavoro lungo alla volta, e gli altri aspettano il loro turno (anche fra le app della Suite). Due letture insieme lo rallentano molto e lo affaticano. Sugli SSD i lavori restano in parallelo. Il tipo di ogni disco viene riconosciuto da solo; un disco di tipo sconosciuto è trattato come meccanico.",
+                                       "ffmpeg: il pacchetto con il decodificatore AV1 veloce, che la Suite scarica quando serve, non era più raggiungibile. È stato ripubblicato e da questa versione l\u0027aggiornamento automatico funziona di nuovo."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.0/AVX-Suite-Windows-3.0.zip",
+                                                           "sha256":  "f73fb00ee02f3c6e0ab7537d4f3a79dbfdf158b9b9272ca07ae47689e6dc8f32",
+                                                           "byte":  8959459
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.0/AVX-Suite-macOS-3.0.zip",
+                                                         "sha256":  "c6526029aa520ca817b242ea73842a5eddfeddd38b4ebe57e1f6d56d25370616",
+                                                         "byte":  11093444
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.99",
                          "data":  "2026-12-22",
                          "nuovo":  [
