@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.12",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Donatore + target decide come Duplicati: se l\u0027analisi del video è fatta vale quella, e l\u0027avviso «scambia» non la contraddice più. Sotto il target leggi quale copia è migliore e perché.",
+                                       "Dettaglio fine, dettaglio vero, pulizia e area utile compaiono anche in Donatore + target, File singoli, Verifica sottotitoli e audio, Transcodifica e Libreria (film, copie ed episodi). Dove mancano c\u0027è il pulsante per misurarli.",
+                                       "Libreria: TARGET, DONATORE e NULLA DA OFFRIRE compaiono subito per i film già letti in Duplicati, senza rileggere i file, e seguono la stessa analisi del video.",
+                                       "Sottotitoli: SXS controlla se le etichette dentro il file sono vere. Un «Forced» con le battute di un sottotitolo completo viene trattato come FULL, e le tracce identiche vengono segnalate. Il file non viene modificato."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.12/AVX-Suite-Windows-3.12.zip",
+                                                           "sha256":  "cbd1b0192cfcdb30d270676dfe5edf5cd42d57876cd8a94ba25938eb9165e27c",
+                                                           "byte":  9867938
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.12/AVX-Suite-macOS-3.12.zip",
+                                                         "sha256":  "f47a2cdef37b24225967f2cd60eadf13c267385a0e032464c98f44268d4b1b4b",
+                                                         "byte":  12001925
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.11",
                          "data":  "2026-12-22",
                          "nuovo":  [
