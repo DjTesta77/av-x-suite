@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.96",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Il modello grande che riconosce la lingua degli audio senza etichetta (Whisper Large v3 Turbo, 547 MB) ora si scarica da solo: all\u0027apertura dell\u0027app, in sottofondo, una volta sola per le tre app, su Windows e su macOS. Sta in «AV-X Suite\\modelli» nella cartella dell\u0027utente e resta dopo gli aggiornamenti.",
+                                       "Il file scaricato viene verificato prima di essere usato; uno scaricamento interrotto riprende da dove era arrivato. L\u0027app avvisa quando lo scaricamento parte e quando il modello è pronto.",
+                                       "Se il modello serve a un lavoro prima che sia arrivato, SXS lo scarica in quel momento e aspetta al massimo 10 minuti. Se non arriva usa il modello di Off Grid AI o, in ultima scelta, quello base.",
+                                       "La trascrizione dei sottotitoli non cambia: questo modello serve solo a riconoscere la lingua."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.96/AVX-Suite-Windows-2.96.zip",
+                                                           "sha256":  "594f33d3aafcfc52e0c6723bc1d6fd4906a503e8f005e74a2634f639547bfb86",
+                                                           "byte":  8709078
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.96/AVX-Suite-macOS-2.96.zip",
+                                                         "sha256":  "d070018b1db1cf0fb0847d7a002c43620898af91e5d5e613e7c46cf337fad957",
+                                                         "byte":  10843064
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.95",
                          "data":  "2026-12-22",
                          "nuovo":  [
