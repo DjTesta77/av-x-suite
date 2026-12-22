@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.11",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "«Controlla il labiale» ora corregge: se una traccia è fuori tempo crei un nuovo MKV con quella traccia rimessa a posto. Funziona anche quando il ritardo cresce poco alla volta o cambia da una scena all\u0027altra. L\u0027audio non viene ricodificato e il film resta com\u0027è. Prima di salvare, SXS ricontrolla le labbra e tutto l\u0027audio del file nuovo, dall\u0027inizio alla fine: se la correzione non regge, non scrive nulla.",
+                                       "File singoli rifatto: a sinistra l\u0027elenco dei file e dei lavori, a destra le tracce con gli stessi colori di Libreria e Duplicati. Sulla riga di ogni audio scegli formato e bitrate, con quello consigliato già pronto, ed «Estrai» o «Converti ed estrai» senza scendere in fondo. Le conversioni valgono anche per il nuovo MKV.",
+                                       "Tracce senza lingua (UND): «Riconosci e scrivi la lingua» in File singoli e «Riconosci le lingue mancanti» in Duplicati ascoltano i dialoghi e scrivono l\u0027etichetta dentro il file, senza rifare il film. Se il riconoscimento non è sicuro la traccia resta com\u0027è.",
+                                       "Donatore + target: il pulsante di fine lavoro si chiama «Tieni solo il file nuovo», con scritto sotto che gli originali vanno nel Cestino. Stesso nome anche in Transcodifica.",
+                                       "Donatore + target: nell\u0027elenco a sinistra prima Preparazione, poi In lavorazione, infine Lavorate. Nel menu del bitrate audio compare quello consigliato."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.11/AVX-Suite-Windows-3.11.zip",
+                                                           "sha256":  "80a60f674f50d40fde60d67a5421cba6182817fffa23576484c018c17fdc505a",
+                                                           "byte":  9844083
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.11/AVX-Suite-macOS-3.11.zip",
+                                                         "sha256":  "d4f017685190080c0d1921f07d82dc9f288ab34fb0c4dc13a927181b050fb50a",
+                                                         "byte":  11978069
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.10",
                          "data":  "2026-12-22",
                          "nuovo":  [
