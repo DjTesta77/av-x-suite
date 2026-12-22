@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.92",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Lingue delle tracce del target, regola completa. Audio: italiano, inglese, spagnolo, portoghese e francese restano sempre; un audio in un\u0027altra lingua si toglie solo se nel file finale c\u0027è l\u0027italiano, altrimenti resta (prima veniva tolto sempre, anche quando era l\u0027unico audio utile). Sottotitoli: restano le cinque lingue, le altre si tolgono.",
+                                       "Tracce senza lingua dichiarata: non vengono più scartate in partenza. Restano, il motore ne riconosce la lingua al momento del mux (dal parlato per l\u0027audio, dal testo per i sottotitoli) e solo allora applica la regola; se la lingua non si riconosce, la traccia resta com\u0027è.",
+                                       "Mai un file senza audio per effetto di queste regole: se il donatore non porta audio, quello del target resta."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.92/AVX-Suite-Windows-2.92.zip",
+                                                           "sha256":  "2cdc0dba2fefec073bd8382e6401f6deae0e021c929fae9f2bd4d3251a46d64e",
+                                                           "byte":  8679447
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.92/AVX-Suite-macOS-2.92.zip",
+                                                         "sha256":  "1de0d3ff20f6f91f2031bf03ae6b4f2f9b092c961da932c060b73951cd31762d",
+                                                         "byte":  10813433
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.91",
                          "data":  "2026-12-22",
                          "nuovo":  [
