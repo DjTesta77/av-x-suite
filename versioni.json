@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "2.99",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Duplicati, analisi del video: corretta una regola che in due film faceva scegliere come target la copia che si vede peggio. Quando una copia aveva contrasto e contorni più marcati dell\u0027altra, l\u0027analisi la dava per ritoccata e sceglieva l\u0027altra. Ma fra edizioni diverse dello stesso film la copia più marcata è spesso solo la più bella: un restauro più nitido, oppure molto più bitrate accanto a una ricodifica più morbida. Ora la regola vale solo contro la copia che ha meno bitrate; se la copia più marcata è anche la più ricca, decidono il dettaglio e il bitrate.",
+                                       "I due film, guardati a occhio sui primi piani: Piranha 3D (veniva scelto l\u0027AV1 a 3.900 kbps al posto dell\u0027H.264 a 10.700) e Tacchi a spillo (veniva scelta l\u0027edizione vecchia al posto del restauro, molto più nitido). Controllate allo stesso modo altre nove coppie in cui l\u0027analisi va contro i numeri: lì la scelta regge, oppure la coppia è giustamente un dubbio.",
+                                       "Sui 647 titoli già analizzati cambiano 12 verdetti e i dubbi scendono da 45 a 40. Non serve rifare nessuna analisi: i verdetti si ricalcolano da soli dai dati già salvati.",
+                                       "Nel confronto delle copie il motivo non dice più «contrasto aumentato artificialmente» come cosa certa. Dice: «l\u0027altra ha contrasto e contorni più marcati con meno bitrate: il dettaglio in più può non essere vero».",
+                                       "Sincronizzazione, tracce audio senza lingua dichiarata: il riconoscimento della lingua è molto più rapido e dà le stesse risposte. Sul PC di prova, per ogni traccia: da 29 secondi a 3 con la scheda grafica, a 16 con il solo processore. I dodici spezzoni del film si leggono tutti insieme e i primi tre campioni si ascoltano in un solo passaggio: sulla scheda grafica se c\u0027è (vale la stessa scelta «Calcolo» di «Trascrivi audio»), altrimenti sul processore, tutti e tre insieme quando i processori logici sono almeno dodici. Se la scheda grafica non risponde, il riconoscimento prosegue da solo sul processore."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.99/AVX-Suite-Windows-2.99.zip",
+                                                           "sha256":  "e993dac3d4bd505a3d07bd7cbd52170c8cd34b4d43b0c351cc29576bb525c951",
+                                                           "byte":  8794118
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v2.99/AVX-Suite-macOS-2.99.zip",
+                                                         "sha256":  "6a84b7433af46ca83ac641d35eb1a53fdfd937c2f0049dc29fe44370371cc7f3",
+                                                         "byte":  10928102
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "2.98",
                          "data":  "2026-12-22",
                          "nuovo":  [
