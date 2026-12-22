@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.10",
+                         "data":  "2026-12-22",
+                         "nuovo":  [
+                                       "Nuovo «Controlla il labiale» in «Verifica sottotitoli e audio»: SXS trova i volti che parlano in vari punti del film e misura, traccia per traccia, se la voce arriva insieme alle labbra. Le tracce doppiate, che le labbra non le seguono, si misurano tramite quella originale, perché musica e rumori sono gli stessi. Riconosce anche un audio che va fuori tempo poco alla volta o solo in una parte del film. Se non ci sono abbastanza volti dice «non misurabile» invece di tirare a indovinare. Di solito basta circa un minuto. Il film viene solo letto. La prima volta scarica da solo il modello SyncNet dell\u0027Università di Oxford.",
+                                       "File in arrivo: ogni video nuovo viene letto da solo e riceve un consiglio con il motivo. «Scegli donatore e target» se ne hai già un\u0027altra copia, «Transcodifica» se è molto grande per la sua risoluzione, «Verifica sottotitoli e audio» se mancano i sottotitoli, «File singoli» se va già bene. Tutte le altre strade restano a un clic.",
+                                       "Un file si può spostare in qualsiasi momento fra «File singoli», «Transcodifica», «Verifica sottotitoli e audio», Donatore e Target, senza sceglierlo di nuovo e senza lasciarlo in due posti.",
+                                       "Donatore + target, coda più comoda: a sinistra l\u0027elenco con la sua barra di scorrimento, a destra i file e le scelte della coppia su cui hai cliccato. Finché è in attesa puoi modificarla lì: si ferma alla prima modifica e riparte quando salvi.",
+                                       "«Sincronizza sottotitoli», analisi e «File finale» usano tutto lo schermo e mostrano sempre i dettagli del lavoro: il pulsante per mostrarli e nasconderli non serve più.",
+                                       "Alla fine di un lavoro donatore + target compare sempre «Elimina dalla coda e gli originali»: donatore e target vanno nel Cestino e resta solo il file finale, che prende il nome del target. Prima vedi l\u0027elenco dei file e confermi. Il nome del pulsante ora è lo stesso dappertutto."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.10/AVX-Suite-Windows-3.10.zip",
+                                                           "sha256":  "b4368d5d67d16a6ab53828eeaeb8d5ccbc60f8b3f6cda83c9beb472719ca01d0",
+                                                           "byte":  9801204
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.10/AVX-Suite-macOS-3.10.zip",
+                                                         "sha256":  "18dad00fd3e90ab1a6c8e6880c3cff634590f68e8747fa478d307d68ec599321",
+                                                         "byte":  11935190
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.02",
                          "data":  "2026-12-22",
                          "nuovo":  [
