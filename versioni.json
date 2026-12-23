@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.22",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Finestre di conferma grandi: le domande («procedo?») non si aprono più nella finestrella del browser. La finestra prende la misura del contenuto (i titoli non vanno a capo, e non diventa enorme quando non serve), mostra l\u0027elenco intero e si ridimensiona trascinando l\u0027angolo. Vale per tutte le sezioni.",
+                                       "Schermata di lavoro per i lavori lunghi: «Unisci i film divisi in parti», «Riconosci le lingue mancanti» e «Togli le lingue fuori dalle cinque» ora aprono una schermata che mostra a che punto sono, cosa stanno facendo, il tempo, l\u0027esito di ogni titolo (con il motivo quando un film viene lasciato com\u0027è) e il riepilogo finale. Si può nascondere o fermare.",
+                                       "Lingue da impostare a mano: alla fine di «Riconosci le lingue mancanti» le tracce che SXS non ha saputo riconoscere restano in elenco. Per ognuna: «Ascolta» fa sentire un pezzo di quella traccia, poi scegli la lingua (o «nessun dialogo») e la scrivi nel file. Le tracce già ascoltate senza esito non si riascoltano: la volta dopo si apre subito l\u0027elenco.",
+                                       "Stessi strumenti nella Libreria Film: «Riconosci le lingue mancanti», «Togli le lingue fuori dalle cinque» e «Unisci i film divisi in parti» sono anche nella Libreria, per chi non ha doppioni. Lavorano sui film mostrati (tutti, o quelli del filtro e della ricerca) oppure su quelli scelti con «Seleziona».",
+                                       "File rovinati: un file che non si apre (come «Titus», che ha l\u0027inizio danneggiato) viene ricordato. Duplicati non prova più a rileggerlo e ad analizzarlo a ogni apertura, e nella scheda della copia c\u0027è scritto che è rovinato e va scaricato di nuovo.",
+                                       "Mac: in Duplicati i percorsi dei film si componevano con la barra di Windows, e le copie risultavano mancanti. Corretto."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.22/AVX-Suite-Windows-3.22.zip",
+                                                           "sha256":  "56d95a35e5c828e6daf8a4d451373505a0f6a7ba37cc175954c906c4a31dc073",
+                                                           "byte":  10192909
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.22/AVX-Suite-macOS-3.22.zip",
+                                                         "sha256":  "aef3a3567c20e7219940aaf415a59971c709d9483685ce9c9c03eaf20ac09dfc",
+                                                         "byte":  12326894
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.21",
                          "data":  "2026-12-23",
                          "nuovo":  [
