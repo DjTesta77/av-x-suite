@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.14",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Sottotitoli doppi: riconosciuti anche quando nel file cambia solo la sigla del Paese (per esempio inglese australiano, britannico e americano) ma il testo è identico in tutte le battute. Ne resta uno, chiamato FULL ENG."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.14/AVX-Suite-Windows-3.14.zip",
+                                                           "sha256":  "7835b2c7c901ff4d62f8a41b2b75d49c7f356a4c31580c2ced617228f3b2505a",
+                                                           "byte":  9884034
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.14/AVX-Suite-macOS-3.14.zip",
+                                                         "sha256":  "27a5036cc114a8027efa6b15171673380353483da2d9e18fbcedc4d7b91180a4",
+                                                         "byte":  12018020
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.13",
                          "data":  "2026-12-23",
                          "nuovo":  [
