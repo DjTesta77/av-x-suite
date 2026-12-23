@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.28",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Donatore + target: i dettagli del video (dettaglio fine, dettaglio vero, pulizia, area utile) non spariscono più per un file che sta in una cartella «Da elaborare» o comunque fuori dalla Libreria. Prima, ogni volta che Duplicati finiva di controllare l’archivio, l’analisi di quei file veniva cancellata: andava rifatta e nella coppia compariva solo per uno dei due.",
+                                       "L’analisi del video di un file fuori dalla Libreria ora resta salvata finché il file esiste: non si ripete a ogni avvio.",
+                                       "Transcodifica: la scritta «1 accodati su 1» resta solo finché quel titolo è nella coda finale. Con le liste vuote non compare più.",
+                                       "Transcodifica: «Svuota tutto» toglie anche i piccoli file con le scelte delle tracce dei gruppi già chiusi, che restavano nella cartella dati."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.28/AVX-Suite-Windows-3.28.zip",
+                                                           "sha256":  "784fbf17df65452f72c011fd8980dacf34fd30422b268851c14b473bb3f607bc",
+                                                           "byte":  10254112
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.28/AVX-Suite-macOS-3.28.zip",
+                                                         "sha256":  "3afba2b571ff8eebe9c048512c7e545117d0a9a83a429dbe443b702545cea3ed",
+                                                         "byte":  12388097
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.27",
                          "data":  "2026-12-23",
                          "nuovo":  [
