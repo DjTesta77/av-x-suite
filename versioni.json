@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.25",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Scheda del film: il tasto Play resta sempre al centro della locandina, non si sposta più da un film all\u0027altro.",
+                                       "File non leggibile: nuovo pulsante «Sposta nel Cestino». Porta via il video con la scheda, le immagini e i sottotitoli collegati, dopo aver mostrato l\u0027elenco. Prima di spostarlo SXS riapre il file: se si legge, non lo tocca.",
+                                       "«Controlla e ripara» ora è fra i pulsanti di ogni film e di ogni episodio. Prima c\u0027era solo in Duplicati.",
+                                       "Il tasto Esc su una domanda non fa più tornare all\u0027elenco dei film."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.25/AVX-Suite-Windows-3.25.zip",
+                                                           "sha256":  "2206963d25481bc7b975ece641c74782d2590305fd4a8586f84a79842b87fd97",
+                                                           "byte":  10224290
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.25/AVX-Suite-macOS-3.25.zip",
+                                                         "sha256":  "89068bde214bec4487ffcc95627c47e66116dd8cdaecb96cd115544cf87eb796",
+                                                         "byte":  12358274
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.24",
                          "data":  "2026-12-23",
                          "nuovo":  [
