@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.23",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Locandina e sfondo: se TMDb non risponde (profilo bloccato o token mancante) la finestra lo dice chiaro invece di restare su «Lettura delle immagini…», e la parola «impostazioni» si clicca e le apre; dopo lo sblocco le immagini compaiono da sole. Intanto, e in aggiunta a quelle di TMDb, propone le immagini di Wikipedia (pagina italiana e inglese).",
+                                       "La parola «impostazioni» è cliccabile anche nei messaggi della Libreria e di Duplicati.",
+                                       "Completa trame e voti: trama e regista che TMDb non ha, ma che Plex, Kodi, Jellyfin o Emby conoscono, vengono scritti nella scheda.",
+                                       "Registi: riconosciuti anche quando la scheda NFO scrive il nome in un altro ordine o con un\u0027altra traslitterazione (Wai Keung Lau / Andrew Lau, Oxide Chun Pang…). Quando una persona su TMDb non è regista di quel film, il motivo lo dice (per esempio «lì risulta sceneggiatore»).",
+                                       "Raccolte: un film che TMDb non ha più fra i film (spesso perché è diventato una miniserie TV) non è più un errore ripetuto a ogni aggiornamento. SXS dice cosa è successo e lo ricontrolla dopo 90 giorni.",
+                                       "Transcodifica: corretto l\u0027errore «durata traccia video… attesa…» quando nel film un audio dura più del video (caso «Beast Of War»): ora conta dove finisce davvero il video. «Riprova» sui lavori fermati per questo motivo adesso va a buon fine.",
+                                       "Transcodifica: uscendo con «Torna a SyncX Studio» mentre la coda lavora, un avviso ricorda che la transcodifica continua e come rientrare."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.23/AVX-Suite-Windows-3.23.zip",
+                                                           "sha256":  "fceb87c331bdc8b0d828f5d2c3e9e55bea7a8256332c4a62baabc2037cd9d94f",
+                                                           "byte":  10207452
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.23/AVX-Suite-macOS-3.23.zip",
+                                                         "sha256":  "b51af6c0043d8a7be1c12baf209d6a83535497b1702c5167097bc78e60f0c20e",
+                                                         "byte":  12341438
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.22",
                          "data":  "2026-12-23",
                          "nuovo":  [
