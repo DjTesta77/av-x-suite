@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.29",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Transcodifica: i tre livelli del «Punto ideale» sono più alti. «Punto ideale» ora punta a 98 su 100 (prima 95), «qualità più alta» a 99 (prima 97), «file più leggero» a 96,5 (prima 93). Con i livelli di prima un Blu-ray 1080p a occhio risultava degradato.",
+                                       "Transcodifica: la «qualità misurata» sul file finito usciva più bassa del vero, anche di 2 punti: in alcuni punti del film confrontava ogni fotogramma con quello precedente. Ora i fotogrammi si accoppiano per ordine e la misura torna con quella prevista. Le misure fatte con le versioni precedenti non vengono più mostrate.",
+                                       "Transcodifica: «Riaccoda a Preparazione» e «Riporta in Preparazione» sono immediati. Prima rileggevano tutto il film (circa 20 secondi per un Blu-ray).",
+                                       "Transcodifica: le battute dei sottotitoli si leggono dall’indice del file MKV appena il film entra in Preparazione: non compare più «battute non note» durante l’analisi automatica.",
+                                       "Transcodifica: pulsante «Aggiungi sottotitolo…» sotto l’elenco dei sottotitoli. Si sceglie un file SRT, ASS, SSA, VTT, SUP o IDX+SUB anche da un’altra cartella ed entra nel nuovo file. La lingua si legge dal nome o dal testo e si può correggere nella riga. Il sottotitolo deve essere già a tempo con il video.",
+                                       "Analisi del video: «Dettaglio fine fino a» non penalizza più le copie con la grana della pellicola. Prima una copia con molta grana e molto dettaglio poteva risultare «fino a 480p» mentre la stessa immagine lisciata risultava «fino a 720p».",
+                                       "Analisi del video: una copia a risoluzione più bassa ora può vincere da sola quando l’altra non mostra dettaglio vero oltre quella risoluzione (ingrandita, o compressa fino a perderlo) e la più piccola ha nettamente più dettaglio. Prima queste coppie restavano sempre un dubbio da decidere a mano."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.29/AVX-Suite-Windows-3.29.zip",
+                                                           "sha256":  "35438f657835eeffd535332ec9e5c8e4e8ee020f086908ec1d0ee7c4437c9779",
+                                                           "byte":  10268319
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.29/AVX-Suite-macOS-3.29.zip",
+                                                         "sha256":  "38c67cab4cd86151fac6036959a185ac19492a2aaf9814b7f9d639ab3a7d5684",
+                                                         "byte":  12402305
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.28",
                          "data":  "2026-12-23",
                          "nuovo":  [
