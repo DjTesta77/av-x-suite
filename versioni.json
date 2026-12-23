@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.17",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Colori uguali in tutti i moduli. Rosso: manca, è di troppo o non va (file molto grande, sottotitoli che mancano, un’altra copia già in casa). Giallo: consigli e cose da controllare. Verde: a posto.",
+                                       "Tracce di troppo in rosso: lingue che non tieni e sottotitoli doppi.",
+                                       "Serie TV: le puntate doppie si riconoscono da sole quando un file dura circa il doppio degli altri e manca l’episodio dopo. L’episodio contenuto nel file non risulta più mancante.",
+                                       "Puntate doppie: con «Dividi in 2 episodi» SXS propone i punti possibili con i fotogrammi prima e dopo, e scegli tu. Funziona anche quando la musica continua sullo stacco. Senza ricodifica, con nome e scheda per ogni episodio.",
+                                       "«Dividi le puntate doppie» non scarta più i file quando le durate scritte su TMDb sono sbagliate.",
+                                       "Schermate più leggibili: pulsanti dei moduli non più spenti e barre di scorrimento scure."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.17/AVX-Suite-Windows-3.17.zip",
+                                                           "sha256":  "d8d61d324a2958eff856182c038221ed6d9f045e72e12a4bfbeeaa69d2ddb1d2",
+                                                           "byte":  9940593
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.17/AVX-Suite-macOS-3.17.zip",
+                                                         "sha256":  "6e7899d0548ce99b5d0a9181c72d0b50a1210b0b7b777fb6a603f3fd13dd0ba1",
+                                                         "byte":  12074579
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.16",
                          "data":  "2026-12-23",
                          "nuovo":  [
