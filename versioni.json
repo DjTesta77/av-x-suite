@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.15",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Timer su tutte le lavorazioni: «Tempo trascorso» mentre lavora e «Tempo impiegato» alla fine. Vale per Donatore + target e la sua coda, File singoli, Verifica sottotitoli e audio, labiale, trascrizione, calcolo del CQ, Duplicati, Libreria, raccolte su Plex, Jellyfin, Emby e Kodi, e aggiornamenti. Le pause e l\u0027attesa davanti a una domanda non si contano.",
+                                       "Accanto alla scritta in alto a destra compare il tempo del lavoro in corso.",
+                                       "Nomi dei sottotitoli: tolte le parentesi vuote e le barrette rimaste in fondo, per esempio «SDH ENG English (United States) []» e «SDH POR Brazilian |»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.15/AVX-Suite-Windows-3.15.zip",
+                                                           "sha256":  "02fd766d65028b20dc026f0eb299401a9e5cb864e3283e3e0fe9247c8b9c14bc",
+                                                           "byte":  9893012
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.15/AVX-Suite-macOS-3.15.zip",
+                                                         "sha256":  "86bbcae7c605130a05c6827c8b8f2d72d9b43027ca318147eb77b323882b959b",
+                                                         "byte":  12026996
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.14",
                          "data":  "2026-12-23",
                          "nuovo":  [
