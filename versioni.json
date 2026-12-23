@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.18",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Motore di sincronizzazione rifatto per i film in lingue diverse: ora segue le immagini, fotogramma per fotogramma. Trova da solo i punti in cui a una copia mancano dei pezzi, anche di un solo fotogramma, e quasi non lascia più zone da controllare.",
+                                       "Labiale dentro la sincronizzazione: la lingua originale si controlla sulle labbra. Se il donatore è doppiato, la sua traccia si aggancia a quella originale del target che segue le labbra.",
+                                       "Copie con inquadratura, formato o contrasto diversi: SXS regola da solo il riquadro prima di confrontare le immagini.",
+                                       "Edizioni diverse dello stesso film (per esempio versione estesa e versione cinema): le scene in più si riconoscono dalle immagini anche quando l’audio non basta.",
+                                       "Analisi più veloce: un film si legge con la scheda grafica e l’altro con il processore, insieme. Tolta un’attesa a vuoto che rallentava la lettura delle immagini.",
+                                       "Corretto un errore con le tracce audio che cambiano formato a metà film: da quel punto in poi l’audio finiva spostato.",
+                                       "Se i due file sono film diversi con lo stesso nome, SXS lo dice."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.18/AVX-Suite-Windows-3.18.zip",
+                                                           "sha256":  "2c1ce8be9e951ac95888411b0991c758ef2bc052d937b3d848a86d2ab4622591",
+                                                           "byte":  9986353
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.18/AVX-Suite-macOS-3.18.zip",
+                                                         "sha256":  "1f1bfede803070ac20f72c5d92c0d8e94ce56bd7f0ab35f1796a4e5f2aaa014a",
+                                                         "byte":  12120338
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.17",
                          "data":  "2026-12-23",
                          "nuovo":  [
