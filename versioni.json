@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.24",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Transcodifica, errore importante: la coda restava quella avviata con una versione vecchia anche dopo gli aggiornamenti, e lavorava con il motore di allora (obiettivi «Punto ideale» ignorati, correzioni non applicate). Ora la coda si accorge che il motore è cambiato e riparte da sola fra un lavoro e l\u0027altro. La prima volta basta aprire «Transcodifica AV1 e H.265».",
+                                       "Transcodifica: accanto al lavoro finito la qualità è indicata come «prevista» (viene dalle prove sui campioni, non da una misura sul file finito).",
+                                       "Aggiornamenti: nei primi minuti dopo l\u0027uscita di una versione «Aggiorna ora» poteva rispondere «Nessun aggiornamento disponibile». Ora l\u0027elenco viene chiesto anche direttamente a GitHub.",
+                                       "Lingue mancanti: ogni titolo compare in elenco appena lavorato, senza aspettare la fine.",
+                                       "Lingue mancanti: per ogni traccia SXS mostra la lingua originale del film e le lingue parlate secondo TMDb, e la propone già scelta come probabile. Per i sottotitoli mostra le prime battute.",
+                                       "Lingue mancanti: nei film in più lingue, se quello che SXS sente sono le lingue parlate nel film, la traccia è quella originale e la sua lingua viene scritta da sola. Aggiunta la scelta «Più lingue (multilingua)».",
+                                       "Lingue mancanti: un solo tasto «Play» apre il film; «Ascolta solo questa traccia» resta dove il film ha più tracce audio. Elenco delle lingue: le cinque in cima, le altre in ordine alfabetico."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.24/AVX-Suite-Windows-3.24.zip",
+                                                           "sha256":  "65b5348d59ada8ff62b61fe25f99031135737dddf7d309b3935d289f5181e931",
+                                                           "byte":  10218815
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.24/AVX-Suite-macOS-3.24.zip",
+                                                         "sha256":  "53f758548e06fddbaf584f00d6b1862c73e3a1581790a71b316642281eea1cd6",
+                                                         "byte":  12352802
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.23",
                          "data":  "2026-12-23",
                          "nuovo":  [
