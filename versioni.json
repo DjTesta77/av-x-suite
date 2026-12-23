@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.16",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "SubPolyLab: «Tempo trascorso» mentre lavora e «Tempo impiegato» alla fine per analisi, traduzione, revisione, serie (ogni titolo e totale), lettura con l’OCR, ricerca e allineamento dei sottotitoli, modalità Ibrida, memoria e libreria.",
+                                       "SubPolyLab: le tracce identiche dello stesso film compaiono una volta sola, con lingua scritta per intero e nomi puliti. Una traccia senza lingua viene riconosciuta dal testo.",
+                                       "SubPolyLab: riconosciute dalla scrittura anche le lingue giapponese, coreana, cinese, greca, ebraica, thai, araba, persiana, russa e ucraina.",
+                                       "SubPolyLab: i titoli e i nomi in un altro alfabeto usano la forma in caratteri latini di TMDb, quando esiste.",
+                                       "SubPolyLab online e quello dentro la suite tornano uguali."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.16/AVX-Suite-Windows-3.16.zip",
+                                                           "sha256":  "112641bf6c655b8dacb018f0a9702cb98685c94f38f28d02d9eca13412bc6d94",
+                                                           "byte":  9917489
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.16/AVX-Suite-macOS-3.16.zip",
+                                                         "sha256":  "f43efb037d2dcf748f8a7fa3871eb19a5cf6fccd3a3592ed8066f5619f70add1",
+                                                         "byte":  12051476
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.15",
                          "data":  "2026-12-23",
                          "nuovo":  [
