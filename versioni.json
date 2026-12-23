@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.19",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Voti di IMDb, TMDb e Rotten Tomatoes in cima ai dati del film, in tutte le schermate in cui lo lavori: Donatore e Target, File singoli, Verifica, Transcodifica, Duplicati, file in arrivo, code e Libreria. Compaiono anche per un film senza scheda, se titolo e anno lo identificano con certezza.",
+                                       "Film danneggiati: quando un lavoro trova un pezzo illeggibile, il film viene segnato in rosso ovunque compaia.",
+                                       "«Controlla e ripara», accanto ai pulsanti di ogni film: legge tutto il film e dice dove sono rovinati immagini o audio, e se manca la fine. Poi riscrive la struttura del file e rifà la traccia audio rovinata senza spostarla dalle immagini. Il file nuovo prende il posto del vecchio solo se è migliore; l’originale va nel Cestino.",
+                                       "Immagini perse: non si possono ricreare. Se vuoi, i blocchi rovinati si tolgono e per quei secondi resta ferma l’ultima immagine buona, senza ricodificare il film.",
+                                       "Libreria, «Completa trame e voti»: riempie nelle schede trama, voti, durata, generi e regista quando mancano. Non cambia nulla di già scritto. Le schede nuove nascono già con i voti di IMDb e Rotten Tomatoes.",
+                                       "Dati del film: dopo la dimensione totale viene subito il bitrate video, poi durata, FPS e il resto.",
+                                       "Serie, «Associa all’episodio giusto»: se un file è riconosciuto come l’episodio sbagliato o ha un nome strano (per esempio 3x01, 3x03 e 3x05 insieme), scegli tu quello vero dall’elenco della serie. SXS propone il più probabile e sistema nome e scheda. Si trova nella Libreria e in Duplicati."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.19/AVX-Suite-Windows-3.19.zip",
+                                                           "sha256":  "327e6def0b5523a24ef58f486cbf20d3881d4270499f8afdbb4c4a2793f6fb26",
+                                                           "byte":  10070030
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.19/AVX-Suite-macOS-3.19.zip",
+                                                         "sha256":  "c390f661d1b83e505d895d33f6d57d164acd556678f3100d63b545872798e03b",
+                                                         "byte":  12204017
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.18",
                          "data":  "2026-12-23",
                          "nuovo":  [
