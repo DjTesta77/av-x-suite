@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.27",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Libreria: il segno del disco (DVD1, CD2, Disc 1) non compare più nel titolo del film, anche quando sta nel titolo della scheda. «Il Padrino - Parte II», «Wicked - Parte 2» e simili restano come sono: lì «Parte» è titolo.",
+                                       "Rinomina: se il titolo contiene il segno del disco, il nome nuovo lo porta in fondo («… - DVD1») e non più nel titolo, per tutte le parti del film insieme.",
+                                       "«Ordina titolo»: la Libreria ordina i film senza l\u0027articolo iniziale (Il, Lo, La, I, Gli, Le, L\u0027, Un, Uno, Una, Un\u0027, The): «La Meglio Gioventù» sta sotto la M. In «Modifica scheda» il campo vuoto arriva già compilato e segue il titolo finché non lo scrivi a mano.",
+                                       "«Completa trame e voti» scrive anche «Ordina titolo» nelle schede dove manca e toglie dal titolo della scheda il segno del disco. Chiede conferma prima; le schede che hanno già un «Ordina titolo» non cambiano."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.27/AVX-Suite-Windows-3.27.zip",
+                                                           "sha256":  "188b646c540128e295271dd4c010b4134c26263346b653cfaf702d77e09296c2",
+                                                           "byte":  10251231
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.27/AVX-Suite-macOS-3.27.zip",
+                                                         "sha256":  "deaa01f1085dc924685c6eb56196395f399d4bb31c8cf3533427ed3422816d82",
+                                                         "byte":  12385217
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.26",
                          "data":  "2026-12-23",
                          "nuovo":  [
