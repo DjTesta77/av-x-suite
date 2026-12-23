@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.26",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Punto ideale, errore corretto: la qualità prevista veniva misurata su soli 12 pezzi del film e risultava troppo alta (su «I Crimini Di Emily» 95 previsti, 93 veri). Ora si misura su 100 pezzi. Il punto ideale cade a un CQ più basso: più bitrate e più dettaglio. I film già in coda si ricalcolano da soli all\u0027avvio.",
+                                       "Transcodifica: a fine lavoro SXS misura la qualità sul file finito, confrontandolo con l\u0027originale in 40 punti (circa 20 secondi). Accanto al lavoro compare «qualità misurata», con quella prevista fra parentesi. La misura corregge le previsioni successive.",
+                                       "Transcodifica: nuovo pulsante «Interrompi» sul film in lavorazione. Il lavoro torna fra quelli da riprovare, la coda si ferma e l\u0027originale non viene toccato.",
+                                       "Registi: le filmografie che non si trovavano ora si cercano nei crediti in inglese di TMDb e fra gli altri nomi della persona (nomi cinesi, giapponesi e russi scritti in un altro modo), fra i co-registi e gli autori del film e, come ripiego, su Wikidata. Premi di nuovo «Leggi le filmografie da TMDb».",
+                                       "«Transcodifica AV1 e H.265» è al secondo posto, subito dopo «Donatore + target»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.26/AVX-Suite-Windows-3.26.zip",
+                                                           "sha256":  "7fbbce19081f8291f9885e8e8728f02eb4c82a02bc37e64346b2005a345c9649",
+                                                           "byte":  10240575
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.26/AVX-Suite-macOS-3.26.zip",
+                                                         "sha256":  "18f5b22e522cf2e6c10313be7c69c9d6787fd81904a26488859abe1234fd2033",
+                                                         "byte":  12374561
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.25",
                          "data":  "2026-12-23",
                          "nuovo":  [
