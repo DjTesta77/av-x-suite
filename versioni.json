@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.20",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Lingua originale del film: il suo audio resta sempre, anche fuori dalle cinque lingue, perché il labiale la usa per sincronizzare. Se pesa molto (DTS, senza perdita o bitrate alto) SXS la propone in Opus: 64 kbps mono, 128 stereo, 256 per il 5.1, 320 per il 7.1. Vale nel mux, nei File singoli, nella Transcodifica e in «Togli le lingue fuori dalle cinque».",
+                                       "Le altre lingue fuori dalle cinque vanno via solo quando c’è l’italiano e SXS sa qual è la lingua originale. Se non la conosce, l’audio resta.",
+                                       "Donatore + target: la scelta delle tracce del target non dipende più da quale dei due file si legge per primo.",
+                                       "Sincronizzazione, film nella stessa lingua: le zone incerte dell’audio si risolvono con le immagini, fotogramma per fotogramma. La mappa nuova vale solo se mette a tempo almeno quanto quella dell’audio.",
+                                       "Sincronizzazione, parti senza corrispondenza: SXS cerca di nuovo le scene brevi e quelle inquadrate in modo diverso, per esempio i titoli di testa rifatti. Restano molte meno zone da controllare.",
+                                       "Sincronizzazione, controllo dentro ogni tratto: prima un pezzo spostato di qualche secondo dentro una scena lunga poteva passare senza avviso. Ora SXS ricontrolla le immagini secondo per secondo e corregge solo quando la prova è netta.",
+                                       "Sincronizzazione, musica che continua sotto un montaggio diverso: se l’audio porterebbe un pezzo lontano dalle immagini, valgono le immagini."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.20/AVX-Suite-Windows-3.20.zip",
+                                                           "sha256":  "16ec516c03c445bfb3e89b8489d5cc16097a4f8b79b4a6a5e1ae5cec70c30731",
+                                                           "byte":  10106527
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.20/AVX-Suite-macOS-3.20.zip",
+                                                         "sha256":  "9dcec5ac478795ae8126d7169e93e640d67c43661d1e2f15f447e20c013d97fc",
+                                                         "byte":  12240512
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.19",
                          "data":  "2026-12-23",
                          "nuovo":  [
