@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.21",
+                         "data":  "2026-12-23",
+                         "nuovo":  [
+                                       "Bollino del formato (576p, 720p, 1080p, 2160p…) subito a destra del titolo di ogni film, episodio e file: Libreria, Duplicati, Transcodifica, code, File in arrivo. Il colore dice la classe: rosso Pessima qualità, giallo Bassa risoluzione, azzurro Buona risoluzione, verde Alta definizione, viola 4K.",
+                                       "Libreria, nuovi filtri per qualità. Pessima qualità: sotto i 480p, oppure bassa risoluzione con bitrate bassissimo. Bassa risoluzione: 480p, 540p, 576p. Buona risoluzione: 720p. Alta definizione: 1080p. 4K: 2160p. Per un film con più copie conta la migliore.",
+                                       "Serie TV: le serie con stagioni o episodi sotto il livello del resto sono segnate in rosso («stagione 1 a 576p») e si trovano con il filtro «Qualità non uniforme fra stagioni o episodi». Nella scheda ogni stagione e ogni episodio ha il suo bollino, con ▼ se è sotto il livello. Una serie vale quanto la sua stagione peggiore: è quella da cercare meglio.",
+                                       "Serie TV: «Esporta episodi e stagioni mancanti» crea un elenco per Excel, serie per serie.",
+                                       "Raccolte: nuova scheda «Qualità» con 4K, Alta definizione e Buona risoluzione. Vanno anche in Plex, Jellyfin, Emby e Kodi, se lasci la spunta nella finestra delle raccolte.",
+                                       "«Togli le lingue fuori dalle cinque» è ora in tutti i moduli: scheda di ogni film e di ogni episodio, intera stagione, titoli selezionati in Libreria, ogni copia in Duplicati, File singoli, Donatore, Target, Verifica e File in arrivo. Prima mostra che cosa toglierebbe da ogni file, poi chiede conferma. La lingua originale del film resta sempre.",
+                                       "Duplicati, episodi delle serie: ▶ Play, «Controlla e ripara» e «Togli le lingue» su ogni copia; pulsante «Vai alla Libreria»; quando le durate non tornano l’avviso dice «Probabile errata associazione» e non «Altra versione del film».",
+                                       "«Completa i titoli con IMDb» non riparte più da capo: rilegge i file di IMDb solo per i film nuovi. Se IMDb non ha un film, il titolo arriva da TMDb.",
+                                       "«Completa trame e voti»: corretto l’errore «Valutazione non valida» (voti di TMDb con tre decimali). Il numero delle schede da completare ora è quello vero: prima contava anche le trame già scritte nella scheda.",
+                                       "«Caratteri latini nelle schede» e «Leggi le filmografie»: i pulsanti non restano più accesi per un caso che non si può sistemare (nomi presi da Plex e non dalla scheda; due nomi dello stesso regista).",
+                                       "Alla prima apertura la Libreria rilegge tutte le schede una volta sola: può volerci qualche minuto."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.21/AVX-Suite-Windows-3.21.zip",
+                                                           "sha256":  "2918c74ec47fd1f3c3c0b70185267275bf6ef97bb1e9d5bddeb3dccea841ae33",
+                                                           "byte":  10159245
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.21/AVX-Suite-macOS-3.21.zip",
+                                                         "sha256":  "3d5e32a48217f3c26d966ba67346be1a804422c82ddd7f3989aa612db833cbd3",
+                                                         "byte":  12293231
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.20",
                          "data":  "2026-12-23",
                          "nuovo":  [
