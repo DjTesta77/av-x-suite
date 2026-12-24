@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.46",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Nuovo: «Rallenta il video del target». Quando il target è lo stesso film accelerato a 25 fps e il donatore lo ha a 23,976 o 24, in «Donatore + target» compare la proposta, già spuntata se conviene: SXS rallenta solo i tempi dei fotogrammi (nessuna ricodifica del video), l’audio del donatore entra così com’è e non va più accelerato e ricodificato. L’audio del target resta fuori, sostituito da quello del donatore; sottotitoli e capitoli del target seguono il video. Vale quando le due copie hanno lo stesso montaggio; se il donatore ha un audio peggiore di quello del target la proposta c’è, ma senza spunta e con l’avviso.",
+                                       "Duplicati e Libreria: nelle coppie in cui conviene rallentare il video i segni seguono quel lavoro. L’audio del donatore ha il «+» verde, quello del target un «−» rosso (resta fuori), e una riga spiega perché. «Aggiungi alla coda» apre la coppia in «Donatore + target» con la spunta già messa; la coda automatica la mette fra quelle da guardare.",
+                                       "Audio: riconosciuto il surround finto. Una traccia 5.1 o 7.1 in cui sinistra e destra sono identiche, davanti e dietro, è una sorgente mono copiata su tutti i canali: porta l’etichetta «SURROUND FINTO (MONO)» e nel confronto vale come una traccia mono, con il bitrate diviso fra i canali. Così non vince più su una traccia mono vera di qualità migliore solo perché «sulla carta» è un 5.1."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.46/AVX-Suite-Windows-3.46.zip",
+                                                           "sha256":  "1180434c5aac2c31602a35ba0ffe46d23c4f2c104fca8cfe8c950ec71b4ac8d4",
+                                                           "byte":  10446750
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.46/AVX-Suite-macOS-3.46.zip",
+                                                         "sha256":  "1e5f6a90f6eef72d1096520e139521ec9d04186a3165a73abd7efb31cbb5b778",
+                                                         "byte":  12580733
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.45",
                          "data":  "2026-12-24",
                          "nuovo":  [
