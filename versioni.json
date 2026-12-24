@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.48",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Nuovo: doppiaggi diversi riconosciuti. Quando apri un titolo in Duplicati, SXS confronta la voce delle tracce della stessa lingua nelle due copie, negli stessi punti del film. Se la voce non è la stessa, le tracce portano l’etichetta «DOPPIAGGIO DIVERSO» e SXS li tiene tutti e due: quella del donatore ha il «+» verde e la copia non è più «nulla da offrire».",
+                                       "Sicurezza: «Elimina le copie che non offrono nulla» aspetta la fine dell’ascolto (lo dice sul pulsante), e «Elimina tutte le copie che non offrono nulla» ascolta prima ogni copia che sta per eliminare: una copia con un altro doppiaggio non finisce nel Cestino.",
+                                       "Audio: riconosciuto il suono svuotato. Fra due tracce dello stesso doppiaggio, quella con meno corpo (meno energia fra 80 e 1300 Hz rispetto alla parte alta) porta l’etichetta rossa «SUONO SVUOTATO» e perde il confronto, anche se sulla carta è un 5.1; l’altra porta «più pieno».",
+                                       "«Stesso audio dell’altra copia» ora ha una doppia verifica: stessa voce negli stessi punti e stessi acuti e bassi. Tolte le etichette «più acuti» e «più ovattato»: gli acuti in più spesso sono fruscio, non qualità. Tutte le etichette dell’ascolto valgono solo fra tracce dello stesso doppiaggio."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.48/AVX-Suite-Windows-3.48.zip",
+                                                           "sha256":  "fd9038a8fcd1aaa79ba112464963a46307a8a0cc1ccb4d0a065711c797c59cec",
+                                                           "byte":  10474556
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.48/AVX-Suite-macOS-3.48.zip",
+                                                         "sha256":  "ddab9214daca383fcdaa896ec5ef9ff06b60fcf956a216653bfa113fb2229e70",
+                                                         "byte":  12608540
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.47",
                          "data":  "2026-12-24",
                          "nuovo":  [
