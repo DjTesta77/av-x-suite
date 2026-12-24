@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.36",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Sincronizza sottotitoli: se non ci sono zone incerte il file finale parte da solo, senza più il clic su «Prosegui al file finale». Se ci sono zone incerte SXS si ferma, mostra gli orari e propone «Controlla le zone in SubPolyLab»; «Crea comunque il file» resta disponibile.",
+                                       "Doppio mono: accanto alle tracce a due canali con i canali identici compare «DOPPIO MONO» (Duplicati, Donatore + target, File singoli, Verifica). SXS lo capisce ascoltando tre punti del film, in pochi secondi, e nel confronto fra le copie la traccia vale come un mono.",
+                                       "Duplicati: le copie che non esistono più (eliminate o spostate) escono dall’elenco da sole appena lo apri, senza «Aggiorna elenco». Se un disco è scollegato non sparisce nulla.",
+                                       "Sottotitoli uguali con etichette diverse: stessa lingua, stesso genere (testo o immagine) e stesse battute sono la stessa traccia, anche se una si chiama «SDH» e l’altra «FULL». Un sottotitolo per non udenti copre il completo della stessa lingua. Una «completa» con poche battute rispetto a un’altra della stessa lingua è riconosciuta come forzata, anche nel nome scritto nel file finale. Così una copia che non aggiunge nulla risulta «NULLA DA OFFRIRE».",
+                                       "Battute già note: quello che Duplicati ha già contato vale subito anche in Donatore + target, File singoli e Verifica, senza «conto le battute…» e senza «circa».",
+                                       "Donatore + target: per le tracce DTS il formato proposto è Opus al bitrate consigliato (448 kbps per il 5.1), come nella Transcodifica. Restano com’è le tracce con audio a oggetti (DTS:X). Una scelta fatta a mano non viene cambiata."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.36/AVX-Suite-Windows-3.36.zip",
+                                                           "sha256":  "4bce5ed7d5c21de6e28c70b893ba898eeacfac836736956d18e5176b6bb29dcb",
+                                                           "byte":  10341742
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.36/AVX-Suite-macOS-3.36.zip",
+                                                         "sha256":  "1af8fc0b87a7f20cc3cc154264456d0b9634d6427e4e40dd655431275cabdac4",
+                                                         "byte":  12475727
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.35",
                          "data":  "2026-12-24",
                          "nuovo":  [
