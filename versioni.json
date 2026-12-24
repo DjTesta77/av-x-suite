@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.30",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Sincronizzazione più veloce: i sottotitoli interni di un film si leggono tutti in una sola passata. Prima il film veniva riletto da capo per ogni traccia e di nuovo per il controllo dei dialoghi: con due film grandi su disco meccanico erano molti minuti.",
+                                       "Sincronizza sottotitoli: se donatore e target hanno un sottotitolo di testo nella stessa lingua, uno per non udenti e uno normale, ora si confrontano fra loro sulle sole battute parlate. Quando combaciano non serve più l’analisi dell’audio. Se non combaciano si passa all’audio come prima.",
+                                       "Analisi dell’audio: l’audio per il rilevatore di voce si prepara nella stessa lettura delle impronte. Prima ogni film veniva riletto una volta in più.",
+                                       "File finale: durata e bitrate dell’audio del target si prendono dal file, quando lo ha scritto MKVToolNix, senza rileggerlo tutto. La verifica sul file nuovo resta completa; se i numeri non tornano il target viene misurato davvero prima di dare errore."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.30/AVX-Suite-Windows-3.30.zip",
+                                                           "sha256":  "0c03c890459c0d6c478512bf8045015610da767fa77f34cc94ffd33aa308f855",
+                                                           "byte":  10277694
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.30/AVX-Suite-macOS-3.30.zip",
+                                                         "sha256":  "cd8f40f9bd90d5c22919ae6045ecf6fcba21f77e976bc7c046d8b75c5551e846",
+                                                         "byte":  12411680
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.29",
                          "data":  "2026-12-23",
                          "nuovo":  [
