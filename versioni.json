@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.31",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "File finale più veloce: se dal donatore servono solo i sottotitoli e l’analisi li ha già letti, il donatore non viene più riletto da capo per scrivere il file. I sottotitoli arrivano dai file già estratti; il risultato è identico, traccia per traccia. Se manca anche un solo file, o un conto non torna, si rilegge il donatore come prima.",
+                                       "Sottotitoli esterni accanto al donatore: il film si legge una volta sola nell’analisi. Prima veniva riletto da capo a ogni passo per mettere insieme interni ed esterni.",
+                                       "Verifica finale più veloce: il file nuovo non viene più riletto per intero. MKVToolNix scrive nel file quanti pacchetti e byte ha messo in ogni traccia audio e quanto dura: la verifica confronta quei conti con i file di partenza. Se un solo numero non torna, il file nuovo viene riletto tutto come prima ed è quella misura a decidere."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.31/AVX-Suite-Windows-3.31.zip",
+                                                           "sha256":  "eea5497906326ff3fb4a915ca7543bc792cc8de306b3236b73ea359f5142af23",
+                                                           "byte":  10287198
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.31/AVX-Suite-macOS-3.31.zip",
+                                                         "sha256":  "a32914bee9ee2956cba192a56b907491bc8ee4bcb4644ec5bbe3c09337e62623",
+                                                         "byte":  12421184
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.30",
                          "data":  "2026-12-24",
                          "nuovo":  [
