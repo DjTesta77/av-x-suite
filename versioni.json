@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.44",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "«Trova i sottotitoli che mancano»: un solo pulsante che fa tutta la catena, con la finestra di lavoro (tempo, avanzamento, esito passo per passo). 1) Controlla il labiale della lingua originale. 2) Cerca online i sottotitoli che mancano per l’edizione del film. 3) Li verifica sul film. 4) Se l’italiano non si trova, lo traduce dal sottotitolo migliore fra quelli verificati (prima la lingua originale, poi l’inglese). Il film non viene toccato.",
+                                       "La traduzione conserva i tempi di ogni battuta, identici all’originale: cambia solo il testo. Usa il provider scelto in SubPolyLab, se disponibile, altrimenti l’AI locale (con l’AI locale un film intero può richiedere parecchi minuti). Nel nuovo MKV la traccia si chiama «FULL ITA (traduzione automatica)».",
+                                       "Il pulsante è in «Verifica sottotitoli e audio», nel riquadro dei consigli, e compare anche accanto al file in Duplicati, Libreria, Donatore + target e File singoli quando manca un sottotitolo completo: apre la verifica su quel film e parte da solo.",
+                                       "Se non c’è nessun sottotitolo affidabile da cui tradurre, la finestra propone «Trascrivi l’audio e traduci»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.44/AVX-Suite-Windows-3.44.zip",
+                                                           "sha256":  "b45073e2f05f1f49ed67fccbab831dd8df94345690b0d83a2a3c49ea773bbd50",
+                                                           "byte":  10421870
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.44/AVX-Suite-macOS-3.44.zip",
+                                                         "sha256":  "2d3965a1f61f5b2067e4836d9a7a1faebb32a8093eb5c91f078683f8778592f7",
+                                                         "byte":  12555854
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.43",
                          "data":  "2026-12-24",
                          "nuovo":  [
