@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.47",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Nuovo: ascolto dell’audio. Quando apri un titolo in Duplicati, SXS ascolta in sottofondo quattro punti del film per ogni traccia (due o tre secondi a traccia, una copia alla volta) e confronta le copie negli stessi punti. Accanto alla traccia compare quello che ha sentito: «stesso audio dell’altra copia» quando è la stessa colonna sonora e cambiano solo codec e bitrate; «più forte» o «più basso» di tot LU quando cambia il volume (che non è qualità: «Uniforma il volume» lo pareggia); «più acuti» o «più ovattato» quando le sorgenti sono diverse.",
+                                       "Audio: riconosciuto il rombo di fondo. Se sotto gli 80 Hz una traccia ha quasi tutta la sua energia e l’altra copia no, porta l’etichetta rossa «ROMBO DI FONDO» e nel confronto vale meno di ogni traccia pulita della stessa lingua, qualunque siano canali e bitrate.",
+                                       "Il confronto all’ascolto si fa solo fra copie che durano uguale (o con la differenza di velocità dei 25 fps): in un’altra versione del film i punti ascoltati cadrebbero su scene diverse."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.47/AVX-Suite-Windows-3.47.zip",
+                                                           "sha256":  "2e4546571251f7c0dad64af1523460c8d6de2f175fbe22543a3392a0d5979c85",
+                                                           "byte":  10457402
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.47/AVX-Suite-macOS-3.47.zip",
+                                                         "sha256":  "1dee8e8d05a399d6667df32a6eaa1b278433febb1b175b8ac0abec3c3f0e6098",
+                                                         "byte":  12591389
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.46",
                          "data":  "2026-12-24",
                          "nuovo":  [
