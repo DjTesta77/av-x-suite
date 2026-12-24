@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.43",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Dopo «Riconosci la lingua» le lingue compaiono subito in tutte le schermate, Duplicati compreso: non serve più «Aggiorna elenco». Il resto di quello che SXS sa della copia (analisi del video, edizione, confronto delle scene, doppio mono) resta com’è.",
+                                       "Analisi del video: quando le copie non si possono confrontare punto per punto (un’altra versione del film, fotogrammi diversi) SXS misura ogni copia da sola, così i quattro valori ci sono comunque. Sono mostrati senza frecce: descrivono la copia, non decidono quale è migliore. Sopra le schede ora c’è scritto il motivo, invece di «Analisi del video fatta».",
+                                       "Duplicati: aprendo un titolo, l’analisi del video che manca parte da sola, con avanzamento e tempo sopra le schede.",
+                                       "Fra versioni diverse del film l’analisi del video usa la mappa delle scene già trovata da «Indaga sulle versioni», quando è affidabile: le due copie si misurano sugli stessi fotogrammi delle scene in comune.",
+                                       "Confronto delle scene: i tratti che non combaciano in nessuna delle due copie nello stesso punto (titoli in un’altra lingua, marchi, giunte di una vecchia pellicola) non contano più come «scene in più». Una copia segnata «Montaggio diverso» solo per quei tratti torna «Ridotta». Le etichette già messe da SXS vengono riviste da sole; quelle scelte a mano non si toccano.",
+                                       "Doppio mono: riconosciuto anche negli MP3 e negli AAC di film mono, dove la compressione lascia una piccola differenza fra i canali (soglia da 45 a 30 dB). Le tracce giudicate «stereo» con la soglia vecchia si rimisurano una volta."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.43/AVX-Suite-Windows-3.43.zip",
+                                                           "sha256":  "fbc87dbb6fa1cca322a8838832c5e4e14c03f42551af3ff7303e041a1fa87622",
+                                                           "byte":  10405164
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.43/AVX-Suite-macOS-3.43.zip",
+                                                         "sha256":  "0410c87b4eb13dcd785b659d570e98337c0b5cd58f73e80673378a0548e9cdfa",
+                                                         "byte":  12539150
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.42",
                          "data":  "2026-12-24",
                          "nuovo":  [
