@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.42",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "«Riconosci la lingua» ora è in tutte le schermate: Duplicati, Libreria, Verifica sottotitoli e audio, Donatore + target, File singoli e accanto al file finale. Il pulsante compare, in giallo, solo quando il file ha tracce che non dichiarano la lingua. Negli MKV la lingua viene scritta nel file, negli altri file (AVI, MP4…) SXS la tiene nel suo archivio.",
+                                       "Il riconoscimento si apre in una finestra con il tempo che scorre, quello che SXS sta facendo e l’esito traccia per traccia. Se una lingua non si riconosce con sicurezza la scegli tu dalla stessa finestra, dopo aver ascoltato la traccia.",
+                                       "«Indaga sulle versioni» ora mostra una finestra con il tempo, l’avanzamento del confronto e l’esito scritto per ogni copia (ridotta, montaggio diverso, oppure nessun esito affidabile). Il clic ha la precedenza: il confronto delle scene che Duplicati stava facendo in sottofondo su un altro film viene interrotto.",
+                                       "«Verifica»: appena premi il pulsante vedi in alto, accanto ai pulsanti, che SXS sta lavorando e da quanto tempo. Se nel film non c’è nulla da verificare (nessun sottotitolo di testo e nessun file aggiunto) lo dice subito e indica cosa fare.",
+                                       "Duplicati ora vede anche le copie che conosce la Libreria di SXS e che l’elenco di SubPolyLab non ha ancora: un film arrivato da poco compare fra i duplicati senza dover rileggere la libreria in SubPolyLab.",
+                                       "Prudenza estesa a tutte le copie: una copia con un audio senza lingua, quando il target non ha l’italiano, non è più «NULLA DA OFFRIRE» ma «LINGUA DELL’AUDIO DA RICONOSCERE». Non viene usata né eliminata finché la lingua non è nota.",
+                                       "In sottofondo Duplicati confronta le scene solo con l’audio; il confronto con le immagini, che dura minuti, parte solo quando premi «Indaga sulle versioni»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.42/AVX-Suite-Windows-3.42.zip",
+                                                           "sha256":  "cf67aa7a656cd8fd0ce3454946773301e5171d4d6d827e50bdaa9b46ab680a37",
+                                                           "byte":  10390764
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.42/AVX-Suite-macOS-3.42.zip",
+                                                         "sha256":  "e65d6e2cf03d6d0361cb5eeef068b7f98184f4862e1f7fbece8b87e889798840",
+                                                         "byte":  12524750
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.41",
                          "data":  "2026-12-24",
                          "nuovo":  [
