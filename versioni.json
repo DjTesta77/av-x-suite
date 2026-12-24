@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.33",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Sincronizza: quando l’analisi non lascia dubbi il file finale parte da solo anche se l’audio di riferimento del target non è la sua prima traccia. Prima, in quel caso, SXS si fermava alla revisione dei tagli e a «File finale» rifaceva la verifica di tutto il film, che poteva ritoccare la mappa e segnarla come modificata da te.",
+                                       "Duplicati: dopo «Tieni solo il file nuovo» gli originali finiti nel Cestino spariscono subito dall’elenco, senza premere «Aggiorna elenco»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.33/AVX-Suite-Windows-3.33.zip",
+                                                           "sha256":  "0970865e180095c4c098b450bd3960e737bdfc2ad9db92a4e163b1dbce25bf30",
+                                                           "byte":  10306544
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.33/AVX-Suite-macOS-3.33.zip",
+                                                         "sha256":  "cead9afab404db2e98a33716dfc2b75c21a1df09c99df2a75fec083938cbfbe9",
+                                                         "byte":  12440528
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.32",
                          "data":  "2026-12-24",
                          "nuovo":  [
