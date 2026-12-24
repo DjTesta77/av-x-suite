@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.51",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Stesso audio, niente «+»: se il target ha già lo stesso audio del donatore (stessa voce negli stessi punti e stesso suono, anche a volume diverso), la traccia del donatore non ha più il «+» verde solo perché sulla carta ha un codec o un bitrate migliore. Meno mux inutili, e la copia che non ha altro da dare diventa «NULLA DA OFFRIRE». Resta l’eccezione di una traccia senza perdita (DTS-HD MA, TrueHD, FLAC) contro una compressa: quella si prende."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.51/AVX-Suite-Windows-3.51.zip",
+                                                           "sha256":  "90db1f45eeb9dd685f999e2d6440b0c84656722e2956e700ef9ddb77e12c8a71",
+                                                           "byte":  10482185
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.51/AVX-Suite-macOS-3.51.zip",
+                                                         "sha256":  "f37d2918e78ccf3bfb93990ecf109eb998828e7c05fd14425ad90bd9f5dd20b2",
+                                                         "byte":  12616172
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.50",
                          "data":  "2026-12-24",
                          "nuovo":  [
