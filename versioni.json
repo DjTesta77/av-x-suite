@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.53",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Libreria: nuovo pulsante «Ascolta l’audio di tutti i film». Ascolta un file alla volta (pochi secondi l’uno) tutti i film in elenco, o solo quelli scelti con «Seleziona», e confronta le copie dello stesso film. Si ferma e si riprende quando vuoi: quello che è già stato ascoltato non si rifà, e mentre il motore lavora aspetta. Alla fine elenca i film con un surround finto o con doppiaggi diversi. Nella scheda di ogni film c’è anche «Ascolta l’audio di questo film».",
+                                       "Clic sulla lingua e ▶ per ascoltare la sola traccia ora ci sono anche in «Donatore + target» e in «File singoli», accanto a ogni traccia audio.",
+                                       "Dopo una correzione della lingua non si perde più nulla: doppio mono, surround finto, ascolto, analisi del video, edizione e scelta del target restano, anche negli MKV (dove il file viene riscritto). Solo il confronto dei doppiaggi si rifà da solo, in pochi secondi.",
+                                       "Corretto: la proposta «Rallenta il video del target» restava sullo schermo dopo aver liberato la coppia o svuotato la coda. La spunta ora viaggia con la coppia quando la metti in coda."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.53/AVX-Suite-Windows-3.53.zip",
+                                                           "sha256":  "5b922827e31d432b9c5fb41027e6e2e63d1a529789cbd9da961082f860405db3",
+                                                           "byte":  10501339
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.53/AVX-Suite-macOS-3.53.zip",
+                                                         "sha256":  "cfaed7f59d6fa72a29a1176027209e3e05386831bcea4397ea7982b3dc45e315",
+                                                         "byte":  12635324
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.52",
                          "data":  "2026-12-24",
                          "nuovo":  [
