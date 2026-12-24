@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.34",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Battute dei sottotitoli sempre presenti: quando un file non dichiara quante battute hanno i suoi sottotitoli (né nei conti di MKVToolNix né nell’indice), SXS le conta da solo leggendo il file una volta, in sottofondo. Nella riga compare «conto le battute…» e poi il numero, senza toccare le scelte già fatte. Il numero resta salvato: la volta dopo c’è subito. Vale in Donatore + target, File singoli e Verifica sottotitoli e audio.",
+                                       "Il conteggio delle battute si ferma da solo se fai partire un lavoro sullo stesso file, per non rallentarlo, e riparte alla prossima apertura.",
+                                       "Sincronizza sottotitoli: se il sottotitolo che trasferisci non ha un gemello di testo nel target (per esempio nel target c’è solo a immagini), SXS usa come riferimento un altro sottotitolo di testo del donatore che nel target c’è, anche se non lo trasferisci. Così non serve l’analisi dell’audio. Se i testi non combaciano si passa all’audio come prima."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.34/AVX-Suite-Windows-3.34.zip",
+                                                           "sha256":  "7c6f786d6ed4e7be9f118c769842a43653bfe09023446b0be42e8278e63e589c",
+                                                           "byte":  10313886
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.34/AVX-Suite-macOS-3.34.zip",
+                                                         "sha256":  "6b1fc506dc3638c28a7530037a8e60b8c23a95f766ce0daa0877a72d476b2cf5",
+                                                         "byte":  12447872
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.33",
                          "data":  "2026-12-24",
                          "nuovo":  [
