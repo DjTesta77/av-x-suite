@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.52",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Correggere la lingua di una traccia con un clic. In Duplicati e in Libreria la sigla della lingua di ogni traccia audio (ITA, ENG…) è sottolineata: cliccala, scegli la lingua giusta dal menu e premi «Applica». Negli MKV la lingua viene scritta nel file, negli altri formati resta nell’archivio di SXS; la scheda si aggiorna subito.",
+                                       "Ascoltare una sola traccia audio: accanto a ogni traccia c’è un piccolo ▶. Apre nel lettore cinque minuti di quella traccia soltanto (presi verso l’inizio del film, senza ricodifica), così capisci subito che lingua è o come suona.",
+                                       "Perché una copia non viene scelta: quando una copia ha più bitrate video del target ma non è il target, sulla sua scheda una riga dice il motivo (analisi del video, più risoluzione, codec più efficiente, oppure scelta tua con «Inverti»). E quando una traccia audio sulla carta migliore non viene presa perché il target ha già lo stesso audio, porta l’etichetta «il target ha già questo audio»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.52/AVX-Suite-Windows-3.52.zip",
+                                                           "sha256":  "c54bdd88d95631d4f8b4843fc645a0d6657c3554aca0e046fff1fc83d827034f",
+                                                           "byte":  10492072
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.52/AVX-Suite-macOS-3.52.zip",
+                                                         "sha256":  "57a158b51830d5fc14e58928beecd3a22841443ac01e7c2616412df3be633456",
+                                                         "byte":  12626060
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.51",
                          "data":  "2026-12-24",
                          "nuovo":  [
