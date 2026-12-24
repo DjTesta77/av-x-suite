@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.40",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Capitoli del donatore: un capitolo che cade dopo la fine del target non ferma più il lavoro. Se sono al massimo due (e non più di uno su cinque) SXS toglie solo quelli e lo segnala; se sono di più tiene i capitoli del target. Prima il file finale non veniva creato («Capitoli donatore oltre la durata target»). Trovato nelle prove notturne su «Il prezzo di Hollywood»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.40/AVX-Suite-Windows-3.40.zip",
+                                                           "sha256":  "da2be92ecfd8fcd4f74d6dc972beee142428016b7af906120835830665fd538f",
+                                                           "byte":  10355278
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.40/AVX-Suite-macOS-3.40.zip",
+                                                         "sha256":  "20a1bf4a5f77063d0283f940a1505a55482c595b54fe2a7e840c262544bed1c9",
+                                                         "byte":  12489263
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.39",
                          "data":  "2026-12-24",
                          "nuovo":  [
