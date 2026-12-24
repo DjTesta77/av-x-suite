@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.37",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Mux più rapido quando converti più tracce audio del target: SXS le converte insieme, leggendo il film una volta sola, invece di una dopo l’altra. Il risultato è identico. Su un film con due tracce DTS 5.1 convertite in Opus le due conversioni duravano circa 7 minuti e mezzo."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.37/AVX-Suite-Windows-3.37.zip",
+                                                           "sha256":  "e436cfb785d20ec8a9515443cf617130afac67b7c29eb5865c00b6fb82df081b",
+                                                           "byte":  10344046
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.37/AVX-Suite-macOS-3.37.zip",
+                                                         "sha256":  "127d1dd46b5d6559ea113f02600fbf642a4be6ef3f9a2063e7eedf8975191805",
+                                                         "byte":  12478031
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.36",
                          "data":  "2026-12-24",
                          "nuovo":  [
