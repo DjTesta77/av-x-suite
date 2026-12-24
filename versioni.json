@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.49",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Le etichette dell’ascolto ora sono in tutta la suite, non solo in Duplicati: «DOPPIAGGIO DIVERSO», «SUONO SVUOTATO», «più pieno», «ROMBO DI FONDO», «stesso audio dell’altra copia», volume più forte o più basso, e anche «DOPPIO MONO» e «SURROUND FINTO». In Libreria compaiono quando apri la scheda di un film: SXS ascolta in sottofondo le copie (pochi secondi, mai mentre il motore lavora) e ridisegna la scheda. In «Donatore + target» compaiono accanto alle tracce, usando quello che è già stato ascoltato.",
+                                       "Doppiaggio diverso e code: una coppia in cui il donatore ha un altro doppiaggio da tenere non entra nella coda automatica (che non prenderebbe quella traccia): finisce fra quelle da guardare, con l’indicazione di aprirla in «Donatore + target» e spuntare la traccia."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.49/AVX-Suite-Windows-3.49.zip",
+                                                           "sha256":  "08023b1512d4b34744f88086605e2e87b18f807e131b51665aa6c80ecaf44646",
+                                                           "byte":  10479930
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.49/AVX-Suite-macOS-3.49.zip",
+                                                         "sha256":  "7e324aa76f75bb97d0fba295cf6a738ab8bf11548e59eeb18b1760674be26fe4",
+                                                         "byte":  12613916
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.48",
                          "data":  "2026-12-24",
                          "nuovo":  [
