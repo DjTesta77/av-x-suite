@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.45",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Duplicati: nuovo pulsante «Inverti donatore e target». Quando a occhio preferisci l’altra copia, un clic e il target diventa lei: si aggiornano i ruoli, i «+» verdi e le copie da eliminare. La scelta resta anche alla prossima apertura e vale per la coda automatica; «Torna alla scelta automatica» la annulla.",
+                                       "Scelta del target quando le copie non si possono confrontare punto per punto: se il dettaglio fine arriva alla stessa fascia in tutte e due (per esempio «≈ 720p»), i pixel in più del file non contano e decidono codec e bitrate.",
+                                       "Il messaggio sopra le schede non rimanda più a «Indaga sulle versioni» quando quel pulsante non c’è: indica «Confronta i fotogrammi» e «Inverti donatore e target».",
+                                       "AudioX Ultra e SubX Ultra: nell’elenco dei duplicati restano solo i titoli in cui una copia ha davvero audio (o sottotitoli) da dare al target. Gli altri si vedono in SyncX Studio.",
+                                       "Duplicati: i film divisi in più file (DVD1, DVD2…) non compaiono più fra i doppioni; si uniscono da «Unisci i film divisi in parti».",
+                                       "Duplicati: l’elenco è sempre in ordine alfabetico, anche quando arriva dalla Libreria.",
+                                       "Consiglio «Sincronizzazione» fra copie della stessa durata: ora spiega che è la stessa edizione con l’audio sfasato di pochi millisecondi in modo costante, e che basta uno spostamento senza ricodifica."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.45/AVX-Suite-Windows-3.45.zip",
+                                                           "sha256":  "abea70be124dc1e93c8160a7fac7e644a0019e21d65372e432e677f3407c8d9b",
+                                                           "byte":  10429133
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.45/AVX-Suite-macOS-3.45.zip",
+                                                         "sha256":  "142810505f0de35683653ca3208ee554f6568354dc8ae9a77e18a6d2e0c0a7ff",
+                                                         "byte":  12563117
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.44",
                          "data":  "2026-12-24",
                          "nuovo":  [
