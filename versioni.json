@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.41",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Duplicati: una copia che è un’altra versione del film, ma più corta, con il video peggiore e senza audio o sottotitoli da dare, ora viene segnata «ALTRA VERSIONE · NULLA DA OFFRIRE» e SXS ne suggerisce l’eliminazione. Il tasto «Elimina le copie che non offrono nulla» del titolo la comprende. Prima restava solo «ALTRA VERSIONE DEL FILM» e la coppia non si chiudeva mai.",
+                                       "Se il confronto delle scene conferma che è una versione ridotta (non ha scene sue) la copia diventa «RIDOTTA · NULLA DA OFFRIRE», resta fra i duplicati ed entra anche in «Elimina tutte le copie che non offrono nulla», quando il target ha nettamente più risoluzione. Senza quella conferma si elimina solo dal suo titolo.",
+                                       "«Indaga sulle versioni»: quando il confronto delle scene fatto con il solo audio non è affidabile (vecchie pellicole, doppiaggi diversi), SXS lo rifà leggendo anche le immagini.",
+                                       "Prudenza: se una copia ha una traccia audio senza lingua e il target non ha l’italiano, SXS non la segna come «nulla da offrire» finché la lingua non è riconosciuta: potrebbe essere l’unico doppiaggio italiano.",
+                                       "«Riconosci le lingue mancanti» ora lavora anche sui file che non sono MKV (AVI, MP4…). Lì la lingua non si può scrivere dentro il file: SXS la tiene nel suo archivio e da quel momento la mostrano tutte le schermate, e i mux la scrivono nel file finale. In «File singoli» il tasto si chiama «Riconosci la lingua»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.41/AVX-Suite-Windows-3.41.zip",
+                                                           "sha256":  "344b893a178c4dffeb3e46f2261d97d0001f2b3d38e8d9d6bc8e0884ebe1af83",
+                                                           "byte":  10368815
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.41/AVX-Suite-macOS-3.41.zip",
+                                                         "sha256":  "10d7047947235bb1bc51bcf10525d950ad0b062bf882c96b0e1bd072bb7dfa26",
+                                                         "byte":  12502799
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.40",
                          "data":  "2026-12-24",
                          "nuovo":  [
