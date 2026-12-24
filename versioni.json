@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.32",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Verifica sottotitoli e audio: sotto il film ora ci sono le sue tracce, come negli altri moduli. Audio con lingua, formato, canali, bitrate e peso; sottotitoli con lingua, tipo e numero di battute; in più i sottotitoli in file accanto al film.",
+                                       "Verifica sottotitoli e audio: stessi pulsanti degli altri moduli. «Mostra nella cartella» accanto a «Scegli…», poi «Play», «Associa a TMDb», «Rinomina file», «Controlla e ripara» e le lingue di troppo.",
+                                       "Verifica sottotitoli e audio: «Sottotitoli consigliati per questo film». SXS guarda le lingue dell’audio e quelle scelte in «Lingue» e dice, per ognuna, se un sottotitolo completo c’è già o manca. Un pulsante cerca online solo quelli che mancano.",
+                                       "Verifica sottotitoli e audio: nel nuovo MKV puoi lasciare fuori una traccia del film togliendo la spunta, e convertire un audio scegliendo il formato dalla sua riga (AAC, Opus, E-AC3, AC3). Vale anche da solo, senza niente da aggiungere. Il film originale non viene toccato.",
+                                       "File singoli: aggiunto «Mostra nella cartella», come in Donatore + target."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.32/AVX-Suite-Windows-3.32.zip",
+                                                           "sha256":  "166d4430f9de548f41d7719bc3b4efee007f16ae8c34d7bc2feaf9e0c0549c98",
+                                                           "byte":  10303903
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.32/AVX-Suite-macOS-3.32.zip",
+                                                         "sha256":  "32c7703323207d55461461f5d4b72db3685bff9a4ffa816ff1ee2e5c5081e4c8",
+                                                         "byte":  12437888
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.31",
                          "data":  "2026-12-24",
                          "nuovo":  [
