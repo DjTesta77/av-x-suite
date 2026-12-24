@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.39",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Sincronizzazione guidata dalle immagini: corretto un errore che in certi film faceva scartare proprio la velocità giusta (bastava un tratto finito su immagini tutte nere) e scegliere quella sbagliata. L’audio del donatore veniva rallentato del 4% e spezzato in centinaia di pezzi, eppure il lavoro risultava riuscito. Trovato nelle prove notturne su King Kong (1933), dove la copia a 25 fotogrammi al secondo non è accelerata: prima 792 tratti alla velocità sbagliata, ora 99 alla velocità giusta.",
+                                       "In più, un controllo di sicurezza: se la mappa ricavata dalle immagini è una scaletta di piccoli passi tutti dalla stessa parte, SXS capisce che la velocità scelta è sbagliata e rifà la guida con quella vera. Se non migliora, rinuncia alle immagini invece di creare un file con l’audio rovinato."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.39/AVX-Suite-Windows-3.39.zip",
+                                                           "sha256":  "4ff613af856fe0c1644c6f99a1bf6432ab71cc0d2968a9d097f7b1f50748f3b6",
+                                                           "byte":  10353502
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.39/AVX-Suite-macOS-3.39.zip",
+                                                         "sha256":  "1d1d9b97e92f30b251fa7353a1b05af3d18df9124e488ff817eddb25eecd1dcf",
+                                                         "byte":  12487487
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.38",
                          "data":  "2026-12-24",
                          "nuovo":  [
