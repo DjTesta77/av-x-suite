@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.35",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Contenuti extra: un file che nel nome ha «(Extra)», «[Bonus]», «(Intervista)», «(Dietro le quinte)», «(Making of)», «(Scene eliminate)», «(Trailer)», «Titolo - Extra» o le sigle di Plex e Jellyfin («-featurette», «-behindthescenes»…) non è più una copia del film. Non compare in Duplicati e non è un titolo a parte nella Libreria: lo trovi nella scheda del film, fra i «Contenuti extra», con «Riproduci». Vale anche se ha la sua scheda NFO con lo stesso film.",
+                                       "Duplicati: una copia molto più corta delle altre (meno di un terzo) non diventa mai il target. Prima un extra di 16 minuti con il bitrate più alto risultava «TARGET» e il film intero «ALTRA VERSIONE». Ora è segnata «COPIA INCOMPLETA O EXTRA» e il film resta il riferimento.",
+                                       "Audio senza bitrate e dimensione: quando il file non li dichiara (per esempio un AAC in un file non scritto da MKVToolNix), SXS li misura da solo leggendo il file una volta, in sottofondo, nella stessa lettura che conta le battute. Compare «misuro la traccia…» e poi kbps e dimensione, che restano salvati. Vale in Duplicati, Donatore + target, File singoli e Verifica sottotitoli e audio.",
+                                       "Verifica sottotitoli e audio: le battute contate in sottofondo ora compaiono davvero nella riga (nella 3.34 venivano contate ma la riga non si aggiornava)."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.35/AVX-Suite-Windows-3.35.zip",
+                                                           "sha256":  "9ea3fc83c165ffb8597f1567acf7238c175338ad715c283f3900bb477226207f",
+                                                           "byte":  10328781
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.35/AVX-Suite-macOS-3.35.zip",
+                                                         "sha256":  "25c69066d7559e8ad294644a96db5876b217779fb2ad3e21747878c0ede9924c",
+                                                         "byte":  12462767
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.34",
                          "data":  "2026-12-24",
                          "nuovo":  [
