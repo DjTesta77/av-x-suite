@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.50",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Ascolto dell’audio, regola più prudente per «SUONO SVUOTATO» e «più pieno»: valgono solo se cambia davvero il corpo del suono. Una traccia con gli acuti tagliati da un bitrate basso non fa più sembrare «svuotata» l’altra copia. Controllato rifacendo le etichette su 31 coppie vere con il motore definitivo."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.50/AVX-Suite-Windows-3.50.zip",
+                                                           "sha256":  "9e55de4ef3547e7844d78e1501927b367864ba3789d3036ae571f50ed9f5f76a",
+                                                           "byte":  10480747
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.50/AVX-Suite-macOS-3.50.zip",
+                                                         "sha256":  "93455d559192045eb558fb2295851a32b37ddaa405312de858c5c1ced26108e2",
+                                                         "byte":  12614732
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.49",
                          "data":  "2026-12-24",
                          "nuovo":  [
