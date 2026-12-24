@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.38",
+                         "data":  "2026-12-24",
+                         "nuovo":  [
+                                       "Sincronizzazione fra due copie nella stessa lingua: SXS non si ferma più per i tratti brevi (fino a 12 secondi circa) in cui il suono delle due copie è diverso, quando subito prima e subito dopo lo scarto è identico. Lì non può esserci un taglio, quindi i tempi sono certi: il file viene creato e il tratto è riportato nelle note. Nelle prove notturne quattro film perfettamente allineati si fermavano per zone di 3-9 secondi.",
+                                       "Audio del donatore con la fine rovinata: se gli ultimi pacchetti della traccia non si riescono a leggere (fino a 2 secondi), SXS riempie quel vuoto con silenzio, lo segnala e crea il file. Prima si fermava con «Durata dell’audio sincronizzato inattesa».",
+                                       "Sottotitoli FORCED (o di poche battute) le cui battute cadono tutte in parti che il target non ha, per esempio la traduzione del titolo di testa in un donatore che comincia prima: la traccia viene esclusa con un avviso e il lavoro prosegue. Prima il file finale non veniva creato."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.38/AVX-Suite-Windows-3.38.zip",
+                                                           "sha256":  "5db26293b4278e273d291371c59811be6a1cdf0e423750d534385fe5c423063b",
+                                                           "byte":  10349038
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.38/AVX-Suite-macOS-3.38.zip",
+                                                         "sha256":  "700fbeeebfab56622b2790a7241c7781c9f548ce3e770f8fb870fae4a99cbcb2",
+                                                         "byte":  12483023
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.37",
                          "data":  "2026-12-24",
                          "nuovo":  [
