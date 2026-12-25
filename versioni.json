@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.58",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Due doppiaggi diversi della stessa lingua non si mescolano più. Prima SXS trattava due voci diverse come se fossero lo stesso audio: tanti tagli inutili, decine di zone da controllare e pezzi dell’altro doppiaggio infilati nella traccia. Ora se ne accorge da solo durante l’analisi, segue le immagini fotogramma per fotogramma, si aggancia a musica e rumori della traccia originale del film e mette a tempo tutta la traccia del donatore, con le sue voci dall’inizio alla fine. Dove al donatore manca un attimo resta il silenzio; solo se gli manca davvero una scena si sente la lingua originale, mai l’altro doppiaggio. In «Il Piccolo Grande Mago Dei Videogames» si passa da 169 tagli e 97 zone da controllare a 5 cambi e nessuna zona.",
+                                       "I cambi cadono nelle pause. Ogni punto in cui l’audio si sposta viene portato nella pausa più vicina fra una frase e l’altra, nel punto più silenzioso. Prima questo valeva solo per gli spostamenti di pochi centesimi, e a volte il taglio finiva in mezzo a una parola.",
+                                       "Coda automatica di Duplicati: le coppie con un altro doppiaggio ora partono da sole come le altre. Nel file finale trovi tutti e due i doppiaggi.",
+                                       "Se due copie hanno due doppiaggi e anche due montaggi diversi (decine di scene in punti diversi, come le due edizioni di «Cani arrabbiati»), SXS lo dice e consiglia di tenerle tutte e due, invece di darti decine di tagli da controllare.",
+                                       "Avviso quando serve il tuo intervento: rifatto. Il testo del secondo pulsante era sbagliato e tagliato, e sugli schermi ingranditi la finestrella era sfocata. Ora è nitida, i pulsanti sono «Apri SyncX Studio» e «Più tardi», e resta sempre davanti alle altre finestre.",
+                                       "Audio AAC del donatore scritto con ffmpeg o HandBrake: la traccia tagliata poteva uscire in anticipo di 21 millesimi. Corretto.",
+                                       "Sottotitolo italiano: niente più battute inventate (per esempio «Grazie.») nei secondi di silenzio prima dei titoli di testa."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.58/AVX-Suite-Windows-3.58.zip",
+                                                           "sha256":  "97d6f9575b3f654229ad28925d8ef7a68c3f4cd54b8be1c1a8def1e591a4cf2d",
+                                                           "byte":  10584024
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.58/AVX-Suite-macOS-3.58.zip",
+                                                         "sha256":  "7a6b0498ea351375128e12962c0072422214003888f4eae6a77c2b4e3a0b3e9a",
+                                                         "byte":  12718010
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.57",
                          "data":  "2026-12-25",
                          "nuovo":  [
