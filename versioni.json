@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.64",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Un 5.1 e un 2.0 non sono più «lo stesso audio». L’ascolto confronta voce e suono, non i canali: ora, se i canali veri sono diversi, l’etichetta dice «stessa colonna sonora dell’altra copia, qui con più canali (5.1 contro 2.0)» e la traccia con più canali viene presa (segno «+»), invece di lasciare la copia fra quelle che non offrono nulla. Un surround finto o un doppio mono contano come un canale solo.",
+                                       "Inizio e fine del film: un breve tratto in cui le due copie hanno un suono diverso (il marchio di un altro distributore, una coda diversa) non ferma più la coppia, se subito dopo il film combacia stabilmente. Caso vero: «La morte corre sul fiume», che si fermava per 5 secondi al settimo secondo."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.64/AVX-Suite-Windows-3.64.zip",
+                                                           "sha256":  "1fb520f76001f221035bdc4b0f46ccb2ee798168dda035638442d089525be475",
+                                                           "byte":  10629831
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.64/AVX-Suite-macOS-3.64.zip",
+                                                         "sha256":  "0b5699868fff8694951de2d48d273e275cc47386c2b0dd8e486090dc7e3e6cf3",
+                                                         "byte":  12763817
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.63",
                          "data":  "2026-12-25",
                          "nuovo":  [
