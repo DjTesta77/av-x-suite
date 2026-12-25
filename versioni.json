@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.71",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "SXS ora legge anche le parole dei cartelli, non solo dove sono. È quello che distingue un titolo da una scritta della scena: nei titoli c’è scritto «Directed by», «Regia di», «Aiuto regista», «Executive producers», «Paramount», «production»; su un’insegna, una lapide o un libro no.",
+                                       "«Grand Budapest Hotel» è a posto: le scritte delle prime scene («Old Lutz Cemetery», la copertina del libro) non passano più per titoli di testa. L’inizio del film torna a 0:53.",
+                                       "I titoli di testa finiscono all’ultimo cartello con parole da titolo (di solito la regia), più i cartelli di soli nomi che lo seguono da vicino. Una didascalia che arriva dopo è già film.",
+                                       "I titoli di coda sopra le immagini valgono solo se sui cartelli si leggono parole da titolo. Così l’ultima scena di un film, anche se piena di scritte, resta film.",
+                                       "Scritte colorate su fondo scuro: prima SXS guardava in bianco e nero e i titoli rossi di «300» quasi non li vedeva. Ora guarda a colori.",
+                                       "L’aggiornamento torna leggero: i modelli che leggono le scritte non stanno più nel pacchetto (era passato da 11 a 17 MB). SXS li scarica da solo, una volta, e ne controlla l’impronta. Finché non ci sono lavora come nella 3.69.",
+                                       "Niente riparte da capo, anche negli ultimi tre controlli: gli episodi doppi delle serie in Duplicati, «Dividi le puntate doppie» e il controllo di «Togli le lingue fuori dalle cinque» ricordano quello che hanno già guardato e ripassano solo le serie e i file cambiati."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.71/AVX-Suite-Windows-3.71.zip",
+                                                           "sha256":  "3932bc62a6f8529a895c022da3e25908134882f12eec72dd1198db220a2c8cff",
+                                                           "byte":  10800278
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.71/AVX-Suite-macOS-3.71.zip",
+                                                         "sha256":  "8579bde444276ab2aa10ee176a904405cd2588855cbe0dd66244434a8990683b",
+                                                         "byte":  12934262
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.70",
                          "data":  "2026-12-25",
                          "nuovo":  [
