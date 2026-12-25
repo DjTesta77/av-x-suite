@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.70",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "SXS ora legge le scritte sullo schermo. Finora riconosceva lo schermo nero e le scritte su fondo nero; i titoli che passano sopra le scene e i marchi senza nero attorno per lui erano ancora film. Ora trova le righe di testo dentro le immagini e riconosce anche quelli.",
+                                       "Inizio del film: i marchi delle case senza nero attorno (in «Dune - Parte due» Warner e Legendary: la testa ora arriva a 0:56, prima a 0:11) e i titoli di testa che scorrono sopra le prime scene o sopra disegni («Il buono, il brutto, il cattivo» fino a 3:01, «El Cid» fino a 6:10 dopo l’ouverture, «Il Gladiatore II» fino a 3:20). Dove sotto i titoli si parla, quello resta film e si controlla come il resto.",
+                                       "Fine del film: i titoli di coda che cominciano sopra le immagini. «La grande bellezza» (i titoli sul fiume, da 2:12:25: prima non li vedeva), «Tutti insieme inevitabilmente» (da 1:19:59, prima 1:21:51), «Dune - Parte due» (da 2:38:00, prima 2:39:09), «300» (da 1:48:55, prima non visti), «El Cid» con il cartello «Exit music», «La vita è bella», «Spider-Man: Brand New Day».",
+                                       "Le scene dentro i titoli restano scene: quella dopo i titoli di «Matrix Resurrections», «Spider-Man: No Way Home», «American Gangster» e la pubblicità delle sigarette in «C’era una volta a… Hollywood» sono segnate come immagini dentro i titoli, da tenere a tempo.",
+                                       "Che cosa non confonde: una o due righe in basso sono un sottotitolo impresso nell’immagine e restano film; il marchio fisso di un canale TV non conta; un’insegna o un telegiornale nell’ultima scena non fanno cominciare i titoli.",
+                                       "Limiti da sapere: se i cartelli dei titoli di testa passano di rado (uno ogni mezzo minuto o meno) SXS non li segue; le scritte scure su fondo scuro si vedono tardi; in un film pieno di scritte nelle prime scene («Grand Budapest Hotel») le prende per titoli di testa fino a 2:50. Negli ultimi due casi l’errore possibile è piccolo, e il parlato si controlla comunque.",
+                                       "Serve il motore del controllo del labiale, che SXS scarica da solo la prima volta che controlla un labiale. Finché non c’è, tutto funziona come nella 3.69. Il lavoro in più costa qualche secondo per film, una volta sola: il risultato resta in archivio."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.70/AVX-Suite-Windows-3.70.zip",
+                                                           "sha256":  "80b0f874be4506f0464e2fe0a562acaf7958deae7c4672dbf2a32919b56e31f6",
+                                                           "byte":  17439599
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.70/AVX-Suite-macOS-3.70.zip",
+                                                         "sha256":  "771d795bbe0ef89ddbebe8d532143fce45b06eb5ac65efce528949ec1f653943",
+                                                         "byte":  19573583
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.69",
                          "data":  "2026-12-25",
                          "nuovo":  [
