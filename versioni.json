@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.57",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Avviso quando serve il tuo intervento. Se una coppia della coda si ferma («da rivedere» o errore) oppure SXS ti fa una domanda, e in quel momento SXS non è la finestra davanti (stai guardando un film, lavori ad altro), compare un avviso sopra le altre finestre, in basso a destra, con un suono. Dice quale film e che cosa serve. «Apri SyncX Studio» porta davanti SXS, «Più tardi» lo chiude. Resta lì finché non rispondi. Se SXS è già davanti, l’avviso compare dentro la pagina. Su macOS e Linux è una notifica del sistema.",
+                                       "Coda con «Rallenta il video del target»: nella riga del lavoro ora c’è scritto giusto «dal target restano 0 audio» (prima contava le tracce messe da parte; il file era già giusto)."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.57/AVX-Suite-Windows-3.57.zip",
+                                                           "sha256":  "70174be31f7b170167d08f5f687b8601b02295900c39fadb1b4c5025f95faaca",
+                                                           "byte":  10539514
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.57/AVX-Suite-macOS-3.57.zip",
+                                                         "sha256":  "7ec0d132a180b07911dd21acffd7e5c7adef4601af18d3475ea1089e1a169a21",
+                                                         "byte":  12673499
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.56",
                          "data":  "2026-12-25",
                          "nuovo":  [
