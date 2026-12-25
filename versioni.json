@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.61",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "«Verifica sottotitoli e audio»: dopo «Crea il nuovo MKV con i selezionati» (e dopo la correzione del labiale) c’è «Tieni solo il file nuovo», come nelle altre lavorazioni. Vedi l’elenco dei file e confermi: il film di partenza va nel Cestino e il nuovo MKV prende il suo nome, così scheda e immagini restano abbinate.",
+                                       "Sottotitoli completi solo di nome: un sottotitolo segnato come completo ma con pochissime battute per la durata del film (meno di una e mezza al minuto) prende l’etichetta «POCHE BATTUTE» e non conta più come sottotitolo completo. SXS lo mette fra quelli che mancano e lo cerca. Vale in Duplicati, in Libreria e in «Verifica».",
+                                       "Confronto delle voci fra due copie: si fa anche quando le durate differiscono fino a 30 secondi (titoli o marchi in più). Prima queste coppie restavano senza le etichette «stesso audio» e «DOPPIAGGIO DIVERSO»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.61/AVX-Suite-Windows-3.61.zip",
+                                                           "sha256":  "8ff0e355907bc4045b3da436f9716590cc5609ea92e4412ee87d9fa7c28eafed",
+                                                           "byte":  10605768
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.61/AVX-Suite-macOS-3.61.zip",
+                                                         "sha256":  "9109f0c0b7c821d8b21ff88994f5e7a9f79c8bf6381ee162f12587080507dadd",
+                                                         "byte":  12739754
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.60",
                          "data":  "2026-12-25",
                          "nuovo":  [
