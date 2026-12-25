@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.74",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Inizio e fine del film: adesso SXS ha anche un giudice. Dove le sue regole restano in dubbio (lettere enormi o colorate, il titolo del film, nomi piccoli che scorrono sopra le immagini) un’AI locale che vede le immagini guarda il fotogramma e dice se sono titoli, un marchio o una scritta della scena. Guarda anche subito dopo l’inizio trovato e subito prima dei titoli di coda trovati, per vedere se i titoli continuano; e verso la fine del film quando le regole non hanno visto titoli di coda.",
+                                       "Il giudice usa Ollama con un modello che vede le immagini: lo sceglie da solo fra quelli installati, tutto resta sul computer e costa pochi secondi a film. Senza Ollama SXS lavora come prima. Nella nota «Schermo del target» c’è scritto quando ha guardato anche lui.",
+                                       "Provato su 28 film: «Il buono, il brutto, il cattivo» con i titoli in inglese finisce i titoli a 2:56 (prima 2:31), «L’uomo che non c’era» a 1:35 (prima 1:23), «Parasite» ha i nomi degli attori sopra la prima scena fino a 1:38 (prima 0:43), «Spider-Man: Brand New Day» in 4K ha i titoli di coda da 2:15:31 (prima 2:16:55). «Grand Budapest Hotel», pieno di scritte dentro le scene, resta giusto.",
+                                       "Libreria: la ricerca trova anche attori e registi. Scrivi un nome, almeno tre lettere e anche senza accenti, e compaiono tutti i suoi film che hai."
+                                   ],
+                         "corretto":  [
+                                          "Antivirus: i file di avvio .cmd e .bat sono stati riscritti senza le opzioni che insospettiscono gli antivirus.",
+                                          "Nella scheda di un film il nome del regista ora ha la sua spiegazione quando ci fermi il mouse."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.74/AVX-Suite-Windows-3.74.zip",
+                                                           "sha256":  "c8fd3a265b3d09e02bda47d235ade1151b5ad544af5df017b09a02ea813b40d2",
+                                                           "byte":  10865663
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.74/AVX-Suite-macOS-3.74.zip",
+                                                         "sha256":  "333da5034cc9d91960e31dc55868ceb633ebb3c333625db69a273aa8fa8eb5e2",
+                                                         "byte":  12998729
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.73",
                          "data":  "2026-12-25",
                          "nuovo":  [
