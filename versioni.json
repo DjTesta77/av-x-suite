@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.56",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Duplicati: «⇄ Inverti donatore e target» ora è anche dentro le schede delle due copie, subito sotto le scritte DONATORE e TARGET. Il pulsante c’era già nella riga in alto, ma in mezzo agli altri non si notava. Dopo l’inversione al suo posto trovi «↺ Torna alla scelta automatica».",
+                                       "Libreria: lo stesso pulsante «⇄ Inverti donatore e target» nella scheda del film, sopra le copie. È la stessa scelta di Duplicati: resta salvata e vale anche per la coda automatica."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.56/AVX-Suite-Windows-3.56.zip",
+                                                           "sha256":  "1492098046e42d6dc5c6b3cad86f2d083199e61dee4adae76c0f1b6c09968bb7",
+                                                           "byte":  10531065
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.56/AVX-Suite-macOS-3.56.zip",
+                                                         "sha256":  "4a4eeb52b303626851697b7a334e1335c98b4ff9895b5909ba22d1223c8b97a3",
+                                                         "byte":  12665051
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.55",
                          "data":  "2026-12-25",
                          "nuovo":  [
