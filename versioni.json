@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.62",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Duplicati: il pulsante «Chiudi» è in alto al centro."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.62/AVX-Suite-Windows-3.62.zip",
+                                                           "sha256":  "2e4164109cbc14f6604403a696778f10e4baa0a410843e098db7b37688c791fb",
+                                                           "byte":  10606009
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.62/AVX-Suite-macOS-3.62.zip",
+                                                         "sha256":  "e65acb25912a66a46bf95ded4b98b79e6383c7069f9267704b6d8c92f44926bf",
+                                                         "byte":  12739994
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.61",
                          "data":  "2026-12-25",
                          "nuovo":  [
