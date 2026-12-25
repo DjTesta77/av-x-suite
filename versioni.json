@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.60",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Duplicati: mentre SXS ascolta l’audio di un titolo adesso si vede. Sopra le schede c’è una riga con quale copia sta ascoltando e il tempo che passa, e accanto ad «Audio» di ogni copia compare «ascolto in corso…». Alla fine dice che ha finito; se non c’è nessuna etichetta da mettere, scrive che non ci sono difetti da segnalare. La stessa riga c’è nella scheda del film in Libreria.",
+                                       "Duplicati: tolto il pulsante «Guida e sicurezza» e spostato «Chiudi» in alto a destra, sulla riga di «Film» e «Serie TV»: non occupa più una riga da solo e le schede stanno più in alto. La guida si apre sempre dalla pagina principale.",
+                                       "Duplicati: quando le due copie sono pari all’analisi del video, la nota sulla copia con più bitrate spiega il motivo giusto (per esempio la risoluzione). Prima diceva per sbaglio che il target si vedeva meglio.",
+                                       "Duplicati: dopo «Aggiungi alla coda» non resta più la scritta «Confronto bitrate video e tracce audio delle copie…».",
+                                       "«Trova i sottotitoli che mancano»: la barra avanza anche durante ogni fase, e alla fine la pagina scrive «trovato e verificato» invece di continuare a dire che il sottotitolo manca."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.60/AVX-Suite-Windows-3.60.zip",
+                                                           "sha256":  "99be754f9bfe93f7af51b964ac40148031694509ba9aa5a82382730506e6c590",
+                                                           "byte":  10601401
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.60/AVX-Suite-macOS-3.60.zip",
+                                                         "sha256":  "d784406a2e355f03adfc372a59280cab8fde36545df48772ec0b634365d437d6",
+                                                         "byte":  12735386
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.59",
                          "data":  "2026-12-25",
                          "nuovo":  [
