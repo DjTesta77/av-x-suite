@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.73",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Duplicati: il conto delle copie che non offrono nulla non ricomincia più a ogni apertura. Il numero dell’ultima volta compare subito sul pulsante, e cambia solo se è cambiato davvero qualcosa: non riparte da zero e non sale a pezzi."
+                                   ],
+                         "corretto":  [
+                                          "La rinomina era rotta dalla 3.68: «Rinomina e associa tutti», «Associa» e «Rinomina file» finivano con l’errore «Termine \u0027LangCode\u0027 non riconosciuto» e il file restava col suo nome. Corretto. I film già associati e non rinominati si sistemano rilanciando «Rinomina e associa tutti».",
+                                          "Prima di ogni pubblicazione ora le regole di rinomina vengono provate da sole: un errore così non può più arrivare fino a te."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.73/AVX-Suite-Windows-3.73.zip",
+                                                           "sha256":  "163bcc9586f9524c27f09d02112fba464e02b2446438691b4aeeda432502fc51",
+                                                           "byte":  10847488
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.73/AVX-Suite-macOS-3.73.zip",
+                                                         "sha256":  "b4b4e8a5b44c401ede64e7e4b38aeaa6a5bc6f61d54eba7b5562c28f7140038e",
+                                                         "byte":  12980969
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.72",
                          "data":  "2026-12-25",
                          "nuovo":  [
