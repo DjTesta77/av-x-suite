@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.66",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Inizio e titoli di coda non bloccano mai il film. Marchi delle case di produzione, ouverture, titoli di testa e titoli di coda sono a parte: lì non c’è un labiale da rimettere a tempo, e una versione vale l’altra. Se in quei tratti le due copie hanno immagini o suono diversi, SXS non chiede più di controllarli e porta a termine il lavoro. Vale prima che il film cominci (entro i primi otto minuti) e dopo che è finito (negli ultimi otto minuti, oppure nell’ultimo 12% del film: ci sono titoli di coda lunghissimi), qualunque sia la durata del tratto. Prima il limite era di pochi secondi, e bastava un quarto di secondo di differenza nella musica per fermare tutto («King Kong» del 1933: ouverture all’inizio e cartello finale).",
+                                       "Nelle note dell’analisi resta scritto quale tratto è stato trattato così, da dove a dove. Un tratto diverso in mezzo ai titoli (titoli di testa dopo un prologo, titoli di coda prima di una scena finale) non si chiede di controllare se prima e dopo lo scarto è lo stesso: in mezzo non può esserci un taglio.",
+                                       "Più veloce quando la sola differenza sta all’inizio o alla fine: per le coppie nella stessa lingua SXS non deve più leggere le immagini dei due film per sciogliere il dubbio."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.66/AVX-Suite-Windows-3.66.zip",
+                                                           "sha256":  "d7d7af0c697d932be234552c4ac06e7b5d2aeaee21503f9fd40750ae6bbea594",
+                                                           "byte":  10677318
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.66/AVX-Suite-macOS-3.66.zip",
+                                                         "sha256":  "c2e10169fc9233059d5431d151005c8d1c85c46eba72a94129a91a83d336cf7c",
+                                                         "byte":  12811304
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.65",
                          "data":  "2026-12-25",
                          "nuovo":  [
