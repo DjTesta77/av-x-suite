@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.59",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Duplicati: aprendolo, le cartelle si rileggono davvero, ogni volta, senza premere «Aggiorna elenco». Prima si vedeva l’elenco salvato e SXS controllava solo che le copie già note ci fossero ancora: un film appena arrivato poteva comparire soltanto con il pulsante. Ora l’elenco salvato si vede subito e puoi già usarlo; intanto SXS rilegge le cartelle dei film, tutta la Libreria (così trova anche titoli e cartelle nuovi) e gli episodi delle serie. Accanto al numero dei titoli leggi a che punto è e, alla fine, a che ora ha riletto e quante copie sono nuove o in meno.",
+                                       "Duplicati: durante la rilettura il titolo aperto resta aperto. Se un disco non è collegato, i suoi film restano in elenco e te lo dice.",
+                                       "«SRT orfani»: la prima volta che lo apri la ricerca parte da sola."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.59/AVX-Suite-Windows-3.59.zip",
+                                                           "sha256":  "177b1a3fb0da11ca26829595cd3b657a1379b49df2e90b7d702149321b3af337",
+                                                           "byte":  10592904
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.59/AVX-Suite-macOS-3.59.zip",
+                                                         "sha256":  "c4b200e47e31f808b709d413cbd356a0377e3206b3e6cc9ed96ad4c571237ed4",
+                                                         "byte":  12726890
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.58",
                          "data":  "2026-12-25",
                          "nuovo":  [
