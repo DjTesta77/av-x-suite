@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.63",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Duplicati non rilegge più le cartelle a ogni apertura. Lo fa la prima volta che lo apri dopo l’avvio di SXS, e poi solo quando nelle cartelle della Libreria cambia davvero qualcosa: un film o una cartella arrivati, tolti o rinominati. Se ne accorge il sistema, senza far girare i dischi; con Duplicati aperto l’elenco si aggiorna da solo dopo circa mezzo minuto. «Aggiorna elenco» resta per quando vuoi tu.",
+                                       "Rapporto della coda: una pagina sola con le coppie fatte e il tempo impiegato, quelle che aspettano te con il motivo, quelle ancora in attesa, le coppie con dubbi lasciate fuori da «Analizza tutte le coppie» e lo spazio che liberi tenendo solo i file nuovi. Si apre da solo a coda finita (se le coppie nuove sono almeno due) e dal pulsante «Rapporto» nella coda.",
+                                       "Libreria, filtro «Cosa migliorare»: i film con un difetto che SXS conosce già (rombo di fondo, suono svuotato, surround finto, audio o sottotitoli che mancano, bassa risoluzione), in ordine di voto IMDb. Il motivo è scritto sotto ogni locandina.",
+                                       "Nome del file che non corrisponde al video: quando il nome dice un formato e il video ne ha un altro, il bollino lo scrive («480p · nel nome: 576p»), in tutta la Suite. «Rinomina file» corregge il nome.",
+                                       "Doppioni identici: due copie con la stessa dimensione al byte, la stessa durata e le stesse tracce prendono la scritta «COPIA IDENTICA»; una delle due risulta senza nulla da offrire e si elimina con gli altri.",
+                                       "Spazio recuperabile: il pulsante «Elimina tutte le copie che non offrono nulla» mostra quante copie sono e quanti GB liberi.",
+                                       "Confronto delle voci anche fra versioni diverse dello stesso film, fino a cinque minuti di differenza: SXS cerca la stessa scena più avanti o più indietro.",
+                                       "Inizio e fine del film con immagini diverse fra le due copie (marchi, titoli in un’altra lingua, ouverture): se musica ed effetti dei due film confermano i tempi, SXS non si ferma più a chiedere di controllare quel tratto. Se l’audio non lo conferma, il tratto resta da controllare come prima.",
+                                       "«Rallenta il video del target»: il punto in cui una copia perde un fotogramma viene trovato con uno scarto di pochi secondi invece di una quarantina."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.63/AVX-Suite-Windows-3.63.zip",
+                                                           "sha256":  "7050568d44c1d6d8c0036e195b56b389befe60dbf08d0448cc0df9640a05879f",
+                                                           "byte":  10625847
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.63/AVX-Suite-macOS-3.63.zip",
+                                                         "sha256":  "bf940d824bf0d0281fbf8128707a0c59ed46480dfe329567021be5ab6c64e978",
+                                                         "byte":  12759833
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.62",
                          "data":  "2026-12-25",
                          "nuovo":  [
