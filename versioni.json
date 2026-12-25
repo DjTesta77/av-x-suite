@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.68",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "SXS guarda lo schermo. A ogni analisi di una coppia guarda il target e trova fin dove arriva la testa (schermo nero, ouverture con l’immagine ferma, cartelli e marchi fra un nero e l’altro) e dove cominciano i titoli di coda (scritte su fondo nero fino alla fine, oppure il solo schermo nero della musica d’uscita). Lo scrive nelle note: «fino a… c’è un’ouverture, che non è film; i titoli di coda cominciano a… e durano…». Lo fa mentre legge l’audio, in pochi secondi, e ricorda l’esito finché il file non cambia. Provato su 24 film della libreria.",
+                                       "Un’ouverture lunga o titoli di coda lunghissimi non bloccano più il lavoro: le due finestre di inizio e fine, prima fisse (otto minuti, o il 12% del film), ora arrivano fin dove SXS ha visto l’ouverture o i titoli.",
+                                       "Parlato dentro i titoli di coda: SXS guarda lo schermo in quei punti. Scritte su fondo nero vuol dire canzone dei titoli, e la zona non blocca; immagini vuol dire scena dentro i titoli (come nei film Marvel), e quella resta da controllare. Il parlato che comincia prima delle immagini continua a valere come film.",
+                                       "Limite da sapere: i titoli che scorrono sopra le scene (i primi cartelli col cast sopra le immagini) e i marchi senza nero attorno per SXS sono ancora film. Lì vale la regola di prima.",
+                                       "Lingua corretta a mano: ora resta. In molti MKV l’inglese è scritto in una sola delle due etichette della lingua, e la correzione finiva solo in quella: la scheda continuava a dire «inglese». Ora SXS scrive tutte e due le etichette, sempre senza riscrivere il film, rilegge il file e dà la correzione per fatta solo se la lingua è proprio quella scelta. Su un file corretto con la versione precedente basta ripetere la correzione una volta.",
+                                       "Duplicati e Libreria: «NULLA DA OFFRIRE» è una targhetta colorata, e il comando «Elimina le copie che non offrono nulla» ha lo stesso colore quando c’è qualcosa da eliminare."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.68/AVX-Suite-Windows-3.68.zip",
+                                                           "sha256":  "0f4a5f81d2ce1e319050678c9faa2acaa184721c7766d9f2ca11aac317356987",
+                                                           "byte":  10729989
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.68/AVX-Suite-macOS-3.68.zip",
+                                                         "sha256":  "79f8ea632f4310516935c4a5e9c12e56728b63bd36b2a5456d3d87bc717110bf",
+                                                         "byte":  12863975
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.67",
                          "data":  "2026-12-25",
                          "nuovo":  [
