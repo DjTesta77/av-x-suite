@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.55",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "«Rallenta il video del target»: sincronia controllata sulle immagini lungo tutto il film. Prima di creare il file SXS confronta i cambi di scena delle due copie in una dozzina di punti (circa un minuto in più, sola lettura). Se le immagini del target sono avanti o indietro di qualche fotogramma rispetto a quelle del donatore, tiene un fotogramma un attimo in più (o ne stringe quattro) nei punti giusti e sposta l’audio di quel che serve, senza ricodificare nulla. Alla fine leggi quanto era lo scarto e quanto ne resta. In «All That Jazz» lo scarto andava da +19 a −64 millesimi: con la correzione resta sotto un millesimo.",
+                                       "«Donatore + target»: un altro doppiaggio della stessa lingua entra nel file finale da solo. Se donatore e target hanno un audio nella stessa lingua, SXS confronta le voci (pochi secondi, la prima volta) e, se sono due doppiaggi diversi, spunta la traccia del donatore e tiene anche quella del target, qualunque sia la qualità. Te lo dice con un avviso. Se cambi tu le spunte, resta la tua scelta.",
+                                       "Coda automatica di Duplicati: le coppie con un altro doppiaggio restano ancora fra quelle «da guardare»; aprendole in «Donatore + target» la traccia è già spuntata."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.55/AVX-Suite-Windows-3.55.zip",
+                                                           "sha256":  "c8091498d1cfe9e25c8ae0dbf8b372392f0d6eaa90cd70582370435d0cfbf4d0",
+                                                           "byte":  10528665
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.55/AVX-Suite-macOS-3.55.zip",
+                                                         "sha256":  "7266e446ebc1051026233977bdfbbe653394b08692a2f730c8d9dc9447d0b296",
+                                                         "byte":  12662651
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.54",
                          "data":  "2026-12-25",
                          "nuovo":  [
