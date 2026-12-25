@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.54",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Libreria: i difetti dell’audio ora si vedono sulle locandine. In basso a sinistra compare l’etichetta più grave fra le copie del film: «ROMBO DI FONDO» e «SUONO SVUOTATO» in rosso, «DOPPIAGGIO DIVERSO» e «SURROUND FINTO» in giallo, «DOPPIO MONO» in grigio. Fermando il puntatore sull’etichetta leggi quale copia ha cosa. Le locandine si riempiono man mano che i film vengono ascoltati: per riempirle tutte premi «Ascolta l’audio di tutti i film» (i film già ascoltati non si rifanno).",
+                                       "Libreria: nuovo filtro «Audio con difetti». Mostra solo i film con un rombo di fondo, un suono svuotato, un surround finto o un doppiaggio diverso, così trovi subito quelli a cui cercare una copia migliore.",
+                                       "Libreria: anche i film con una sola copia hanno le etichette dell’ascolto nella scheda, l’ascolto in sottofondo quando apri la scheda e il pulsante «Ascolta l’audio di questo film». Prima c’erano solo nei film con più copie.",
+                                       "«Verifica sottotitoli e audio»: il ▶ accanto alla traccia e il clic sulla sigla della lingua ora lavorano sul film scelto lì. Nella 3.53 il ▶ si vedeva già, ma andava a prendere i file di «Donatore + target».",
+                                       "«Donatore + target» con «Rallenta il video del target»: le tracce audio del target ora si vedono senza spunta e ferme, con la nota «non entra: video rallentato», perché in quel caso non entrano nel file finale. Togliendo «Rallenta» tornano le spunte di prima."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.54/AVX-Suite-Windows-3.54.zip",
+                                                           "sha256":  "335dc91ab81933266bdbc8520cfc94e2c5abea03c3fd5a4007764977b1f8d296",
+                                                           "byte":  10513100
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.54/AVX-Suite-macOS-3.54.zip",
+                                                         "sha256":  "d0540e136b5fb406fc9b19f811ecd2ebe1a73d7a386bf53bb73357eb5296ece8",
+                                                         "byte":  12647084
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.53",
                          "data":  "2026-12-24",
                          "nuovo":  [
