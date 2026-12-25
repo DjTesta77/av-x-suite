@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.72",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Suggerimenti su ogni pulsante. Fermando il puntatore su un qualsiasi pulsante, in tutta l’app, compare un riquadro grande e leggibile che dice a che cosa serve. Vale anche per i pulsanti delle finestre e per quelli disattivati.",
+                                       "Libreria: il campo di ricerca resta sempre in alto, anche mentre scorri e anche dentro la scheda di un film. Scrivendo dalla scheda torni all’elenco già filtrato, senza dover prima uscire.",
+                                       "Un file che non si apre viene riconosciuto. Se l’ascolto dell’audio trova un film rovinato o incompleto lo dice in chiaro («il file non si apre: va scaricato di nuovo»), mette l’etichetta «NON SI APRE» sulla locandina, lo elenca in «Cosa migliorare» e non lo riprova più a ogni passata.",
+                                       "Avvio più pulito agli occhi degli antivirus. I programmi che aprono le tre app ora sono sempre gli stessi file, identici da una versione all’altra (prima venivano ricreati a ogni aggiornamento, e per Windows erano ogni volta programmi mai visti); e partono senza le due opzioni di PowerShell che gli antivirus guardano con più sospetto.",
+                                       "Titoli di testa, tre passi avanti. Dopo l’ultimo cartello SXS guarda qualche fotogramma in più (i cartelli che passano fra una lettura e l’altra prima sfuggivano), riconosce i cartelli pieni di testo che seguono i titoli (premesse, proverbi) e accetta i titoli animati con poche scritte. «King Kong» (1933): l’inizio del film ora è a 2:02, prima 1:32. «L’uomo che non c’era»: 1:23, prima 1:02. «Il buono, il brutto, il cattivo» con i titoli in inglese: 2:31, prima 0:23."
+                                   ],
+                         "corretto":  [
+                                          "Il controllo dello schermo a volte restava appeso mentre si chiudeva, a risultato già pronto: il motore aspettava fino a due minuti e mezzo e poi faceva a meno di quel risultato. Trovata la causa e corretta: ora si chiude subito.",
+                                          "Nella finestra degli aggiornamenti non compare più la voce «Problemi risolti» vuota."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.72/AVX-Suite-Windows-3.72.zip",
+                                                           "sha256":  "9c57a76c830c2bae154d46a848afa8965d01b8f8c7cc0cdfb380f2262be9a45a",
+                                                           "byte":  10840288
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.72/AVX-Suite-macOS-3.72.zip",
+                                                         "sha256":  "38d1b7a6ff9f2451416939dedc60157b6a9e43a9830c991b430c94cf6708a695",
+                                                         "byte":  12973769
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.71",
                          "data":  "2026-12-25",
                          "nuovo":  [
