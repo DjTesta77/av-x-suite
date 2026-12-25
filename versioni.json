@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.69",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Niente più ripartenze da capo. «Ascolta l’audio di tutti i film» teneva il conto di tutti i file e a ogni avvio li ripassava uno per uno, anche quelli già ascoltati: per questo ci metteva minuti solo a ripartire. Ora i file già ascoltati escono dal conteggio e SXS parte subito da quelli che restano; la finestra dice quanti erano già fatti e quanti ne restano. Se tutto è già fatto lo dice subito.",
+                                       "L’ascolto di tutta la Libreria riprende da solo. Se chiudi SXS o lo aggiorni mentre ascolta, alla riapertura riparte da dove era, in secondo piano e senza aprire finestre: l’avanzamento resta nel pulsante della Libreria.",
+                                       "«Analizza tutte le coppie» fa lo stesso: le coppie già analizzate e già ascoltate non si ripassano, e il conteggio dice solo quante ne restano da lavorare.",
+                                       "Battute dei sottotitoli: ora si contano per tutti i sottotitoli interni, non solo quando le due copie avevano la stessa etichetta. E quando apri un titolo a cui manca un numero, SXS lo conta subito, con una riga che dice che cosa sta facendo e da quanto. Prima il conto aspettava in fondo a una fila dietro a tutto il resto, e certe copie non venivano contate mai.",
+                                       "Un sottotitolo FULL che al target manca ora conta come qualcosa da offrire, anche se il target ha già l’SDH nella stessa lingua. La copia che lo porta diventa donatore e non è più «nulla da offrire».",
+                                       "Scelta del target: fra due copie con la stessa risoluzione, quella con più dettaglio vero in tutte le fasce e più bitrate vince su quella più leggera che ha lisciato l’immagine. E due copie che differiscono solo per le bande nere ai lati non si decidono più contando i punti.",
+                                       "«Elimina le copie che non offrono nulla»: mentre ascolta l’audio prima di eliminare ora dice a che punto è («12 di 85»)."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.69/AVX-Suite-Windows-3.69.zip",
+                                                           "sha256":  "efda918153ae940c88d42f059c3e875bb4b84338b4efc25ac92791a7b1caea62",
+                                                           "byte":  10743958
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.69/AVX-Suite-macOS-3.69.zip",
+                                                         "sha256":  "50dc12ca05bd4e4d13181809f1c869900721f68416a0fbd15b90122dfdb012f1",
+                                                         "byte":  12877943
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.68",
                          "data":  "2026-12-25",
                          "nuovo":  [
