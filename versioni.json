@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.65",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "Due versioni dello stesso film, una più lunga e una più corta: il lavoro si fa sempre sulla più lunga, che ha più film. La più corta resta la copia da tenere solo se si vede nettamente meglio (più risoluzione vera o HDR, almeno il doppio del bitrate, o l’analisi del video la dà migliore). Se non ha nemmeno un audio che alla lunga manca del tutto (una lingua che non ha, o un altro doppiaggio), è «NULLA DA OFFRIRE» e va fra le copie da eliminare: SXS lo dice dopo aver confrontato le voci delle due copie, perché un altro doppiaggio sarebbe da tenere. I suoi sottotitoli non contano: coprirebbero solo le sue scene; quelli che mancano si cercano in rete. Vale anche quando una copia ha «Extended Edition» nel nome («La grande bellezza»: 174 minuti contro 141).",
+                                       "In Libreria le etichette TARGET, DONATORE e NULLA DA OFFRIRE compaiono anche fra edizioni diverse, con le stesse regole di Duplicati: la copia intera è il TARGET, quella ridotta è «RIDOTTA · NULLA DA OFFRIRE» se non ha niente da dare («Il lupo dei mari»). Prima, fra due edizioni, non compariva nessun ruolo. E in Duplicati questi titoli restano in elenco, invece di finire nascosti fra le «edizioni diverse». Corretto anche un difetto: la copia con un audio fuori dalle cinque lingue (per esempio il tedesco) poteva restare senza ruolo e senza confronto.",
+                                       "Le voci si confrontano anche fra due versioni di durata diversa. Quando apri un titolo così, il confronto delle scene parte da solo in sottofondo; poi SXS ascolta le stesse scene nelle due copie e dice se il doppiaggio è lo stesso («stesso doppiaggio dell’altra versione») o un altro. Il suono (acuti, bassi, volume) invece si confronta solo fra copie con le stesse scene: fra due versioni diverse non avrebbe senso, e non si fa più.",
+                                       "Sotto le schede resta scritto com’è andato l’ascolto: «nessun difetto da segnalare», oppure perché le voci di due copie non sono state confrontate. Anche in Libreria. E se a una copia mancano i quattro valori del video (dettaglio, pulizia, area utile), SXS li misura da solo.",
+                                       "«Ascolta l’audio di tutti i film»: una sola finestra. «Nascondi» la chiude ma l’ascolto continua in sottofondo, e il pulsante in Libreria mostra a che punto è; un clic la riporta davanti (prima ne apriva un’altra e sembrava ricominciare). I film con qualcosa da segnalare compaiono subito nell’elenco, non alla fine, e c’è la stima del tempo che manca. Mentre SXS fa un mux o un’analisi l’ascolto non si ferma più del tutto: continua sui film che stanno su altri dischi e rimanda quelli del disco occupato.",
+                                       "Controlli prima di ogni mux. Prima di partire SXS si assicura di avere quello che gli serve: lingue dell’audio riconosciute (le tracce senza lingua vengono ascoltate), audio ascoltato e doppiaggi confrontati; i sottotitoli che mancano li scarica come già faceva. Vale per la coda, per «Analizza tutte le coppie» (che ora decide dopo aver ascoltato) e per «Donatore + target», dove parte da sola anche un’analisi veloce del video se manca. Se dai controlli risulta che il lavoro non ha più senso (il donatore non ha nulla da dare, o è lui la copia migliore) la coppia non parte e lo dice.",
+                                       "Nelle note dell’analisi, per ogni tratto rimasto da controllare all’inizio o alla fine del film, c’è scritto il perché: quante finestre di audio sono state misurate, quanto sono d’accordo e di quanti millisecondi si scostano."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.65/AVX-Suite-Windows-3.65.zip",
+                                                           "sha256":  "9cd1005ce79075945f49998e41f8ad4a2fd118c792cbfcfd5e6cb0454cb65e02",
+                                                           "byte":  10672613
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.65/AVX-Suite-macOS-3.65.zip",
+                                                         "sha256":  "f0f6a59ffe46c37075443e20feb4c44f0ae4d6db2ca7c2b2b1fbccc9c85db526",
+                                                         "byte":  12806600
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.64",
                          "data":  "2026-12-25",
                          "nuovo":  [
