@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.67",
+                         "data":  "2026-12-25",
+                         "nuovo":  [
+                                       "SXS separa le tre parti di un film: l’inizio (marchi delle case di produzione, ouverture, titoli di testa), il film, i titoli di coda. Il film comincia dove le due copie cominciano a combaciare, oppure prima, se lì si sente già parlare: ci sono film in cui il parlato parte prima delle immagini, o sopra i titoli. Finisce dove le copie smettono di combaciare, oppure dopo, se si parla ancora. Quello che resta fuori non si mette a tempo e non blocca mai il lavoro; quello che sta dentro è film e si verifica come tutto il resto.",
+                                       "Un’ouverture con la sola musica e l’immagine ferma, anche di parecchi minuti, sta fuori dal film: non c’è parlato. La musichetta di un marchio non conta come parlato.",
+                                       "Per sapere dove si parla SXS usa le battute dei sottotitoli di testo del target, che non contano le canzoni. Se non ci sono usa la voce rilevata nell’audio, con una soglia più alta. Alla fine del film vale solo con i sottotitoli: la voce rilevata non distingue una scena da una canzone dei titoli di coda, e nel dubbio i titoli di coda non bloccano.",
+                                       "Nelle note dell’analisi c’è scritto che cosa è stato trattato come inizio o come fine, da dove a dove, e se una parte è stata tenuta come film perché lì si parla."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.67/AVX-Suite-Windows-3.67.zip",
+                                                           "sha256":  "dca8437624f4f638cdf7f81376d2371f94540c73c29f066c628b95f3ab1c355c",
+                                                           "byte":  10683271
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.67/AVX-Suite-macOS-3.67.zip",
+                                                         "sha256":  "766c946588de67399311302d44787e5beeb43c05041ffaf2fb4bb461d590d6f9",
+                                                         "byte":  12817256
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.66",
                          "data":  "2026-12-25",
                          "nuovo":  [
