@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.75",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Libreria: nuovo pulsante «Esporta elenchi…». Crea un file per Excel o di testo con tutti i film, oppure con registi, saghe, premi, liste, generi, qualità e le tue raccolte. Scegli gli elenchi completi, incompleti o tutti; i film che hai, quelli che mancano o tutti e due; e due ordini, uno per gli elenchi e uno per i film dentro ogni elenco (per esempio i registi in ordine alfabetico e i loro film mancanti per anno).",
+                                       "Anche per un solo regista o una sola raccolta: nella sua pagina c’è «Esporta questo elenco», con i film che hai e quelli che mancano.",
+                                       "I titoli dei film che mancano compaiono in caratteri latini, nella schermata e nei file esportati. Dove TMDb non ha il titolo italiano e quello originale è in un’altra scrittura, SXS legge una volta sola il titolo inglese.",
+                                       "Il vecchio «Esporta i film mancanti» è dentro il nuovo pulsante: scegli «Solo i film che mancano» e «Senza doppioni»."
+                                   ],
+                         "corretto":  [
+                                          "Duplicati: il numero delle copie che non offrono nulla non si ricalcola più a pezzi. Prima il conto partiva un secondo dopo l’apertura, quando l’archivio delle copie non era ancora in memoria, e mostrava un numero troppo basso per minuti. Ora sul pulsante resta il numero dell’ultima volta, e il conto si fa una volta sola, in pochi secondi, quando l’archivio è pronto.",
+                                          "Antivirus: tolta un’altra opzione sospetta, quella con cui partiva l’aggiornamento."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.75/AVX-Suite-Windows-3.75.zip",
+                                                           "sha256":  "fc2781731d98a4fb1b632015205581adda02d4389baedc7409f057cc2cacbced",
+                                                           "byte":  10889039
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.75/AVX-Suite-macOS-3.75.zip",
+                                                         "sha256":  "0b0a9c144069fffdbd8ec12139db15d11081d6836526c4ffde281d333364007a",
+                                                         "byte":  13022105
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.74",
                          "data":  "2026-12-25",
                          "nuovo":  [
