@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.84",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Inizio e fine dei film: il marchio di un canale rimasto nell’immagine per tutto il film (per esempio «Rai Play») non viene più preso per un nome dei titoli di coda.",
+                                          "Il titolo del film che arriva dopo una prima scena conta nei titoli di testa in tutte le copie."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.84/AVX-Suite-Windows-3.84.zip",
+                                                           "sha256":  "229feb7788625c785a608558b4d8c5d3cd87fd92aaf0bba73822f59caf758bc8",
+                                                           "byte":  11048033
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.84/AVX-Suite-macOS-3.84.zip",
+                                                         "sha256":  "a8a24fcba898bfef59508c161dca654ad14f5a1514efaa30e06cb6c614387c1c",
+                                                         "byte":  13181099
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.83",
                          "data":  "2026-12-26",
                          "nuovo":  [
