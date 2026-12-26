@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.83",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Inizio e fine dei film: SXS legge i titoli di seguito, un fotogramma ogni due secondi e mezzo, invece di fermarsi ai soli fotogrammi chiave. Le copie dello stesso film ora danno lo stesso inizio e la stessa fine.",
+                                       "L’inizio arriva fino al cartello del regista, anche quando i titoli scorrono sopra le prime scene o riprendono dopo una scena intera.",
+                                       "I titoli di coda si trovano anche quando durano pochi secondi, quando i nomi compaiono uno alla volta sopra le ultime immagini e quando in fondo al file ci sono minuti di nero.",
+                                       "Si riguardano solo i film dubbi e quelli con copie che non concordano: gli altri restano fatti."
+                                   ],
+                         "corretto":  [
+                                          "Insegne, monitor, sottotitoli impressi e didascalie finali non vengono più presi per titoli.",
+                                          "Un file rovinato, che non si legge come video, viene detto chiaramente.",
+                                          "I film con moltissimi fotogrammi chiave si guardano in meno di un minuto invece di tre e mezzo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.83/AVX-Suite-Windows-3.83.zip",
+                                                           "sha256":  "af568112b73676293c10172d354507a430e8a5f5cb54403dd24a21e19ff37730",
+                                                           "byte":  11046833
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.83/AVX-Suite-macOS-3.83.zip",
+                                                         "sha256":  "1190b52303c523d328a28bc4355a6fee2f2a24f4f2288c2d45c3d0a618001afb",
+                                                         "byte":  13179899
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.82",
                          "data":  "2026-12-26",
                          "nuovo":  [
