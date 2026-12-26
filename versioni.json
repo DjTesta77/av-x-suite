@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.85",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Inizio e fine dei film: quando due copie della stessa durata danno risposte diverse, SXS rilegge solo il pezzo conteso, decide dove comincia e dove finisce il film e mette d’accordo tutte le copie. Succede da solo la prossima volta che premi «Inizio e fine dei film»: non riparte niente da capo.",
+                                       "A fine giro compare un pulsante facoltativo per riguardare anche i film visti con le regole di prima. Si può interrompere: riprende da dove era arrivato.",
+                                       "Prima di un mux, se il film era stato visto con le regole di prima, SXS ne riguarda da solo l’inizio e la fine mentre fa l’analisi."
+                                   ],
+                         "corretto":  [
+                                          "Le scritte in cinese, giapponese e coreano ora vengono riconosciute come titoli quando si confrontano due copie dello stesso film.",
+                                          "I titoli di coda interrotti da una scena lunga non fanno più partire la fine del film troppo tardi quando un’altra copia aveva visto giusto."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.85/AVX-Suite-Windows-3.85.zip",
+                                                           "sha256":  "42b469baa9acaf1fe200620d9966f9e6dfc0303521839112bfe27732c4d2807f",
+                                                           "byte":  11058257
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.85/AVX-Suite-macOS-3.85.zip",
+                                                         "sha256":  "1bc392c4295b80cdd445bec385878307c9f272598fe20275b7336e98d032a154",
+                                                         "byte":  13191323
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.84",
                          "data":  "2026-12-26",
                          "nuovo":  [
