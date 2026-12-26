@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.87",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Ascolto dell’audio: SXS fa più ascolti insieme anche sullo stesso disco. Prova con uno, due, tre e così via, misura i tempi e si ferma appena il disco comincia a perdere. Il numero giusto lo trova per ogni disco e se lo ricorda.",
+                                       "La finestra dell’ascolto elenca, disco per disco, tutti i film che sta ascoltando in quel momento."
+                                   ],
+                         "corretto":  [
+                                          "Anche con molti ascolti in corso i comandi di SXS restano pronti."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.87/AVX-Suite-Windows-3.87.zip",
+                                                           "sha256":  "2ffd7c10685b259aa9952e5e60914e410f2b2bb83ee8d4056e13e2dde4eaf666",
+                                                           "byte":  11072723
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.87/AVX-Suite-macOS-3.87.zip",
+                                                         "sha256":  "f3ca005ae32a07d39f3d3d362b678c1e73f68433a4c1f30e1806067c36e7e94a",
+                                                         "byte":  13205789
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.86",
                          "data":  "2026-12-26",
                          "nuovo":  [
