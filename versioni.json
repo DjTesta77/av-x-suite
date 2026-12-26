@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.79",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Libreria: nuovo pulsante «Amici» (prima tappa). Un amico approvato da te vede l’elenco dei titoli delle raccolte che scegli per lui, e tu vedi le sue. Per ora niente visione e niente download.",
+                                       "La porta per gli amici è un programma separato, chiusa finché non la apri tu, e funziona solo attraverso la rete privata Tailscale. Ogni computer va approvato confrontando un codice, e puoi togliere l’accesso o chiudere a tutti in un momento."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.79/AVX-Suite-Windows-3.79.zip",
+                                                           "sha256":  "0546caa147ad4396307fb1d476b51a4450dabc5a62cd75a94785654fb78db322",
+                                                           "byte":  10975394
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.79/AVX-Suite-macOS-3.79.zip",
+                                                         "sha256":  "64196936abbbafae4a54415c0c1515ad9c36e5b6a542997cc2039fc948a25845",
+                                                         "byte":  13108460
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.78",
                          "data":  "2026-12-26",
                          "nuovo":  [
