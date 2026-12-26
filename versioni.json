@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.90",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Antivirus: la finestra per scegliere file e cartelle e l\u0027avviso «Serve il tuo intervento» non partono più con un comando codificato, che gli antivirus guardano con sospetto. Ora sono file normali e leggibili. Anche gli altri programmi interni partono senza l\u0027opzione che salta i controlli scritta sulla riga di comando. Per chi usa SXS non cambia nulla."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.90/AVX-Suite-Windows-3.90.zip",
+                                                           "sha256":  "528e5f0ec1c5a6eed0b3c10c38147c85a43ad22e66e3fca29a2b45abd67bb08a",
+                                                           "byte":  11092742
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.90/AVX-Suite-macOS-3.90.zip",
+                                                         "sha256":  "63fc0f0a4f07f5e252a820d20e1d4f8b79cdcabb4acf4b6d8561ec091d3039f2",
+                                                         "byte":  13225808
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.89",
                          "data":  "2026-12-26",
                          "nuovo":  [
