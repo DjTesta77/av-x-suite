@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.89",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Duplicati e Libreria, scelta della copia migliore: un 1080p AV1 leggero non vince più da solo contro un 720p H.264 che ha più bitrate e lo stesso dettaglio vero. A bitrate basso l\u0027AV1 liscia grana e tessuti, e le righe in più restano sulla carta. La regola nasce dalle inversioni fatte a mano e da un confronto alla cieca su decine di coppie. Vale anche per i film già analizzati: non serve rifare l\u0027analisi. Le copie scelte a mano con «Inverti donatore e target» non cambiano."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.89/AVX-Suite-Windows-3.89.zip",
+                                                           "sha256":  "7f5de1c2293390941cf430e03c258e9e085d645beef27376a3c077c5aebca0ab",
+                                                           "byte":  11087462
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.89/AVX-Suite-macOS-3.89.zip",
+                                                         "sha256":  "d680d59b9b076fdbf69c5ceaa7e6e31c41633a2aaab5f05fbfba440f14545a53",
+                                                         "byte":  13220528
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.88",
                          "data":  "2026-12-26",
                          "nuovo":  [
