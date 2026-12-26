@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.92",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Dischi meccanici più silenziosi: l\u0027ascolto dell\u0027audio carica prima in memoria i pezzi del film, un film alla volta per disco, e poi lavora dalla memoria. Nelle prove le letture sono scese da circa 1.000-1.600 a 200-250 per file e il tempo da circa 4,5 a 2,8 secondi.",
+                                       "Anche i mux leggono in anticipo in memoria: nelle prove, con due file sullo stesso disco, più veloci di almeno un quinto e con circa cinque volte meno salti della testina. Il file finale è identico.",
+                                       "Copia migliore: contro un 1080p AV1 a bitrate basso vince il 720p H.264 che ha conservato la grana della pellicola."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.92/AVX-Suite-Windows-3.92.zip",
+                                                           "sha256":  "da011279463eb0b76c4ddb9d8dd512ce7bda473ed437dfe662fb57592a6463b2",
+                                                           "byte":  11122229
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.92/AVX-Suite-macOS-3.92.zip",
+                                                         "sha256":  "47512db81887df96006f140add939ac044fa243f4185509b7bc484ad043138ad",
+                                                         "byte":  13255295
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.91",
                          "data":  "2026-12-27",
                          "nuovo":  [
