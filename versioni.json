@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.86",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Ascolto dell’audio: SXS lavora su più dischi insieme (al massimo quattro), un film alla volta su ognuno. La finestra dice che cosa sta ascoltando su ogni disco.",
+                                       "Ascolto dell’audio e «Inizio e fine dei film» lanciati insieme si dividono i dischi. Se vogliono lo stesso disco, fanno un film a testa.",
+                                       "Mentre fai un’analisi o un mux, l’ascolto continua su un disco solo, diverso da quelli del lavoro in corso: il mux non rallenta."
+                                   ],
+                         "corretto":  [
+                                          "Il tempo che manca all’ascolto ora tiene conto del disco che ha più film da ascoltare."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.86/AVX-Suite-Windows-3.86.zip",
+                                                           "sha256":  "e697666a8a38d254087bf50eaf3c7f71265a7a9ee7db0593dc54f3d43bb8276a",
+                                                           "byte":  11064947
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.86/AVX-Suite-macOS-3.86.zip",
+                                                         "sha256":  "10ed771fc08fc58eea64f3a3dd7c40f04b98f10b034c23beef6fbc7057c22a59",
+                                                         "byte":  13198013
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.85",
                          "data":  "2026-12-26",
                          "nuovo":  [
