@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.81",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Amici: «Condividi tutto» mostra in un clic tutta la Libreria. In «Cosa vede» puoi scegliere tutti i film, tutte le serie TV o tutte le raccolte, oppure cercare e selezionare solo alcune raccolte.",
+                                       "Amici: ci sono anche le serie TV. Dai tuoi computer guardi o scarichi una puntata, una stagione o la serie intera.",
+                                       "La finestra Amici è a schermo intero, con film e serie separati, generi, ordine e locandine che arrivano mentre scorri.",
+                                       "Film in arrivo: pausa e ripresa di tutti gli scarichi insieme."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.81/AVX-Suite-Windows-3.81.zip",
+                                                           "sha256":  "a280fb546156577c0ae7ed76385a7fc0f176f8e90afdde82d548c86a8b986bf5",
+                                                           "byte":  11013809
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.81/AVX-Suite-macOS-3.81.zip",
+                                                         "sha256":  "a14de62c687a93fe33fdefd7d1c7d708744089aad9ee2c8f43adcb1e7954bca6",
+                                                         "byte":  13146875
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.80",
                          "data":  "2026-12-26",
                          "nuovo":  [
