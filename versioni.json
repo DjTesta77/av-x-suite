@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.82",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Inizio e fine dei film: SXS riconosce anche i titoli di coda corti dei film di una volta (l’elenco degli attori sull’ultima immagine) e i titoli di testa che cominciano dopo qualche scena.",
+                                       "I film che finiscono con «FINE», senza titoli di coda, non compaiono più fra quelli da controllare.",
+                                       "I film già guardati restano fatti: con le regole nuove si riguardano solo quelli dubbi o con copie che non concordano."
+                                   ],
+                         "corretto":  [
+                                          "L’inizio del film non va più oltre il cartello del regista: scritte, insegne e scene buie subito dopo i titoli restano film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.82/AVX-Suite-Windows-3.82.zip",
+                                                           "sha256":  "c0e8dd113c8b2b713a2efa38095d9d22988f8199b7b788833111d9a182f3bacc",
+                                                           "byte":  11023841
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.82/AVX-Suite-macOS-3.82.zip",
+                                                         "sha256":  "854e2a87095288429406c5490749ec964ee2eead05999a30d7f27b50f417eebb",
+                                                         "byte":  13156907
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.81",
                          "data":  "2026-12-26",
                          "nuovo":  [
