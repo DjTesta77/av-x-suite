@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.77",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Libreria: nuovo pulsante «Trova inizio e fine di tutti i film». SXS guarda lo schermo di ogni film e trova dove finiscono i titoli di testa e dove cominciano quelli di coda. Comincia dai film con più copie, lavora in sottofondo, va in pausa durante analisi e mux, e se chiudi SXS riprende da quello che resta.",
+                                       "Nella scheda di ogni film: dove comincia, dove cominciano i titoli di coda e i due fotogrammi per controllare a occhio. Con «Correggi» scrivi i tempi giusti a mano: valgono anche per le copie della stessa durata, e SXS li usa nell’analisi e nel mux.",
+                                       "Nuovo filtro «Inizio o fine da controllare»: i film in cui SXS ha un dubbio, compresi quelli in cui due copie della stessa durata non concordano."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.77/AVX-Suite-Windows-3.77.zip",
+                                                           "sha256":  "2eddcaffe6496be85c1d0ec192d36c7e6eba6375d45dd05736d7d6dc2db22f1a",
+                                                           "byte":  10906436
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.77/AVX-Suite-macOS-3.77.zip",
+                                                         "sha256":  "1b85038db7ffa735ae0a7fba4fd2ea05c9dceb33d96a8e95739b730aaf7165ac",
+                                                         "byte":  13039502
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.76",
                          "data":  "2026-12-26",
                          "nuovo":  [
