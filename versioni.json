@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.91",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Quando due copie sembrano avere doppiaggi diversi, SXS ascolta la lingua: se la traccia segnata «italiano» in realtà è inglese lo dice («LINGUA SBAGLIATA») e la correggi con un clic, sulla lingua già scelta.",
+                                       "«Ascolta l\u0027audio di tutti i film»: nel conto «da sistemare» entra solo quello che chiede qualcosa a te. Accanto a surround finti e doppiaggi diversi c\u0027è scritto che non devi fare nulla."
+                                   ],
+                         "corretto":  [
+                                          "Doppiaggi diversi che non c\u0027erano: succedeva con due copie a velocità e durata diverse. I film già segnati vengono ricontrollati una volta.",
+                                          "Surround finto: se il centro o i canali dietro hanno suoni loro, ora l\u0027etichetta è «SURROUND SENZA STEREO» e nel confronto la traccia vale di più.",
+                                          "L\u0027audio dei file .divx ora si ascolta.",
+                                          "Il salvataggio dell\u0027ascolto poteva lasciare un file temporaneo nella cartella dei dati."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.91/AVX-Suite-Windows-3.91.zip",
+                                                           "sha256":  "307be4f97718222631eb312c9ab54d8e21532ec1a5a5bc3b712cbdc7ba89f602",
+                                                           "byte":  11110262
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.91/AVX-Suite-macOS-3.91.zip",
+                                                         "sha256":  "943cd03119165c691c8d20822e3ec4298d9e4af11be9c322addbeba63c888299",
+                                                         "byte":  13243328
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.90",
                          "data":  "2026-12-26",
                          "nuovo":  [
