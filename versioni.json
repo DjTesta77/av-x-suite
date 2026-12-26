@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.88",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Coda Donatore + target: SXS lavora più coppie insieme, una per ogni disco (al massimo quattro). Guarda da solo su quali dischi stanno i file di ogni coppia: chi trova il suo disco occupato aspetta, e nell’elenco c’è scritto quale disco aspetta. Due coppie sullo stesso disco vanno sempre una dopo l’altra.",
+                                       "In «Altri comandi e orari» c’è la spunta «Più coppie insieme, una per disco»: toglila se vuoi il computer più libero.",
+                                       "Anche la coda di File singolo lavora un file per disco.",
+                                       "Duplicati: l’analisi del video e «Analizza tutte le coppie» lavorano su più dischi insieme."
+                                   ],
+                         "corretto":  [
+                                          "Con più lavori insieme, la scheda grafica e l’AI locale si usano a turno: nessun lavoro resta senza memoria o senza risposta."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.88/AVX-Suite-Windows-3.88.zip",
+                                                           "sha256":  "ee15c9dc8f37714e2474687e1633a4c4d30ca666c3261e03855c7a68d2b86c0a",
+                                                           "byte":  11085014
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.88/AVX-Suite-macOS-3.88.zip",
+                                                         "sha256":  "d6ea70b8e726ce2176bd51c2affb58860254f521ea68713019968259403b5667",
+                                                         "byte":  13218080
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.87",
                          "data":  "2026-12-26",
                          "nuovo":  [
