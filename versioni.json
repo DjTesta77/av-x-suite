@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.78",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Libreria: accanto all’anno di ogni film e serie c’è la classificazione per età (T, 6+, VM14, VM18…), anche nella scheda e negli elenchi esportati.",
+                                       "Nuovo menu «Tutte le età»: scegli per esempio «18+ (vietati ai minori di 18)» e restano solo quei titoli. C’è anche «Senza classificazione».",
+                                       "La classificazione viene dalle schede dei film; quella italiana che manca viene chiesta a TMDb in sottofondo, una volta sola per titolo, e la lettura riprende da dove era. Se quella italiana non esiste, vale quella di un altro paese e l’etichetta lo spiega."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.78/AVX-Suite-Windows-3.78.zip",
+                                                           "sha256":  "eab30b71cba04e1bcede333b5f0ee702c3749d7c6a0d7f0a56845703ee255f43",
+                                                           "byte":  10919891
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.78/AVX-Suite-macOS-3.78.zip",
+                                                         "sha256":  "a7798ef695543cd9dc16c238c1d3b5e66869165ab63d47c1a7697d089da93d2f",
+                                                         "byte":  13052957
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.77",
                          "data":  "2026-12-26",
                          "nuovo":  [
