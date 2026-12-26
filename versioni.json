@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.76",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Antivirus: tolta dal pacchetto una funzione che serviva solo a preparare le versioni e che alcuni antivirus scambiavano per un programma dannoso."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.76/AVX-Suite-Windows-3.76.zip",
+                                                           "sha256":  "e6ab0cce91b8c0bf33807a925384397d825ab5c6f48378d8d6c146e4a0384c00",
+                                                           "byte":  10886708
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.76/AVX-Suite-macOS-3.76.zip",
+                                                         "sha256":  "271bb173bcfc754a578ca5e17fee44cb68fb35da006aa92804eb46ec8b70b51c",
+                                                         "byte":  13019774
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.75",
                          "data":  "2026-12-26",
                          "nuovo":  [
