@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.80",
+                         "data":  "2026-12-26",
+                         "nuovo":  [
+                                       "Amici: i tuoi altri computer possono guardare e scaricare i film delle raccolte che scegli. Accanto al computer approvato attiva «È mio: può guardare e scaricare»: Tailscale controlla che usi il tuo stesso account.",
+                                       "«Guarda» apre il film in VLC senza scaricarlo. «Scarica…» lo copia nella cartella che scegli, mostra l’avanzamento e dopo un’interruzione riprende da dove era.",
+                                       "Gli amici continuano a vedere solo l’elenco dei titoli."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.80/AVX-Suite-Windows-3.80.zip",
+                                                           "sha256":  "c145c8683b4131b4556830d5eccbf56c5225eba62b54ffe1485dfcde6c850abe",
+                                                           "byte":  10995938
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.80/AVX-Suite-macOS-3.80.zip",
+                                                         "sha256":  "124dec33bd681803b9a27fca78eaeab93875921b00d0b2d6f6a2d6166928d1f5",
+                                                         "byte":  13129004
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.79",
                          "data":  "2026-12-26",
                          "nuovo":  [
