@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.00",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Modalità notte (in basso): mette in fila i lavori lunghi, li porta avanti finché ha finito o fino all’ora che scegli e, se vuoi, alla fine spegne il computer. Può partire anche da sola ogni notte. Al mattino trovi il resoconto.",
+                                       "Nomi di prima: accanto a «Rinomina file» un pulsante mostra tutti i nomi che il film ha avuto, fino all’originale, e ci torna con un clic. Vale anche per le rinomine già fatte.",
+                                       "Libreria, «Strumenti» e resoconto del riordino: elenco dei film rinominati, da annullare uno alla volta o tutti insieme. Un film rimesso al nome di prima non viene più rinominato da solo.",
+                                       "Verifica sottotitoli e audio: «Metti a tempo i sottotitoli» controlla, corregge e crea il nuovo MKV da solo. «Apri in SubPolyLab» porta lì il film. L’esito si legge in alto.",
+                                       "Guardiano dei dischi: si evidenzia solo quello che succede di nuovo. Con «Ho visto» passa nello storico, che resta sempre leggibile."
+                                   ],
+                         "corretto":  [
+                                          "I sottotitoli aggiunti a un film finivano in fondo (ITA, ENG, ENG, ITA). Ora sono raggruppati per lingua: ITA, ENG, SPA, POR, FRA, e in ogni lingua prima il forzato, poi il completo. Se un film li ha in disordine, «Crea il nuovo MKV» li rimette a posto.",
+                                          "Verifica: di un sottotitolo forzato diceva «non corrisponde a questo film» solo perché traduce poche scene. Ora lo spiega.",
+                                          "Non riusciti: i titoli tolti da TMDb non contano più come problemi, e accanto alle altre voci ci sono i pulsanti per risolverle.",
+                                          "«Rinomina file» ora entra nel registro delle rinomine."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.00/AVX-Suite-Windows-4.00.zip",
+                                                           "sha256":  "09ab6fc4c6738b0c8af36feb320c75701aea699fa642611eaa7212e6b7ecd2f6",
+                                                           "byte":  11305682
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.00/AVX-Suite-macOS-4.00.zip",
+                                                         "sha256":  "3126c61cbadbf944921a5607816a4ba29addbcf6737da3c86b2395de11f54795",
+                                                         "byte":  13438748
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.99",
                          "data":  "2026-12-27",
                          "nuovo":  [
