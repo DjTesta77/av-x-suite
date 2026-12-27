@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.24",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Tutti i lavori molto più veloci sui processori Intel con core veloci e core a basso consumo (dalla dodicesima generazione). Windows faceva lavorare SXS solo sui core lenti; ora usa quelli veloci. Vale per ascolto dell’audio, inizio e fine dei film, mux e transcodifica.",
+                                          "Film associati male: controllo molto più veloce. SXS smette di leggere i titoli appena i nomi dicono qual è il film, ne guarda di più insieme e nel frattempo rallenta «Inizio e fine»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.24/AVX-Suite-Windows-4.24.zip",
+                                                           "sha256":  "23ca72cc884eccf4060b06b4fb6a2c5e2e36bee0c4f04034ff7db6510bb9d0d9",
+                                                           "byte":  11620628
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.24/AVX-Suite-macOS-4.24.zip",
+                                                         "sha256":  "ac9750e34168adaf9f072911b1d8e00cf3170f729aa6029a789d2fa117dd44a8",
+                                                         "byte":  13753694
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.23",
                          "data":  "2026-12-28",
                          "nuovo":  [
