@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.07",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Riconosci la lingua: dopo il cambio di nome la scheda del film perdeva pulsanti e tracce e mostrava i dati di un altro film. Ora si aggiorna subito.",
+                                          "La lingua riconosciuta nei file MP4 e AVI resta anche se il film cambia nome o cartella. Quelle perse in passato tornano da sole, se il file c’è ancora.",
+                                          "Se un film è stato spostato o cancellato fuori da SXS, la scheda lo dice e l’archivio si rilegge da solo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.07/AVX-Suite-Windows-4.07.zip",
+                                                           "sha256":  "4a2d260ab5e2ddbbd80443985e6c8a5bfa4d7820cc1626511dc65475c740d6d6",
+                                                           "byte":  11357249
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.07/AVX-Suite-macOS-4.07.zip",
+                                                         "sha256":  "cf9dcbc7e6747cff90fa990bfae8ff35c562b66655a60c59b1e18d40a8d15b48",
+                                                         "byte":  13490315
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.06",
                          "data":  "2026-12-27",
                          "nuovo":  [
