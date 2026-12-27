@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.95",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Se la lettura in sottofondo di Duplicati si interrompe, SXS dice il motivo e riprova da solo dopo un minuto."
+                                   ],
+                         "corretto":  [
+                                          "Duplicati: l\u0027analisi del video dei titoli nuovi restava ferma con la scritta «in corso». Ora lavora fino in fondo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.95/AVX-Suite-Windows-3.95.zip",
+                                                           "sha256":  "575df5c47cabae33814e4dcb60def87a47ee965c9c913224cf3a338a7bedc705",
+                                                           "byte":  11152565
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.95/AVX-Suite-macOS-3.95.zip",
+                                                         "sha256":  "86afc247baf16d9a4245e17fe7fcef3033cb795481f0eea92a3c54a708ab63a8",
+                                                         "byte":  13285631
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.94",
                          "data":  "2026-12-27",
                          "nuovo":  [
