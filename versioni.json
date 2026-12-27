@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.23",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Libreria: una locandina cambiata a mano compare subito anche nell’elenco. Prima, se la nuova era in un altro formato, si vedeva solo aprendo il film.",
+                                          "Film associati male: SXS riconosce anche le schede giuste a metà, con l’anno e il regista di un altro film dallo stesso titolo, e le riscrive da TMDb."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.23/AVX-Suite-Windows-4.23.zip",
+                                                           "sha256":  "bfe9afc0f9cdccd52fd6a5d540521b69f4a6c81d166fe86d000d55c6a2ef40fd",
+                                                           "byte":  11614292
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.23/AVX-Suite-macOS-4.23.zip",
+                                                         "sha256":  "a4333f72ca79850ebc2ce8c418f2779a83af4caaa0345e01e30b68dd6bcfd687",
+                                                         "byte":  13747358
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.22",
                          "data":  "2026-12-27",
                          "nuovo":  [
