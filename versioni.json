@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.04",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Libreria: «Locandine» sceglie quante per fila, da 10 a 5. La fila riempie sempre tutta la larghezza e «ideale qui» segna la misura che sfrutta meglio il tuo schermo.",
+                                       "Libreria: «Ordine casuale» mescola i titoli (↻ mescola di nuovo) e «▶ Film a caso» ne riproduce subito uno fra quelli mostrati, filtri compresi.",
+                                       "Libreria: formato e codec («1080p h265») stanno sulla locandina, così il titolo ha tutta la riga.",
+                                       "Età consigliate: dove manca quella italiana SXS ora legge 27 paesi invece di 5, poi cerca su Wikidata. Se un film sta in una tua cartella «VM18» o «Erotici», vale quella. Il paese si legge passando sull’etichetta."
+                                   ],
+                         "corretto":  [
+                                          "Ascolto dell’audio e inizio/fine dei film potevano fermarsi insieme, senza avvisare: ognuno aspettava che l’altro liberasse i dischi. Ora non succede più, e ogni attesa ha un limite.",
+                                          "Se uno dei due lavori è in pausa, il suo pulsante dice perché."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.04/AVX-Suite-Windows-4.04.zip",
+                                                           "sha256":  "900c7d5d78a955b0648d590862a1a1cd895a1419c6ec0cc8f7b72704663e2df1",
+                                                           "byte":  11347025
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.04/AVX-Suite-macOS-4.04.zip",
+                                                         "sha256":  "2f89904f05d083468280cb3574d6cf818417a476ed735e58aac744a2e1aa9974",
+                                                         "byte":  13480091
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.03",
                          "data":  "2026-12-27",
                          "nuovo":  [
