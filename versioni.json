@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.12",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Amici: puoi permettere anche al computer di un amico di guardare e scaricare i titoli che gli mostri. È spento finché non lo accendi tu, computer per computer, e se lo togli si ferma subito.",
+                                       "Amici: lo scambio funziona nei due sensi. Tu scarichi da lui e lui da te, anche nello stesso momento."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.12/AVX-Suite-Windows-4.12.zip",
+                                                           "sha256":  "6855ccb310174e97ba8ba3433a5b64fd6eb34df201d14a83d059e782792b395e",
+                                                           "byte":  11467982
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.12/AVX-Suite-macOS-4.12.zip",
+                                                         "sha256":  "22d814c24548afabb44badc21b6de30e9675d8abecf4393c33e8ceab4d9aa9e2",
+                                                         "byte":  13601048
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.11",
                          "data":  "2026-12-27",
                          "nuovo":  [
