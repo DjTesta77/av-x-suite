@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.06",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Età consigliate: SXS chiede a TMDb solo i film che non ne hanno nessuna. Nella 4.04 richiedeva anche migliaia di film già a posto e il riordino durava molto di più."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.06/AVX-Suite-Windows-4.06.zip",
+                                                           "sha256":  "175748ca4f9b75dae9b6a625b6f62636dae435bd83a38989c2c82caff30ee4ed",
+                                                           "byte":  11353361
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.06/AVX-Suite-macOS-4.06.zip",
+                                                         "sha256":  "09ce37a86c641623b976608fce5229b8f1beca51e1270fcb739cc316ae84396d",
+                                                         "byte":  13486427
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.05",
                          "data":  "2026-12-27",
                          "nuovo":  [
