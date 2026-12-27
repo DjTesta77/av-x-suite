@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.08",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Libreria: la rotella del mouse scorre l’elenco (e la scheda di un film) anche con il puntatore sul menu a sinistra o sui decenni a destra."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.08/AVX-Suite-Windows-4.08.zip",
+                                                           "sha256":  "d833b3b0fcf51f183b59f38f0d3f12e05ed9ab8152c5c829d5487e65d6bc2d2e",
+                                                           "byte":  11358505
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.08/AVX-Suite-macOS-4.08.zip",
+                                                         "sha256":  "13a9e5d1eac3a235c26a79d8d36f070f72175d22d2edbbb7f31e0153b6cdc71b",
+                                                         "byte":  13491571
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.07",
                          "data":  "2026-12-27",
                          "nuovo":  [
