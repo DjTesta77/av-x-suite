@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.14",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Windows: basta il pacchetto piccolo. Al primo avvio SXS scarica da solo i programmi che gli servono (ffmpeg, MKVToolNix, Node e Whisper), con una finestra che mostra quanto manca.",
+                                       "Se la connessione cade, lo scaricamento riprende da dove era. Le altre app della Suite copiano i programmi da quella che li ha già."
+                                   ],
+                         "corretto":  [
+                                          "Windows: senza ffmpeg accanto al programma SXS non si apriva e non diceva niente."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.14/AVX-Suite-Windows-4.14.zip",
+                                                           "sha256":  "b463dd8dd234f9bf0f101af946b04842b88c9e87aea2961a2fdbea993f76b2ac",
+                                                           "byte":  11490311
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.14/AVX-Suite-macOS-4.14.zip",
+                                                         "sha256":  "ae9a4d7e7ec5b659acb5db9608358bf170d555aa149507e90ea4e019e8ae6e39",
+                                                         "byte":  13623377
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.13",
                          "data":  "2026-12-27",
                          "nuovo":  [
