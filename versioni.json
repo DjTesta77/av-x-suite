@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.98",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Film senza scheda: prima restavano fuori dalla Libreria senza che SXS lo dicesse. Ora il riordino li riconosce dal nome del file, crea la scheda e li mette in elenco. Quelli incerti li chiede a te.",
+                                       "I nomi con due titoli («Titolo italiano - Titolo originale») si riconoscono da soli."
+                                   ],
+                         "corretto":  [
+                                          "«Lettura del file troppo lenta»: i film che danno molti avvisi alla lettura bloccavano SXS per mezzo minuto. Ora si leggono subito.",
+                                          "Se un file non si riesce a leggere, il registro dice quale.",
+                                          "Una serie che TMDb non ha più non viene richiesta a ogni riordino."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.98/AVX-Suite-Windows-3.98.zip",
+                                                           "sha256":  "52de0a09778a3608cf4f92cfb85e83fb1eb365e39c452045e9cb60c104ae636f",
+                                                           "byte":  11195924
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.98/AVX-Suite-macOS-3.98.zip",
+                                                         "sha256":  "933c49dcf7e65123c832623cc1792493560b07066d2bf868b3ff8d9a9c7d461e",
+                                                         "byte":  13328990
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.97",
                          "data":  "2026-12-27",
                          "nuovo":  [
