@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.94",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Amici: schermata nuova, centrata e simmetrica. In alto la tua porta, sotto due colonne uguali: chi vede i tuoi titoli e le Librerie dei tuoi amici.",
+                                       "Amici: se Tailscale è installato ma non è collegato, SXS lo dice e c\u0027è il pulsante «Collega Tailscale».",
+                                       "Verifica titoli TMDb: i film che restano fuori sono chiamati per nome, con il motivo. Se TMDb ha cambiato l\u0027ID di un film, SXS aggiorna da solo la scheda e il nome del file."
+                                   ],
+                         "corretto":  [
+                                          "Verifica titoli TMDb: un film tolto da TMDb non resta più «da riprovare» per sempre.",
+                                          "Video rallentato: la sincronia fine funziona anche nei film scuri o con pochi stacchi, e usa la velocità esatta. Prima, in quei film, l\u0027audio poteva scostarsi dalle immagini di qualche decina di millisecondi.",
+                                          "Film riparati: se restano solo i punti in cui i dati sono andati persi, SXS non propone più di ripararli di nuovo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.94/AVX-Suite-Windows-3.94.zip",
+                                                           "sha256":  "07e29964d90197a603c6d6847df8572f69068536186cc36f402fd136ce5577d7",
+                                                           "byte":  11151125
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.94/AVX-Suite-macOS-3.94.zip",
+                                                         "sha256":  "da92f59e58022e8bcb48965f5019ba23ae0cf2355196eac173450ff25bca2694",
+                                                         "byte":  13284191
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.93",
                          "data":  "2026-12-27",
                          "nuovo":  [
