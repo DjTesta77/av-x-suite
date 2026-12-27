@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.02",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Libreria: sotto ogni locandina ci sono dimensione, durata e bitrate del video. Con più copie sono i dati della migliore. «≈» vuol dire bitrate stimato; quello misurato è nella scheda del film. Per le serie c’è la dimensione totale."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.02/AVX-Suite-Windows-4.02.zip",
+                                                           "sha256":  "d1aaea111d3eaeb4da2b37f6280720ae263d0ba610a6bf77e0a7ce5744b2ceb7",
+                                                           "byte":  11316641
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.02/AVX-Suite-macOS-4.02.zip",
+                                                         "sha256":  "908a9fb989d831a51575d4d2c7432909c5d0e37f167dca7ae5a36759782a5110",
+                                                         "byte":  13449707
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.01",
                          "data":  "2026-12-27",
                          "nuovo":  [
