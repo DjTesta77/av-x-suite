@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.22",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Film divisi in più file: quando ne associ uno a TMDb, SXS riconosce le altre parti dal nome e le sistema tutte insieme. Se non le riconosce, nella stessa finestra spunti «Film diviso in più file» e scegli Parte, DVD, CD o Disco e il numero di ogni file.",
+                                       "Film associati male: SXS trova i film che portano la scheda di un altro. Confronta la durata, il nome che il file aveva prima e i nomi nei titoli di testa e di coda. Quelli sicuri li rimette a posto da solo; gli altri li trovi in «Non riusciti», con la proposta da confermare con un clic. Lo fa durante il riordino, oppure da Strumenti, «Cerca i film associati male»."
+                                   ],
+                         "corretto":  [
+                                          "Dopo aver associato la prima parte di un film, la seconda non si blocca più con «Video non trovato nella cartella».",
+                                          "Inizio e fine dei film: molto più veloce. Più film insieme sullo stesso disco, meno attese fra una lettura e l’altra e, dove c’è una scheda NVIDIA, le immagini le prepara lei. I risultati sono gli stessi.",
+                                          "L’AI di questo computer non riempie più la memoria durante i lavori lunghi."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.22/AVX-Suite-Windows-4.22.zip",
+                                                           "sha256":  "0bb7cb57d4e23c88c03ac8455f55f1b517545d53e8bec15d40587d655f30fb69",
+                                                           "byte":  11611652
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.22/AVX-Suite-macOS-4.22.zip",
+                                                         "sha256":  "5b50ab9ea0ec46bc831e4c72a6b90b7f293c77d8f3ebb40042fd6f0b0c67c160",
+                                                         "byte":  13744718
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.21",
                          "data":  "2026-12-27",
                          "nuovo":  [
