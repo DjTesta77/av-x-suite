@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.15",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Windows: anche HandBrake, che serve per la transcodifica, si scarica da solo dopo il primo avvio. Prima chi riceveva la Suite doveva procurarselo."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.15/AVX-Suite-Windows-4.15.zip",
+                                                           "sha256":  "deab4f764bacfda0a3986cd76301cd937af5c2b85b58df85920328079d76eebe",
+                                                           "byte":  11493047
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.15/AVX-Suite-macOS-4.15.zip",
+                                                         "sha256":  "4b1a3e853a757fe6e9742d71250d68a27e326fcbb9349a1c586c0e0d61d32ffe",
+                                                         "byte":  13626113
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.14",
                          "data":  "2026-12-27",
                          "nuovo":  [
