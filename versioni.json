@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.19",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Un film danneggiato conserva la sua etichetta rossa anche dopo che è stato rinominato. Prima il segno restava legato al nome vecchio e spariva.",
+                                          "Filmografie: una scheda rinominata durante il riordino non lascia più un errore nel registro."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.19/AVX-Suite-Windows-4.19.zip",
+                                                           "sha256":  "45e2202919870fb93ea18cda09f701a88ec7e0410dddfc87fdb623ab9ed51e2e",
+                                                           "byte":  11545814
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.19/AVX-Suite-macOS-4.19.zip",
+                                                         "sha256":  "1406951b755f0a8c006e202abc2c5741ae084745b4e19c0ad423e63a3b1acd7f",
+                                                         "byte":  13678880
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.18",
                          "data":  "2026-12-27",
                          "nuovo":  [
