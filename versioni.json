@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.96",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "«Non riusciti»: un elenco solo con tutto quello che SXS non riesce a lavorare. Per ogni voce dice che cosa, perché e che cosa succede dopo. Lo apri dal fondo della finestra principale, dalla Libreria e da Duplicati. Le voci spariscono da sole quando il lavoro riesce o quando il file non c\u0027è più.",
+                                       "Anche gli errori interni del programma finiscono in quell\u0027elenco, invece di restare nascosti nei registri.",
+                                       "I film che TMDb non ha più si scoprono da soli all\u0027apertura della Libreria, e compaiono per nome."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.96/AVX-Suite-Windows-3.96.zip",
+                                                           "sha256":  "272ebcb81fcefb6e8e39e72e62fab6eae6f1198850b9e3c0a1705a9ed4dd01ca",
+                                                           "byte":  11168420
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.96/AVX-Suite-macOS-3.96.zip",
+                                                         "sha256":  "31bf16ac9ed37211ab807e00e07e6f9d78b9d49b08e3ff23ea8d40f86be68a34",
+                                                         "byte":  13301486
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.95",
                          "data":  "2026-12-27",
                          "nuovo":  [
