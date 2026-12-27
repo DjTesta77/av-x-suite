@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.17",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Esporta elenchi: ora crea un vero foglio Excel, con i filtri già pronti su ogni colonna, l’intestazione che resta ferma, le colonne della larghezza giusta e il collegamento a TMDb da cliccare. Vale anche per gli episodi che mancano alle serie TV.",
+                                       "Esporta elenchi: tolte le colonne vuote o sempre uguali, e nomi più chiari per i conteggi. CSV e testo restano disponibili."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.17/AVX-Suite-Windows-4.17.zip",
+                                                           "sha256":  "55ee434df412374c40669d0ebdcb8d995731ff2fe9acc2b2e6b6f6017ff274c9",
+                                                           "byte":  11523302
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.17/AVX-Suite-macOS-4.17.zip",
+                                                         "sha256":  "78408cad11c34b36bf9cb6dd31b01606ca3c54c38378d21550fea05be56f2247",
+                                                         "byte":  13656368
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.16",
                          "data":  "2026-12-27",
                          "nuovo":  [
