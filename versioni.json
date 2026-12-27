@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.20",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Play: se di un film hai più copie, parte sempre la migliore. Vale sulla locandina, nella scheda e con «Film a caso». Contano prima la tua lingua, poi risoluzione, HDR e bitrate; se hai scelto tu il target in Duplicati, vale la tua scelta.",
+                                       "Ordina «Per voto IMDb»: usa i voti ufficiali di IMDb, non quelli di TMDb. Sotto ogni locandina si leggono il voto e quante persone hanno votato. I titoli con meno di 100 voti vengono dopo gli altri.",
+                                       "La scheda di un film con più copie si apre sulla migliore. Le altre restano più in basso, ognuna con il suo Play."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.20/AVX-Suite-Windows-4.20.zip",
+                                                           "sha256":  "c642eb6d8b3de487dcecab356fca837a910a0c61c8d3dd165a26296d02b8932d",
+                                                           "byte":  11553974
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.20/AVX-Suite-macOS-4.20.zip",
+                                                         "sha256":  "99c0439b2f19854506c16de62d3f7ab7bd4e7e83638bc40af56c0624f94b30bf",
+                                                         "byte":  13687040
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.19",
                          "data":  "2026-12-27",
                          "nuovo":  [
