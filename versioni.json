@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.18",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Film da riparare: durante il riordino della Libreria SXS riconosce da solo i film senza indice o incompleti (copia o scaricamento interrotti) e dice quanto manca. Bastano pochi istanti per film, senza leggerlo tutto.",
+                                       "Riparazione con un clic: il pulsante «Ripara» compare in «Non riusciti» e nella scheda del film, con un’etichetta rossa che dice il motivo. «Ripara tutti» li sistema uno dopo l’altro.",
+                                       "La finestra della riparazione non chiede più di scegliere fra «Controlla il film» e «Controlla e ripara»: parte subito e fa tutto. Si può nascondere o fermare."
+                                   ],
+                         "corretto":  [
+                                          "«Inizio e fine»: un film senza indice non resta più appeso fino a «il film non risponde». SXS dice subito che cosa non va.",
+                                          "Un film riparato a cui manca soltanto la fine non viene più riproposto come da riparare.",
+                                          "Riparazione: un solo pezzetto di audio rovinato poteva far diventare la traccia lunga il triplo. Corretto, e ora un risultato di durata diversa viene scartato."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.18/AVX-Suite-Windows-4.18.zip",
+                                                           "sha256":  "296438e946d0296cf248be7951c6d2a0f1e55999e8e2cf5a245b52f2f68ec566",
+                                                           "byte":  11544278
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.18/AVX-Suite-macOS-4.18.zip",
+                                                         "sha256":  "b5934488c56968fe6b300b7480b6d34b5f863021f8bbd9c3dfe3e2ef01115a4c",
+                                                         "byte":  13677344
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.17",
                          "data":  "2026-12-27",
                          "nuovo":  [
