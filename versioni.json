@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.13",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "All’avvio SXS controlla che ci siano tutti i suoi file. Se un antivirus ne ha tolto qualcuno, lo rimette da solo.",
+                                       "Se SXS non riesce a partire, ora un avviso dice perché e quale cartella mettere fra le esclusioni dell’antivirus."
+                                   ],
+                         "corretto":  [
+                                          "SXS poteva non aprirsi più dopo l’attivazione della licenza, senza dire niente, se un antivirus toglieva un suo file."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.13/AVX-Suite-Windows-4.13.zip",
+                                                           "sha256":  "86aa0d5f18aef522bf1b750e03b4586d95993b4553fe3221589345609ebaeb7f",
+                                                           "byte":  11474144
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.13/AVX-Suite-macOS-4.13.zip",
+                                                         "sha256":  "5d798a709011228f7822f6164e46757201d8a822ebc6d6fd521ce15160922c81",
+                                                         "byte":  13607210
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.12",
                          "data":  "2026-12-27",
                          "nuovo":  [
