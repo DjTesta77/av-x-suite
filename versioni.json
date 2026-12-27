@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.16",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Età consigliate: SXS usa anche quelle che Plex, Kodi, Jellyfin o Emby di questo computer sanno già. Le italiane (T, 6+, VM14, VM18) prendono il posto di quelle straniere.",
+                                       "Per i film che nessun paese ha classificato, l’AI di questo computer (Ollama) stima l’età. Le stime si riconoscono dal segno ≈ e hanno un filtro a parte."
+                                   ],
+                         "corretto":  [
+                                          "Età consigliate: riconosciuti i vecchi visti americani «Approved» e «Passed»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.16/AVX-Suite-Windows-4.16.zip",
+                                                           "sha256":  "e22e33d1fcb978d4ac345a840ad1527e8913d969a0d1d8318c6be73fbde2329b",
+                                                           "byte":  11513558
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.16/AVX-Suite-macOS-4.16.zip",
+                                                         "sha256":  "424e63f57cbdd01f3cc56c883066cd37661158b6a28d33412a4a12bea8c01124",
+                                                         "byte":  13646624
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.15",
                          "data":  "2026-12-27",
                          "nuovo":  [
