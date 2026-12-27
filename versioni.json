@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.97",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Libreria: la manutenzione ora la fa SXS da solo. Quando la apri rilegge le cartelle e, se c\u0027è qualcosa di nuovo, fa tutto in fila: film riconosciuti, titoli italiani, titoli originali e inglesi, caratteri latini, trame, voti, età, locandine, stagioni, raccolte, premi e filmografie. Al massimo una volta al giorno fa comunque il giro completo.",
+                                       "Una finestra mostra che cosa sta facendo, la percentuale e il tempo. Alla fine si chiude da sola e resta un pulsante colorato: verde se è tutto in ordine, giallo se c\u0027è qualcosa da vedere. Un clic mostra il resoconto, passo per passo.",
+                                       "I film che SXS non riconosce con sicurezza non si indovinano: li associ tu dal resoconto, uno dopo l\u0027altro.",
+                                       "Dieci pulsanti in meno nella Libreria. I lavori lunghi, o che riscrivono i film, stanno in «Strumenti».",
+                                       "Quando un film cambia nome, analisi, ascolto dell\u0027audio, inizio e fine lo seguono: non si rifanno.",
+                                       "«Non riusciti» comprende anche la coda di transcodifica e quella dei file singoli."
+                                   ],
+                         "corretto":  [
+                                          "Due salvataggi nello stesso istante non danno più errore."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.97/AVX-Suite-Windows-3.97.zip",
+                                                           "sha256":  "666923c4598beedeb630de79a5a4edf7a366a5972b522285f18ac8a25fa6bd87",
+                                                           "byte":  11191988
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.97/AVX-Suite-macOS-3.97.zip",
+                                                         "sha256":  "706cbb2fb633b9a77a115c1882413791a52076d2fcdeb8828492916a2f694493",
+                                                         "byte":  13325054
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.96",
                          "data":  "2026-12-27",
                          "nuovo":  [
