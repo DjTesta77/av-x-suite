@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.11",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Film muti: etichetta «FILM MUTO» sulla locandina e nella scheda, e filtro «Film muti» in Libreria. SXS ascolta da solo i film fino al 1936 e segna quelli senza dialoghi.",
+                                       "Scheda del film: cliccando sulla sigla dell’audio si può scegliere «Muto» oppure la lingua che si parla.",
+                                       "Film fino al 1926 in cui si sente parlare: SXS li segnala in «Non riusciti», perché di solito dentro c’è un altro film.",
+                                       "Non riusciti: «Sposta nel Cestino» c’è per tutti i film rovinati."
+                                   ],
+                         "corretto":  [
+                                          "Non riusciti: un file cancellato a mano sparisce dall’elenco mentre la finestra è aperta.",
+                                          "Film muti: niente più avvisi «lingua non indicata» o «manca l’audio», e la trascrizione dell’audio non viene più consigliata."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.11/AVX-Suite-Windows-4.11.zip",
+                                                           "sha256":  "c7c0769bd6e60454520d3f723bd8274964d233be3a49ffb631673e6769630ace",
+                                                           "byte":  11466062
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.11/AVX-Suite-macOS-4.11.zip",
+                                                         "sha256":  "5f84db4407695e80e89a5d362f44fbff1775d4521657c69b2e791796937e407e",
+                                                         "byte":  13599128
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.10",
                          "data":  "2026-12-27",
                          "nuovo":  [
