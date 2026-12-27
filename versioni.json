@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.01",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Associa: se un titolo non è su TMDb premi «Non è su TMDb: non chiederlo più». Resta in Libreria e SXS smette di segnalarlo. In «Strumenti» trovi l’elenco, per ripensarci.",
+                                       "Serie: una cartella con una sola stagione numerata da 1 può essere un’altra stagione della serie («Lupin III - Ritorno alle Origini» è la quinta). SXS se ne accorge, la propone, e corregge titoli e numeri degli episodi."
+                                   ],
+                         "corretto":  [
+                                          "Associa: se il titolo intero non dà risultati, la ricerca riprova da sola con la prima parte."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.01/AVX-Suite-Windows-4.01.zip",
+                                                           "sha256":  "1e41130426b4fb12edc7fbbcce3a98b70d36a87914358cd694aa3d48dfe87938",
+                                                           "byte":  11313665
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.01/AVX-Suite-macOS-4.01.zip",
+                                                         "sha256":  "0f4e4d55583ba69d9bf9be079734c1b54a6fc012158e604298c8d528f2e4de43",
+                                                         "byte":  13446731
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.00",
                          "data":  "2026-12-27",
                          "nuovo":  [
