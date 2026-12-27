@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.99",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Guardiano dei dischi: SXS sorveglia i tuoi dischi e ti avvisa prima di perdere i film. Controlla letture fallite, temperatura, età, spazio, errori segnati dal computer e dischi che si scollegano da soli. Ogni avviso dice che cosa fare.",
+                                       "Pulsante «Dischi», in basso e nella Libreria: lo stato di ogni disco, che cosa contiene e quanti titoli esistono solo lì.",
+                                       "Elenco dei film di ogni disco, tenuto aggiornato da solo e apribile con Excel. Se un disco si rompe, sai esattamente che cosa ricuperare. Con «Seconda copia» gli elenchi vanno anche in una cartella a tua scelta."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.99/AVX-Suite-Windows-3.99.zip",
+                                                           "sha256":  "993d90052206cc0f6f86b3cd4f629442a5e4ffc07ef83a426bdfb309205e3599",
+                                                           "byte":  11240867
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.99/AVX-Suite-macOS-3.99.zip",
+                                                         "sha256":  "38402e56a8b6dc3ba74450a26cfcd9dc359fed155fd182e0e2a937feed0d9408",
+                                                         "byte":  13373933
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.98",
                          "data":  "2026-12-27",
                          "nuovo":  [
