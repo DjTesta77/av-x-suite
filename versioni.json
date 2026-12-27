@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "3.93",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Lingua sbagliata: quando è sicuro SXS la corregge da solo, senza chiedere niente. Se ha un dubbio te lo chiede, ma con «▶ Ascolta» per sentire la traccia e due pulsanti per rispondere. Appena rispondi la richiesta sparisce.",
+                                       "La memoria al posto dei dischi in tutta la suite: analisi del video, inizio e fine dei film, controllo del labiale, controllo dei danni, transcodifica, mux ed estrazione dell\u0027audio leggono il film a tratti lunghi e poi lavorano dalla RAM. Gli esiti non cambiano.",
+                                       "Finestra dell\u0027ascolto più pulita: quello che non richiede niente da te sta in una riga di riepilogo."
+                                   ],
+                         "corretto":  [
+                                          "Correggere la lingua di una traccia non fa più rileggere tutto il film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.93/AVX-Suite-Windows-3.93.zip",
+                                                           "sha256":  "b8658714ef046cfe7124b46d05b2ca94252c2939a54d534660d2b88cefb68930",
+                                                           "byte":  11141717
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v3.93/AVX-Suite-macOS-3.93.zip",
+                                                         "sha256":  "c07d225a63cf77385a6978486be378fef2387e87969c86376093f879126b622c",
+                                                         "byte":  13274783
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "3.92",
                          "data":  "2026-12-27",
                          "nuovo":  [
