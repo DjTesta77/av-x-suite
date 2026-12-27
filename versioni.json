@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.03",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Associa: se hai già un’altra copia dello stesso film nella cartella, la nuova prende il numero «(2)» e SXS ti dice che ne hai due. Prima si fermava con «Esiste già un file con il nome…».",
+                                       "Inizio e fine: ora si leggono anche i film senza punti di salto, dove prima usciva «Tempo scaduto». SXS li legge una volta di seguito e te li segnala in «Non riusciti», sotto «Da sapere»: in Plex non si può andare avanti."
+                                   ],
+                         "corretto":  [
+                                          "Lingue: un file con «San» nel titolo poteva risultare in sanscrito («Intrigo a San Pietroburgo»). Ora queste etichette sbagliate valgono come lingua non indicata e SXS la riconosce ascoltando. Quando riconosce una lingua, corregge anche il nome del film.",
+                                          "Non riusciti: il resoconto della Modalità notte non lascia più voci vecchie nell’elenco."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.03/AVX-Suite-Windows-4.03.zip",
+                                                           "sha256":  "3c8f2a0012a1e3d92a9f401607b39799002f89040a7b3b0583f4956067e65c1c",
+                                                           "byte":  11327057
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.03/AVX-Suite-macOS-4.03.zip",
+                                                         "sha256":  "93bd02db88fd6b3c8a64c14f2597bf0925b4ba48419666de8889baf7feb53824",
+                                                         "byte":  13460123
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.02",
                          "data":  "2026-12-27",
                          "nuovo":  [
