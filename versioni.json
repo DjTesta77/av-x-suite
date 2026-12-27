@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.21",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Esporta elenchi: «Quello che vedi adesso» è già scelto. Esporta la schermata così com’è, con filtri, ricerca e ordine, senza passare dai menu. Vale per film, serie TV, registi e raccolte.",
+                                       "Libreria: secondo ordine. Accanto al primo si sceglie «poi per titolo», «poi per anno», «poi per voto IMDb» e così via, ognuno con il suo verso.",
+                                       "Negli elenchi esportati c’è anche il voto IMDb."
+                                   ],
+                         "corretto":  [
+                                          "Con l’ordine per anno decrescente, i film dello stesso anno restano in ordine alfabetico. Prima andavano dalla Z alla A."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.21/AVX-Suite-Windows-4.21.zip",
+                                                           "sha256":  "9f2cdccc668522e1623fff5771feca84c75d9156cd4434fef3fc19fec6b60416",
+                                                           "byte":  11560085
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.21/AVX-Suite-macOS-4.21.zip",
+                                                         "sha256":  "905493a6a719a14ed54efcd86f38dcdf59b04c15f8cf0494276488c6e834dc31",
+                                                         "byte":  13693151
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.20",
                          "data":  "2026-12-27",
                          "nuovo":  [
