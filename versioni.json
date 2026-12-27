@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.10",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Libreria › Strumenti › «Pulisci i dati dentro i film»: nel lettore video restano solo titolo, anno e regista. Spariscono firme, indirizzi e commenti di chi ha messo in rete il film. Il film non viene riscritto e si può tornare indietro. Dopo la prima volta il riordino pulisce da solo i film nuovi.",
+                                       "Film muti: «Sistema i sottotitoli» legge le frasi scritte sullo schermo, le traduce con SubPolyLab e mette la traduzione in giallo dove non le copre."
+                                   ],
+                         "corretto":  [
+                                          "Nella scheda, l’audio di un film muto si chiama «Nessun dialogo»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.10/AVX-Suite-Windows-4.10.zip",
+                                                           "sha256":  "a12926c1b292193659b0fe9cb9832544269aa4523dab73f93cbba10dd715f138",
+                                                           "byte":  11443871
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.10/AVX-Suite-macOS-4.10.zip",
+                                                         "sha256":  "c3470e7b7773d4660bc404eb370adede4215ef287d6db28e6361d47a24170136",
+                                                         "byte":  13576937
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.09",
                          "data":  "2026-12-27",
                          "nuovo":  [
