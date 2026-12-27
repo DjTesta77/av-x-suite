@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.05",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Contenuti extra: compaiono in fondo alla scheda un momento dopo l’apertura, senza farti aspettare."
+                                   ],
+                         "corretto":  [
+                                          "La scheda di un film si apre subito anche nelle cartelle con decine di migliaia di file: prima SXS le leggeva tutte, file per file, a ogni apertura.",
+                                          "Stessa correzione per Associa e Rinomina file, che nelle cartelle molto grandi impiegavano molti secondi.",
+                                          "Un film senza scheda, in una cartella con molti film, mostrava i dati di un altro («Effi Briest»): non succede più."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.05/AVX-Suite-Windows-4.05.zip",
+                                                           "sha256":  "beccaba4ab5d55ae6d36264e36d1e8a4198eec506470731b3874c456662ce488",
+                                                           "byte":  11353121
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.05/AVX-Suite-macOS-4.05.zip",
+                                                         "sha256":  "5cb1cb486914091c56acaae92baf84103b9a07ee7b0d1eec34e5c4152d4469c3",
+                                                         "byte":  13486187
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.04",
                          "data":  "2026-12-27",
                          "nuovo":  [
