@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.09",
+                         "data":  "2026-12-27",
+                         "nuovo":  [
+                                       "Film muti: SXS li riconosce dall’audio e li segna «nessun dialogo», invece di inventare una lingua ascoltando la musica."
+                                   ],
+                         "corretto":  [
+                                          "Sistema i sottotitoli: nei film muti non crea più un sottotitolo con una sola parola inventata, e spiega chiaramente perché non scrive nulla.",
+                                          "Riconosci la lingua: per ascoltare un punto del film ora servono davvero cinque secondi di voce. Prima ne bastavano cinque centesimi."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.09/AVX-Suite-Windows-4.09.zip",
+                                                           "sha256":  "7c1d5f8c7689b23d3709ffe70eac2b1ad42b687414b779eb258b069bba4f0207",
+                                                           "byte":  11362304
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.09/AVX-Suite-macOS-4.09.zip",
+                                                         "sha256":  "490f18e991c5e7f08d772fae6971c173fd2de8370d62823f200254ea8b81ce61",
+                                                         "byte":  13495370
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.08",
                          "data":  "2026-12-27",
                          "nuovo":  [
