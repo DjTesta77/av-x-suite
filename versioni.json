@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.43",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Raccolte in Plex: «Mostra tutte» apre l’elenco completo di quello che cambia, non solo le prime 12 voci."
+                                   ],
+                         "corretto":  [
+                                          "Raccolte in Plex: la finestra è più larga e alta quanto serve. I pulsanti stanno sempre in fondo e la barra per scorrere compare solo se l’elenco non ci sta."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.43/AVX-Suite-Windows-4.43.zip",
+                                                           "sha256":  "c861a85c8df5a0df55d606a9a180dd92150961178261a6b6ee8bed8bde694916",
+                                                           "byte":  11875922
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.43/AVX-Suite-macOS-4.43.zip",
+                                                         "sha256":  "69db060e38124a741100f4fb67fab552aa4ada8eedafd377363ac9aca30680b1",
+                                                         "byte":  14008988
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.42",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4893,5 +4916,5 @@
                                       ]
                      }
                  ],
-    "firma":  "GokZ1WkI99A7Y5uP++QkNAzZAUovbPjG0jNj3cRFK8mikfdcoKlMYMpUyPNf0hlVmdGqeIhF1ljf4f2DncOM51rEjKX7wfB73E6BUxmXzHJUC0vzz+UseFlhimpXDSod/HAg6glqQdGRMHsaP7tmj5Zszp2yv9v+W4pOYrpw2isJpERoqNCDQ/naHuG834eqgrWm3SJP0IBmoEK8ZPRijrhJuROtvoRtz2n8Zd9ZQKbtPVYiNg2hr00qGQTy2QAQlfwgdOLgbc4B/ZfmHgmICjhCaIMuJ2xPu4/8A8X3LWZEOEEQoZYjf+qgobJgjCGjKtCytpaTTNz3565j96/jeHsi8/oy26S4Yw+XOlz/QOIaXb+r7FVTep5Q7HgEFkFMaVRZW+2wvMg9one7N4MN0tFZmi80NDG2phqv4md/dUNHumWWvkJLNDrNXbLNp08tZBbMNzB8hz9HqUDcjv66BpX0kpg0f6GNnbfvk2JWz2V90MP7xCokfr9O5uiYQURV"
+    "firma":  "XiPD2w84DWBYFhjUpY3WxynatnihlPo3Zgwgz9yJqdOsc7hDj6dKA7qwccqSyQXW4e/jm7+kZMmAcFF4grs4zt8GHV6lFzn8T5ArGFsI7PGr8lDxpNPgjGQrgdF3pmiJILx11iLlWJSSHoZcrjhmhucAmqx+PPc3FEiQlRnvmQ9JYw8FZHSOkrlFA/j8dYkPeb04frAyAebqF6xblJx9UL+QwoWEF0gXsTorA7vQFXuJ37Lli0OmvCGYOUKCVaYsFwh7XBs/Fmkp5L+2hCFTEioK3pGWACwvyDgZDvB1Hmd0FKpt56WAXryeTo1kIXtFhguqwe75csmIA0pT9JanZeyl+xxkZCkAKH0vWNvmCmnHBkEPeBhBrm93iHVRZXcVDjjW7gZGtAGokJisItJ0awAm/gSgWzY9mdb6EIDnUhV6RFQVsNRmMyHjV0BFLuBFHrwsh3/qn34PcurqAM7YGJbL8qA7sRtkb5bu2k3Rkt1X9SCId5vQFZuPGyads5gz"
 }
