@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.41",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Libreria, «Strumenti»: tornano i pulsanti per aggiornare subito, senza aspettare il riordino automatico. Ogni sezione ha i suoi. Film: cerca film nuovi, raccolte, locandine, titoli, trame e voti, titoli italiani, età, film da riparare, film muti. Serie TV: puntate nuove, locandine e stagioni, titoli, trame e voti. Raccolte: aggiorna le raccolte, locandine dei film che ti mancano. Registi: filmografie e locandine.",
+                                       "«Aggiorna le raccolte»: cerca i film appena arrivati, li mette nelle loro raccolte, crea quelle che mancano e alla fine dice quante sono nuove e quante hanno film in più. Dal resoconto si passa direttamente a «Raccolte in Plex…».",
+                                       "Ognuno di questi lavori mostra la sua finestra con la percentuale e lascia il resoconto nel pulsante del riordino."
+                                   ],
+                         "corretto":  [
+                                          "Il menu «Strumenti» è su due colonne, diviso in «Aggiorna adesso» e «Altri lavori»: si vede tutto senza scorrere."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.41/AVX-Suite-Windows-4.41.zip",
+                                                           "sha256":  "43e1c5e34b193c106dc1109257e6a1610566dbdea1d312f3917ffdeba0281b8f",
+                                                           "byte":  11868290
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.41/AVX-Suite-macOS-4.41.zip",
+                                                         "sha256":  "a589e1662a64a9dcc6dc2fd6b9744cd94adca9f28d0f0bb87e2eb75a6c409f2e",
+                                                         "byte":  14001356
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.40",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4843,5 +4868,5 @@
                                       ]
                      }
                  ],
-    "firma":  "TfQ/59/CE7A4mvL4yaFFR/zm1poX09x0KFqp1rcOdKvXJ2XyZqckvxhoKt5cRTvzzhbD4+wvuYEv8XCytA9qFn+8vOpdaWeNKM561XAwOuYcUEvqLFv9hxc1i3ilDERiamyyqIFTTBMxhCD6hk60fEm5v94w7JqK83pduEWmvqLhdJ1pJc3HDN1UfvsD+69wuAU3zrBDyIF8c3WiGNXNOXLbaCD1P4Ou6G1PESQl7uwB1XJ/sF0wkLaDylB3C55AKzVI1JJ1Kq9fezmhys8hJlVTPpDnS6szzXze4HLtfBJvmMvZdwPkrgnqcbg1CK4RLcBcez08HPqx1tpI38vGahEI8GrhgBoaL4rqX+94osUm+dPGMMll/4kseZOEg4Xe/sH/DZ41j223r5J0Jc0tLLy/sPUQ6xXz7qRWJyisWdNApsQsVU82wr7QaWfgQQyFy4OyER2aRhOtTRsrLuJ3zFd75R8Yg1Bvu1rmpNMqmuOBrj8VrlN/ejsi6d254Piq"
+    "firma":  "pznW8bIBOWX/fOJk5Vak7C26S5CI2XQwSArsjitzwv7lMG2MAnK3yUudTSGMocE+rhY0RNybAiT4gX0ieer1s2vYgURHp4EmV/4DBIsLxfYMhnX6KtzPfJ25Lo3PrqJ/QhVv/suFccI0LgXLo/a8oKYGO/h5by/3QjgLoMbSKMQ6djM0twVAOi3ZAno5rXji0MCwc1ZElS8me9Pxr+xMgYWkPXLHAI9YLd7hb1QiuUZ8OVRLSBhoB/YXWIVK/bWei616fXnhAI63+qR/49SFLz6VGX6huhFauze44vweSM7ljdCjY5Gei3sQhL233yuz+srjbVgNHaHjKcDaCZzc5Hf9cjWa9mkm7zj6nthMhgMW3rmsmFPP/7mg9Xteh0oNrkPstg4AbjQrOuOZfVr7HARUYjw0dyV+RIAetlerRrEN3IB/8/fAovojZCMi9bxiTRC1iZnpwEo/+2lV5MOMnIq4jcfbISIkKQZcA1Ebb7Ofn0wh7S/SWKTVs/xODNfk"
 }
