@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.33",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Ogni lavoro in corso ha il suo pulsante, come «Inizio e fine dei film»: per esempio «Lingue mancanti: 33 di 120 — mostra». Lo trovi nella barra della Libreria, in alto in Duplicati e, dalle altre pagine, in fondo alla finestra. Un clic riapre la finestra nascosta, con quello che sta facendo. Vale per tutti gli strumenti.",
+                                       "Dalla Libreria, premere di nuovo uno strumento che sta già lavorando riporta davanti la sua finestra."
+                                   ],
+                         "corretto":  [
+                                          "«Riconosci le lingue mancanti»: dopo «Nascondi» non c’era modo di rivedere l’avanzamento, e premere di nuovo lo strumento dalla Libreria fermava il lavoro invece di riaprire la finestra.",
+                                          "La finestra di avanzamento degli strumenti senza finestra propria non si richiude e riapre più da sola quando compare un’altra finestra."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.33/AVX-Suite-Windows-4.33.zip",
+                                                           "sha256":  "d93ec555c556ad4c99770947aa446e6de5024bf96af320bf7a31f713f2c2444b",
+                                                           "byte":  11731763
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.33/AVX-Suite-macOS-4.33.zip",
+                                                         "sha256":  "5d3786770189ab97e62feef4419e229c547712029156932fcfb6458bf0c4e87b",
+                                                         "byte":  13864829
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.32",
                          "data":  "2026-12-28",
                          "nuovo":  [
