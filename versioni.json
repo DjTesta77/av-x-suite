@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.36",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Lingue mancanti, taratura: SXS scrive da solo la lingua anche quando è la lingua originale del film (basta il 60% dei campioni, o due campioni tutti d’accordo) o un doppiaggio italiano chiaro (70%). Giapponese e coreano, che si confondono, contano insieme se il film è in una delle due. Il resto resta da ascoltare.",
+                                       "Le tracce già ascoltate le altre volte si rigiudicano con le regole nuove senza riascoltarle: premi di nuovo «Riconosci le lingue mancanti» e quelle ora sicure si scrivono subito.",
+                                       "Film associati male: quando su TMDb c’è un solo film con lo stesso titolo e lo stesso anno del nome del file e la durata giusta, mentre la scheda di adesso dura tutt’altro, SXS lo sposta da solo («Carry On (2024)», «Lola Montes (1955)»)."
+                                   ],
+                         "corretto":  [
+                                          "Inizio e fine: «Cannot read properties of undefined» su alcuni film («Lo Scopone Scientifico»). Se gli ultimi fotogrammi non si leggono si va più indietro invece di fermarsi.",
+                                          "Film associati male: un film giusto finiva in elenco («I nomi nei titoli non sono quelli della scheda») solo perché del file non si conosceva la durata («Il Compagno Don Camillo»).",
+                                          "Lingue mancanti: «manca lo spazio per la nuova lingua» non è più un errore. In quegli MKV la lingua dell’audio resta nell’archivio di SXS, come per AVI e MP4.",
+                                          "Sottotitoli senza lingua con poche battute (i «forzati»): ora si riconoscono anche da un testo breve, se le parole tipiche di una lingua sono chiare."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.36/AVX-Suite-Windows-4.36.zip",
+                                                           "sha256":  "d86229cea490f2d9f475d66ef66254d818ad34fe14317b9a6eaf43c41c15698e",
+                                                           "byte":  11792834
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.36/AVX-Suite-macOS-4.36.zip",
+                                                         "sha256":  "ba1fb61918aca1887235586d45e2d11ad244745ad9810824c6ea27856fdce419",
+                                                         "byte":  13925900
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.35",
                          "data":  "2026-12-28",
                          "nuovo":  [
