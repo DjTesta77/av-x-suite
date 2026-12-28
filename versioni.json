@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.27",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Transcodifica: SXS misura la grana del film e la protegge. Se il punto ideale la liscerebbe, dà più bitrate; accanto alla stima leggi quanta grana resta.",
+                                       "Transcodifica: da un 4K o da un HDR puoi chiedere una versione 1080p SDR. Prima vedi gli stessi fotogrammi con quattro aspetti e scegli il tuo. L’originale HDR resta sempre.",
+                                       "Transcodifica: riduzione leggera della grana, spenta se non la scegli tu."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.27/AVX-Suite-Windows-4.27.zip",
+                                                           "sha256":  "a16a4aa52a9a6a4f34d7bfe9db373de96f5c5284cd32eabb51d51e01a555e859",
+                                                           "byte":  11661875
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.27/AVX-Suite-macOS-4.27.zip",
+                                                         "sha256":  "39364c38ca3941b121a12e1c8274fa393bbd54135506877ca9932a105a71d3eb",
+                                                         "byte":  13794941
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.26",
                          "data":  "2026-12-28",
                          "nuovo":  [
