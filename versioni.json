@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.50",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Cartelle con più film: se in tinyMediaManager le immagini si chiamano solo «poster» o «fanart», SXS usa comunque il nome del film. Così la locandina di un film non sostituisce quella di un altro."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.50/AVX-Suite-Windows-4.50.zip",
+                                                           "sha256":  "9a7a65137b837ce369db6f1628ce00cc9b5a15e27beff4aff631da6977076d69",
+                                                           "byte":  11935841
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.50/AVX-Suite-macOS-4.50.zip",
+                                                         "sha256":  "c66b7360e3075dcd8f9ded3a0004c49eb5b247fb70dbf8b5e25266b733b36701",
+                                                         "byte":  14068907
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.49",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5069,5 +5092,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ru5TXJ3L2cYaX5V+ZoYP1I/cexqOr8y1g3s9F4m6DFPF9P6DyaZAuUeIajXJCBvALLKkcoZ1jLV2MeAtFomx6vgc0L8GG7oye7IpHDlynpTTfsAF+idT3AXyISinXajj9gJFj8ifFcZOpgstjSpsu27pG+lXrQJh+/gsrQY8LfWcItOA3hR7eb0pabEcCIZ09e+S3xwFilJ9w2d7xvf6BiuHNFfFvTfDGjPQ172PZYVYMCmEEQDCsS2g4v0aH6nMkSz+KHjwku+DjDh6Z7f1ayUgTFgy+Cv9bxL5cpuyeQ6+TlUNv0sKWVaA4qiU/PV3yqkz4qwBzV1GIdjtGHdZxtcjmsU9VY+ABvhCUfB1pEEyeMK4teqnjWE0bqg7x/y4FBuvLZokVBEAYim9rxPztlkXBeJ3R0jHU6ArOptnAEpqDaWa0XNRiq1AHIYOxK7S3Gi1Je7mx6ht6bIKQLiElvvtyqKFDb788DTUVuNMoPTTvb1VT/6Uc4xyGJPGhz0f"
+    "firma":  "qyspT4CWPx/IvflMq+K4HdMyOFn3Qi9YiSSkdFEDNkiqT5o2y9J158KROQIc1Ru9z+QWGW/lhT17hNVt/i/ILyJBB0OhqOdSDpAJBViIkV2K1cZm7tZweclXygIj3hUrXxEiobyMDQKTzhvo7Qf/RTEEtHX5r2nsXIjRtjH+UO0sBAZ7T2sLbe7BIjOkkuoj45oiORZPsTP81C6gKiD+cbWzf3UrA4WzGHnnaebCdPkCcCHslmxeUqW6MgjbRTvEyOCrOR3I/QHASEpaQfhiWx38N1cGWFzepf168cgFBJGpYSfgF3nubIJYiJwwstBEbrkQ/tNTzzcEj5xaKtB68HSj3yQeOaKqTjohS2+ILJ8gl4obfM/Vyvz4zV080VtAp1yruBVMECeH/zo64A5fq/e34cAiPqmzbyB/NJfOcWhYXj8Y9nVR/V6hQp//n9Bw+z3AEptU1LH/TWCsYvi+T8mg+iaJ4smU09qETIrKiEctdTKDObBC+luymGzsfOF8"
 }
