@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.38",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Pulizia del codice dopo un controllo completo: tolte 18 funzioni che non usava più nessuno (9 nelle pagine, 6 nel motore, 3 fra licenza e trascrizione) e 4 richiami inutili. L’app fa esattamente le stesse cose di prima.",
+                                          "Controllo di sicurezza: nessuna libreria esterna da aggiornare, nessuna chiave o password scritta nel codice, tutti i file scaricati vengono controllati con la loro impronta prima di essere usati."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.38/AVX-Suite-Windows-4.38.zip",
+                                                           "sha256":  "cde0c1526f9c3b3e6bb2156d04924db5d40483eda8aefe001213c47018274c93",
+                                                           "byte":  11788259
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.38/AVX-Suite-macOS-4.38.zip",
+                                                         "sha256":  "6325efa2eddf815f67ffec41157f1a686bd110056e4a76eaff7c531e3ae2b9bd",
+                                                         "byte":  13921325
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.37",
                          "data":  "2026-12-28",
                          "nuovo":  [
