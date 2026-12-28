@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.40",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Raccolte, scheda nuova «Saghe per ere»: 31 saghe che TMDb tiene divise in tante raccolte piccole ora hanno una raccolta unica, con ere, fasi o serie ben separate e, in ognuna, anche i film che ti mancano. Ci sono Godzilla, Marvel Cinematic Universe (fase per fase), James Bond (per interprete), Star Wars, Star Trek, Batman, Superman, Spider-Man, X-Men, Alien e Predator, Halloween, Dragon Ball, Lupin III e altre.",
+                                       "Godzilla: cinque raccolte in ordine, una per era, più «Godzilla - Tutte le ere». Prendono il posto delle sette raccolte sparse di prima.",
+                                       "Raccolte in Plex: le saghe uniche hanno le ere scritte nella descrizione. Le raccolte sparse sostituite si tolgono solo se tutti i loro film stanno già in quella nuova: l’anteprima dice quali.",
+                                       "La scheda di un film dice di quale saga e di quale era fa parte, con il collegamento."
+                                   ],
+                         "corretto":  [
+                                          "Raccolte con film che ti mancano: la sezione «Mancano per completare la raccolta» non compariva più. Ora si vede di nuovo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.40/AVX-Suite-Windows-4.40.zip",
+                                                           "sha256":  "cfd15f0a08173110d667e50a68376ba363300fe17096e55ff7daa9eb2a78de47",
+                                                           "byte":  11861378
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.40/AVX-Suite-macOS-4.40.zip",
+                                                         "sha256":  "e04dc6b7fb1d95fbcad2f4eac72bcc91137e018e48d1c141fa1463e043f090c1",
+                                                         "byte":  13994444
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.39",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4817,5 +4843,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Y1CVqQstamhGEEwT9pjOs3D/8MxyyTtvXoL/2k9dfzRqBHvhySDyCrc2cFAyiAUPzPnKSVj1Jyk8N9F/CuCqOjfYqRBYSDhnPq9OqHSEkC5FmvrAZySgF4lwiOc9N9BHllhsK0gqDocJSZL/4+WC15os/yHk3uhrtmshqEnf/qC6Myuj1n5pSYNYjkWaFE21/9dUxjoG55sfWa0jglY29KgrG1mgR9jkh9uZat1Jz1yqdR3vwEkm2Kgq5qgUy7nBk14AvPG7NCuGTo2wIEjtm7Vf3/ggiYd10DsnyH+sdboiG8zncfSkNcOyRcxh3TjkCyxAk00VwDr6AhLq1aylc9eMIJmfAbcAsbbywVHpA3IZQAcq1+o7+4jud0zUWg5SPW9SyaJT8ci4+jYjOre3XnA/2NWhPepxZ/z1bpNsBgME4cpJ/grHh/SUlKpZmeos/E+HhWVOUYEBhbJ4oFMB/xigLGgY09JgOVpwqlW09hUBGuaD73z1QJbjtJHeCuLN"
+    "firma":  "TfQ/59/CE7A4mvL4yaFFR/zm1poX09x0KFqp1rcOdKvXJ2XyZqckvxhoKt5cRTvzzhbD4+wvuYEv8XCytA9qFn+8vOpdaWeNKM561XAwOuYcUEvqLFv9hxc1i3ilDERiamyyqIFTTBMxhCD6hk60fEm5v94w7JqK83pduEWmvqLhdJ1pJc3HDN1UfvsD+69wuAU3zrBDyIF8c3WiGNXNOXLbaCD1P4Ou6G1PESQl7uwB1XJ/sF0wkLaDylB3C55AKzVI1JJ1Kq9fezmhys8hJlVTPpDnS6szzXze4HLtfBJvmMvZdwPkrgnqcbg1CK4RLcBcez08HPqx1tpI38vGahEI8GrhgBoaL4rqX+94osUm+dPGMMll/4kseZOEg4Xe/sH/DZ41j223r5J0Jc0tLLy/sPUQ6xXz7qRWJyisWdNApsQsVU82wr7QaWfgQQyFy4OyER2aRhOtTRsrLuJ3zFd75R8Yg1Bvu1rmpNMqmuOBrj8VrlN/ejsi6d254Piq"
 }
