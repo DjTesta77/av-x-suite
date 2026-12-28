@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.48",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "All’avvio parte prima il riordino, anche se non apri la Libreria. Quando ha finito partono, in ordine, le lingue mancanti e poi, insieme, l’ascolto dell’audio e «Inizio e fine dei film».",
+                                       "Quello che avvii tu passa davanti: i lavori automatici si fermano fra un film e l’altro e poi riprendono da dove erano. Anche il riordino automatico aspetta, fra un passo e l’altro.",
+                                       "Se scegli un film o una selezione mentre SXS sta passando tutta la Libreria, i tuoi film vengono lavorati subito.",
+                                       "Chi aspetta lo dice sul suo pulsante, con il nome del lavoro che sta aspettando."
+                                   ],
+                         "corretto":  [
+                                          "Dopo l’ascolto o il controllo di un solo film, il lavoro lasciato a metà su tutta la Libreria poteva non riprendere più da solo.",
+                                          "Le lingue mancanti riprese da sole non aprono una finestra alla fine se non c’è niente da chiederti.",
+                                          "Amici: la schermata spiega che la chiave di Tailscale serve una volta sola e che la regola resta anche quando la chiave scade."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.48/AVX-Suite-Windows-4.48.zip",
+                                                           "sha256":  "aed5a84921fe370c91e01940dcf76da3de20cc8b567efc1c2949eb61d3252fcd",
+                                                           "byte":  11933153
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.48/AVX-Suite-macOS-4.48.zip",
+                                                         "sha256":  "ee134aa80ac0082a1b9ac59c77423f79427aa6e865ea8187da00381a1e41a1b7",
+                                                         "byte":  14066219
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.47",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -5017,5 +5045,5 @@
                                       ]
                      }
                  ],
-    "firma":  "GcIKI0hem+Kld7XFEmG+4t/SBT6n35q8mpmDbhO3OXlhdHpWZQYCqeIvtTC3SfzM47nWWS7BGdL+GwQdGCD86XB7xNdUK6qrjVUUGJWhyizgm9vrIpN1OrMK/Uo+tFDh8AKzVL+YamJ1Ykq+WDvimR2vTGYKt15vIBIMTXAPtXZpEcG1amGmBfqHDJcpTd5ayPmBsVpmgYwOm7+gP35gNOD8P/6PwyHKidhDbHh1P9Y1K4xFdKrfDf1QbLIvMJCINMjQwGv3X5GCrsb7s8WEchjGcLKsNVp88z5DNFr2jPF6h/H8Z+E7RQ2ORMpdR2MnRONDLIoZUxGn5XnV76iB6LEC8eEy43wo/jBBOPpiagVdyc0Sv6BsX1/sTfGbb2RiV45kzqRlGKhREweh5J5dxorYalfyNGeIYMYhECZPLLClON5GPCojfpNg60jXGy5RwprYWuJB8qvRYSUypROpvDK6eFYryz+Podv8VqyQWZUXISjW9pAEOZABqMOT8KHG"
+    "firma":  "k1AAGo4gAwoAR0yBzSbf6skCS764m9R/UIpgO4i1NRjZ1OicP4OBgeLx9SXfP6LG7QeUnjGWhzXC4+y2LUF1CStxQ8FZjs9l4n3/210Hu83Q7ifceIRTQXLZS4KpIgm37TymrAN8GHE3tzP48ww7iqxRmDtQiL3USCuWSYQM6+O2OK6PWigXtkApN22EjwsqTCfTqHiUbe3/MDew4hm8UG3tVOWj8LuOcsbgR7BIW0KqfsQBj0HqSP9ukJaEfnb3tGijh/q6ITXVyagXhKA6lj7Hh244Ztz792CqByvaIgyav/5Z55vks5eFftG8tup+vXz+ZsEBhbp9kcGAk67FpE/AdKoJI5NcfIxHe3AYIkD2zxAhj66oxZnZ4oeHNKjKjZqmdSo+ljuPPuwb9QOQjkrXYp3v5tjakm0q2eRU7jnJAB1RJO0GDoelOnTLGQKsGLlsA1XEF01RfR9VUODs73FdT3dL5uQ6K0/KlVKQ8nQHYKCQTXvCmSuD/9WqcZdB"
 }
