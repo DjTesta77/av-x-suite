@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.49",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Associando una serie, SXS dice quale stagione ha riconosciuto dai nomi dei file, e avvisa se su TMDb quella stagione non c’è.",
+                                       "All’avvio, se il riordino non trova niente di nuovo, compare «Libreria controllata: niente di nuovo». L’ora dell’ultimo controllo è nel resoconto del riordino."
+                                   ],
+                         "corretto":  [
+                                          "Associando una serie compariva un menu della stagione vuoto, che non si apriva: ora si vede solo quando c’è davvero una stagione da scegliere."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.49/AVX-Suite-Windows-4.49.zip",
+                                                           "sha256":  "bfa2fd6b53002472ff85ec60db602f3c3f8f1ebc8bcf876132ca72795705c8e8",
+                                                           "byte":  11934881
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.49/AVX-Suite-macOS-4.49.zip",
+                                                         "sha256":  "6a6a5bbbae8a84af07231b4ff3c539e03c0a9bfa8a5572978060ff5cfae4a946",
+                                                         "byte":  14067947
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.48",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -5045,5 +5069,5 @@
                                       ]
                      }
                  ],
-    "firma":  "k1AAGo4gAwoAR0yBzSbf6skCS764m9R/UIpgO4i1NRjZ1OicP4OBgeLx9SXfP6LG7QeUnjGWhzXC4+y2LUF1CStxQ8FZjs9l4n3/210Hu83Q7ifceIRTQXLZS4KpIgm37TymrAN8GHE3tzP48ww7iqxRmDtQiL3USCuWSYQM6+O2OK6PWigXtkApN22EjwsqTCfTqHiUbe3/MDew4hm8UG3tVOWj8LuOcsbgR7BIW0KqfsQBj0HqSP9ukJaEfnb3tGijh/q6ITXVyagXhKA6lj7Hh244Ztz792CqByvaIgyav/5Z55vks5eFftG8tup+vXz+ZsEBhbp9kcGAk67FpE/AdKoJI5NcfIxHe3AYIkD2zxAhj66oxZnZ4oeHNKjKjZqmdSo+ljuPPuwb9QOQjkrXYp3v5tjakm0q2eRU7jnJAB1RJO0GDoelOnTLGQKsGLlsA1XEF01RfR9VUODs73FdT3dL5uQ6K0/KlVKQ8nQHYKCQTXvCmSuD/9WqcZdB"
+    "firma":  "ru5TXJ3L2cYaX5V+ZoYP1I/cexqOr8y1g3s9F4m6DFPF9P6DyaZAuUeIajXJCBvALLKkcoZ1jLV2MeAtFomx6vgc0L8GG7oye7IpHDlynpTTfsAF+idT3AXyISinXajj9gJFj8ifFcZOpgstjSpsu27pG+lXrQJh+/gsrQY8LfWcItOA3hR7eb0pabEcCIZ09e+S3xwFilJ9w2d7xvf6BiuHNFfFvTfDGjPQ172PZYVYMCmEEQDCsS2g4v0aH6nMkSz+KHjwku+DjDh6Z7f1ayUgTFgy+Cv9bxL5cpuyeQ6+TlUNv0sKWVaA4qiU/PV3yqkz4qwBzV1GIdjtGHdZxtcjmsU9VY+ABvhCUfB1pEEyeMK4teqnjWE0bqg7x/y4FBuvLZokVBEAYim9rxPztlkXBeJ3R0jHU6ArOptnAEpqDaWa0XNRiq1AHIYOxK7S3Gi1Je7mx6ht6bIKQLiElvvtyqKFDb788DTUVuNMoPTTvb1VT/6Uc4xyGJPGhz0f"
 }
