@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.34",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Modalità notte: c’è anche «Lingue mancanti». Ascolta le tracce senza lingua e scrive solo l’etichetta, senza domande e senza riscrivere i film. Le tracce che non riconosce con sicurezza restano per il mattino. Si può togliere la spunta.",
+                                       "«Riconosci le lingue mancanti» e «Togli le lingue fuori dalle cinque»: la lettura delle tracce dice quanti file ha fatto, il film che sta leggendo e quanto manca, e lo stesso numero è nel pulsante «… — mostra»."
+                                   ],
+                         "corretto":  [
+                                          "«Riconosci le lingue mancanti» su tutta la Libreria sembrava fermo a «12 di 15.430»: per ogni film mai letto misurava anche il bitrate del video, cioè leggeva il film intero, e ci avrebbe messo giorni. Ora legge solo le tracce (meno di un secondo a film) e lavora su più dischi insieme, mai due letture sullo stesso disco."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.34/AVX-Suite-Windows-4.34.zip",
+                                                           "sha256":  "ac2b0e1a9cec16111f38c12614e0f35ce02eb42b9a02bad30192ecee94a3913e",
+                                                           "byte":  11737187
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.34/AVX-Suite-macOS-4.34.zip",
+                                                         "sha256":  "c0422cc470ae4248ad552110e4eb2b3b394a14f4d8be36001cd9100309559956",
+                                                         "byte":  13870253
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.33",
                          "data":  "2026-12-28",
                          "nuovo":  [
