@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.26",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "«Inizio e fine dei film» e l’ascolto dell’audio, se erano a metà, ripartono da soli all’avvio di SXS. Prima, dopo un aggiornamento, restavano fermi finché non aprivi la Libreria.",
+                                          "Film associati male: i film non controllati per un errore si riprovano al riordino successivo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.26/AVX-Suite-Windows-4.26.zip",
+                                                           "sha256":  "2483d9304e06203ed1cf233e1a4f10e51a8aab807ede76a7f72490dc36e46309",
+                                                           "byte":  11623460
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.26/AVX-Suite-macOS-4.26.zip",
+                                                         "sha256":  "1f35b5a0f85c3287dcd4b87bcaa288c1f8471eb1f6c2611356d603606c81a5d6",
+                                                         "byte":  13756526
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.25",
                          "data":  "2026-12-28",
                          "nuovo":  [
