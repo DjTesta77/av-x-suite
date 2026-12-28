@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.47",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "«Riconosci le lingue mancanti» su tutta la Libreria riprende da solo se SXS si chiude o si aggiorna a metà: continua in sottofondo dal film a cui era arrivato."
+                                   ],
+                         "corretto":  [
+                                          "All’avvio dopo un aggiornamento poteva comparire «Si è verificato un problema imprevisto»: SXS cercava col nome vecchio un film rinominato un attimo prima di chiudersi. Ora all’apertura la Libreria conosce subito i nomi nuovi.",
+                                          "Un film spostato, eliminato o su un disco scollegato non fa più comparire l’avviso di errore. «Inizio e fine dei film», l’ascolto dell’audio e le lingue mancanti lo saltano, lo dicono e non lo segnano fra i «Non riusciti».",
+                                          "I lavori lunghi seguono i film che cambiano nome mentre sono in corso."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.47/AVX-Suite-Windows-4.47.zip",
+                                                           "sha256":  "c158f49e550cbb2bd8bf38f6e234f4eb3ce6aefb661d8d152e0b59816e9c8cd8",
+                                                           "byte":  11924417
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.47/AVX-Suite-macOS-4.47.zip",
+                                                         "sha256":  "3174792f8ed776bea6a3e09060cb8dee16eae5b85bd821c1bce3e2c1cc4563dc",
+                                                         "byte":  14057483
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.46",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4992,5 +5017,5 @@
                                       ]
                      }
                  ],
-    "firma":  "hO4R6qLK36IBSjO+WVlqNue3rHgz9A7z0BLwoTebECkJJHiZxTWcY9EDVJsJsgtPhFJzZo2A3PEk/BeGqluPsCckocLW3tQjbACBGe9qzK2MqJCnoEQkL0gUeNU57XtlMTICKfef1hOaoVCCsszegSj3JyHsCAXgfUV5uozikE95iuh/5KlS0WJ8XiUvkS4VhM0xo45WvMNThznibZEM0T99ninZOwZ0PIwNCJHFvWrwpt/B5e/nC4MUvZO/Jn0TrVDbeh30mVGG9cXVWAw2eYsbXQWKQNFwlp2UiwRbXnDK7aRnFenc8p+GMdvEukprwQtggaOH+x2HyzFgjKHqJn0exDhrukG5ZJ8WNo3/jR3VE96zMGe9K9gwa+B5LKeftUM8Qis5ZZOyUfekgOkImhRsVnrA8yYfKH6Gqj8p5FErS6ZEtkoNkJL0SJ+Y7oRF9fHLxhPIPvj+aUbyCQfMBR8q4yFZee9e+ky9j5w+3eqUKoVZZlmt2RccyJf3W1tm"
+    "firma":  "GcIKI0hem+Kld7XFEmG+4t/SBT6n35q8mpmDbhO3OXlhdHpWZQYCqeIvtTC3SfzM47nWWS7BGdL+GwQdGCD86XB7xNdUK6qrjVUUGJWhyizgm9vrIpN1OrMK/Uo+tFDh8AKzVL+YamJ1Ykq+WDvimR2vTGYKt15vIBIMTXAPtXZpEcG1amGmBfqHDJcpTd5ayPmBsVpmgYwOm7+gP35gNOD8P/6PwyHKidhDbHh1P9Y1K4xFdKrfDf1QbLIvMJCINMjQwGv3X5GCrsb7s8WEchjGcLKsNVp88z5DNFr2jPF6h/H8Z+E7RQ2ORMpdR2MnRONDLIoZUxGn5XnV76iB6LEC8eEy43wo/jBBOPpiagVdyc0Sv6BsX1/sTfGbb2RiV45kzqRlGKhREweh5J5dxorYalfyNGeIYMYhECZPLLClON5GPCojfpNg60jXGy5RwprYWuJB8qvRYSUypROpvDK6eFYryz+Podv8VqyQWZUXISjW9pAEOZABqMOT8KHG"
 }
