@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.44",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Lingue mancanti: SXS decide da solo in molti più casi. Un film straniero in cui si sente chiaramente l’italiano è un doppiaggio italiano; un film giapponese o polacco in cui l’ascolto «inventa» un po’ di inglese resta giapponese o polacco.",
+                                       "Lingue mancanti: riconosciuti anche i sottotitoli in arabo, ebraico, greco, thailandese, coreano, giapponese, cinese, persiano e tedesco."
+                                   ],
+                         "corretto":  [
+                                          "Lingue mancanti: estone, basco, armeno, georgiano e una trentina di altre lingue si sentivano ma non si potevano scrivere, e il film restava per sempre nell’elenco.",
+                                          "Lingue mancanti: «manca lo spazio per la nuova lingua» non dovrebbe più comparire per le etichette vuote. SXS trova il posto nella scheda della traccia, senza riscrivere il film.",
+                                          "Film associati male: un film che dura come dice IMDb non viene più accusato solo perché TMDb scrive un’altra durata («Il compagno Don Camillo»). Quando i film possibili sono più d’uno, SXS ne dice i nomi.",
+                                          "Non riusciti: i passi del riordino non si contano più due volte, una nel riepilogo e una film per film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.44/AVX-Suite-Windows-4.44.zip",
+                                                           "sha256":  "84b2f77597ddc4733e983342711d00d876d04304d2195c3888b3d322bca21cbb",
+                                                           "byte":  11883890
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.44/AVX-Suite-macOS-4.44.zip",
+                                                         "sha256":  "46ccb742986f321d2fe8ba6f92ffb8ba320f401b597ef00bd7b7173e68b397e3",
+                                                         "byte":  14016956
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.43",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4916,5 +4943,5 @@
                                       ]
                      }
                  ],
-    "firma":  "XiPD2w84DWBYFhjUpY3WxynatnihlPo3Zgwgz9yJqdOsc7hDj6dKA7qwccqSyQXW4e/jm7+kZMmAcFF4grs4zt8GHV6lFzn8T5ArGFsI7PGr8lDxpNPgjGQrgdF3pmiJILx11iLlWJSSHoZcrjhmhucAmqx+PPc3FEiQlRnvmQ9JYw8FZHSOkrlFA/j8dYkPeb04frAyAebqF6xblJx9UL+QwoWEF0gXsTorA7vQFXuJ37Lli0OmvCGYOUKCVaYsFwh7XBs/Fmkp5L+2hCFTEioK3pGWACwvyDgZDvB1Hmd0FKpt56WAXryeTo1kIXtFhguqwe75csmIA0pT9JanZeyl+xxkZCkAKH0vWNvmCmnHBkEPeBhBrm93iHVRZXcVDjjW7gZGtAGokJisItJ0awAm/gSgWzY9mdb6EIDnUhV6RFQVsNRmMyHjV0BFLuBFHrwsh3/qn34PcurqAM7YGJbL8qA7sRtkb5bu2k3Rkt1X9SCId5vQFZuPGyads5gz"
+    "firma":  "l7DN2pw6RFcV0z+ySoh8GrzYymRP9agB9meVfPCNWdQ36v66SRKsiv4Em81brsECPQhFkdhJH5fPFx/Ll473U3jhOHthD08ow2eIDo5FBZ67CFm3fyFSbOdBdVm/U2H4hNDFaHApqZHxfpwsp48nTfVHU2om1iWPlNNnLESTDhUlvc4WoeBxgNBWI1t5sp2/Xo8+C8vcpl/M1GT9R3I/crQ4V15iHryiYKBfD559GKHNuGlud86+6Hfaj4msnDkZ+QiLq9shKZmN18pwxH86ElCpdhDCXaDL69txXvvFHW0jC97yN4gz86Byqk2JTKgYVYKprH83zHaXqe03OtKT24RFFq74q/sNh4dN/cSB3oXX+XNLmvVpGUG+PuaZppscjAWPpwZ9lxLYErBoE1O3jMb254ieLLztEGoDCsEWNiMwvb2fchk/y5UTyIH0LDlDz5rHdhsgeW6x03P1lMOA9YJLh/krpfzIoSLzPjszCE9fLGfnVEE34+OuY2rPWd6l"
 }
