@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.25",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Film associati male: il secondo disco di un film («Ben-Hur DVD2») non viene più scambiato per un altro film. Le segnalazioni già in elenco si ricontrollano da sole una volta, con le regole nuove.",
+                                          "I film giusti ma incompleti hanno un elenco loro in «Non riusciti»: «Film che durano troppo poco»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.25/AVX-Suite-Windows-4.25.zip",
+                                                           "sha256":  "a89d9630e1a0024ff943a7aedb51679cad3eb241b0ae512f732ba2081ce64bf4",
+                                                           "byte":  11622356
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.25/AVX-Suite-macOS-4.25.zip",
+                                                         "sha256":  "715b06b82ae7b658a4b3da2b12f25e8a569a6870465079cf15ee7677f7bdf52b",
+                                                         "byte":  13755422
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.24",
                          "data":  "2026-12-28",
                          "nuovo":  [
