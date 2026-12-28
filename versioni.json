@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.35",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Copia di sicurezza dei dati di SXS: in fondo alla finestra c’è «Copia di sicurezza». Scegli una volta un altro disco; da lì SXS copia da solo, una volta al giorno e nella modalità notte, quello che ha imparato sulla Libreria (associazioni, ascolti, controlli, impostazioni), rilegge la copia per controllo e tiene le ultime dieci. Da lì si torna a una copia: SXS si chiude e la rimette al prossimo avvio, dopo aver messo da parte i dati di adesso. I film non vengono toccati; licenza e rete fra amici restano fuori dalla copia.",
+                                       "Libreria, Strumenti: «Scarica i sottotitoli mancanti». Per i film senza sottotitoli nelle lingue che cerchi: li cerca in rete, li confronta con la voce del film e scrive accanto al film solo quelli che corrispondono. Parte dai film più votati, si ferma al limite giornaliero di OpenSubtitles e la volta dopo riprende. È anche nella modalità notte.",
+                                       "Libreria: filtro «Da sostituire con una copia migliore». I film di cui anche la copia migliore è scadente: il file non si apre, pessima qualità, bassa risoluzione, oppure video troppo compresso per la sua risoluzione (per esempio un 1080p in AV1 sotto i 750 kbps). In ordine di voto IMDb, con il motivo sotto la locandina. «Va bene così» toglie un film dall’elenco; lo ritrovi in «Da sostituire: tenuti così». «Esporta elenchi» esporta quello che vedi."
+                                   ],
+                         "corretto":  [
+                                          "Memoria al posto dei dischi: anche la misura del bitrate, che legge il film intero, ora carica il file poco avanti a blocchi grandi; la ricerca dei film muti carica prima in memoria i punti da ascoltare.",
+                                          "All’avvio SXS toglie i file provvisori rimasti da una chiusura a metà (vecchie copie incomplete dell’archivio della Libreria)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.35/AVX-Suite-Windows-4.35.zip",
+                                                           "sha256":  "8f37877d795c4e35bc583424fdaaf4a1afa9883a21f15fdc4c32e2a365c94a80",
+                                                           "byte":  11784386
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.35/AVX-Suite-macOS-4.35.zip",
+                                                         "sha256":  "4046101ae713a816b3ff77cf5e3c1cc0fa34508a31f856a5d24195bb68f7e50f",
+                                                         "byte":  13917452
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.34",
                          "data":  "2026-12-28",
                          "nuovo":  [
