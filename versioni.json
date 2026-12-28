@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.28",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Libreria: la ricerca non si ferma più se intanto un film viene rinominato o tolto."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.28/AVX-Suite-Windows-4.28.zip",
+                                                           "sha256":  "7e5628d2a2d19c6f6690179cc82e5cfbe58fdd6e02c6c8f63cbda59eabd1ce06",
+                                                           "byte":  11662115
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.28/AVX-Suite-macOS-4.28.zip",
+                                                         "sha256":  "0bf0e157a06d3d0fb6fd7d5f4eb301c0abd1cd3175ab413d6cb4d391576b926f",
+                                                         "byte":  13795181
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.27",
                          "data":  "2026-12-28",
                          "nuovo":  [
