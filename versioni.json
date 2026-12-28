@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.37",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "«Non riusciti»: per le voci di «Inizio e fine dei film» c’è il pulsante «Riprova». Riguarda subito quel film, conta i secondi mentre lavora e, se riesce, la voce sparisce. «Tempo scaduto» non propone più «Ripara»: quel pulsante resta solo dove serve davvero (indice mancante, file incompleto).",
+                                       "«Riconosci le lingue mancanti» parte subito: non c’è più la finestra che chiedeva «Ascolta e scrivi le lingue» prima di cominciare. Per fermarlo c’è «Ferma» nella finestra del lavoro."
+                                   ],
+                         "corretto":  [
+                                          "Inizio e fine, «Tempo scaduto: il film non risponde» su film che nel lettore partono bene («Gaz Bar Blues»): il file dichiarava una traccia audio lunga 47 giorni e SXS cercava i titoli di coda da lì. Ora conta la durata del video.",
+                                          "Inizio e fine, «Tempo scaduto» sui film lenti da leggere («I Santissimi»): se con la scheda grafica un pezzo è molto più lento che col processore, per quel film si passa al processore; e finché la lettura va avanti il limite di cinque minuti si rinnova, fino a venticinque in tutto.",
+                                          "Un MKV senza indice per andare avanti e indietro ora viene riconosciuto e finisce fra i «Film da riparare», come già succedeva per gli AVI."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.37/AVX-Suite-Windows-4.37.zip",
+                                                           "sha256":  "a766111d6b1c8afb9397dddaa24c325c20d6b0cae593dc903c2e71876c17b065",
+                                                           "byte":  11799506
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.37/AVX-Suite-macOS-4.37.zip",
+                                                         "sha256":  "8e96347653c9be908eed786556dd7eef089a393a45daa48f47dca11b4c86f589",
+                                                         "byte":  13932572
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.36",
                          "data":  "2026-12-28",
                          "nuovo":  [
