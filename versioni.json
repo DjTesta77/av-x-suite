@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.39",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Aggiornamenti firmati: l’elenco delle versioni su Internet ora porta la firma di AV-X Suite e l’app installa solo da un elenco con la firma giusta. Se qualcuno riuscisse a cambiare l’elenco, l’aggiornamento non parte.",
+                                       "Film che dichiarano una durata sbagliata (per esempio «48 giorni» per un film di due ore): SXS li riconosce, li mette fra i «Film da riparare» e con «Ripara» la durata torna giusta. Il controllo guarda una volta tutti i file AVI e MP4.",
+                                       "Generi: quattro raccolte nuove (Arti marziali, Cucina, Indipendenti, Viaggi) e ogni genere usato da Plex ha ora la sua raccolta in SXS. Per averle in Plex: Libreria, «Raccolte in Plex…», «Applica in Plex»."
+                                   ],
+                         "corretto":  [
+                                          "Inizio e fine dei film: nei film senza punti di salto nell’ultima parte («I Santissimi») i titoli di coda risultavano lunghi mezz’ora e tutti neri. Ora SXS se ne accorge e legge il film di seguito. I film con titoli di coda «insolitamente lunghi» vengono riguardati una volta sola.",
+                                          "Sottotitoli a immagini in SubPolyLab: il modello della lingua viene controllato con la sua impronta prima dell’uso e il motore di lettura non scarica più niente da solo.",
+                                          "Rete fra amici: con Tailscale spento su questo PC le richieste agli amici non partono più (prima il sistema avrebbe potuto spedirle sulla rete normale)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.39/AVX-Suite-Windows-4.39.zip",
+                                                           "sha256":  "09b3ef2c3082f331d1ac2b70c0a88fef6939ad7d1b60ba38c9d9b4ea5ce21ada",
+                                                           "byte":  11828723
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.39/AVX-Suite-macOS-4.39.zip",
+                                                         "sha256":  "1b6617e7f890d141973e31a96195a7720b45b6d0149b1c4edd326807adba70b4",
+                                                         "byte":  13961789
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.38",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4789,5 +4816,6 @@
                                           "macOS: dopo «Apri comunque» non serve più il Terminale."
                                       ]
                      }
-                 ]
+                 ],
+    "firma":  "Y1CVqQstamhGEEwT9pjOs3D/8MxyyTtvXoL/2k9dfzRqBHvhySDyCrc2cFAyiAUPzPnKSVj1Jyk8N9F/CuCqOjfYqRBYSDhnPq9OqHSEkC5FmvrAZySgF4lwiOc9N9BHllhsK0gqDocJSZL/4+WC15os/yHk3uhrtmshqEnf/qC6Myuj1n5pSYNYjkWaFE21/9dUxjoG55sfWa0jglY29KgrG1mgR9jkh9uZat1Jz1yqdR3vwEkm2Kgq5qgUy7nBk14AvPG7NCuGTo2wIEjtm7Vf3/ggiYd10DsnyH+sdboiG8zncfSkNcOyRcxh3TjkCyxAk00VwDr6AhLq1aylc9eMIJmfAbcAsbbywVHpA3IZQAcq1+o7+4jud0zUWg5SPW9SyaJT8ci4+jYjOre3XnA/2NWhPepxZ/z1bpNsBgME4cpJ/grHh/SUlKpZmeos/E+HhWVOUYEBhbJ4oFMB/xigLGgY09JgOVpwqlW09hUBGuaD73z1QJbjtJHeCuLN"
 }
