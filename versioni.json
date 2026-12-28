@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.30",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Dal resoconto del riordino un clic porta dove si lavora: «Ripara adesso», «Sistema adesso», «Controlla adesso» aprono «Non riusciti» già sull’elenco giusto.",
+                                       "In «Non riusciti» ogni film ha «▶ Play». Dopo «Associa al film giusto» torni all’elenco, allo stesso punto, e non alla Libreria.",
+                                       "Nessuno strumento lavora più al buio: «Riconosci le lingue mancanti» apre subito la sua finestra, e gli strumenti che non ne avevano una mostrano che cosa stanno facendo e da quanto."
+                                   ],
+                         "corretto":  [
+                                          "Film associati male: la durata conta sempre. Un film che dura diversamente dal file non viene più proposto né scelto; una proposta arriva solo con una prova (nomi nei titoli, titolo letto sullo schermo, anno del nome d’arrivo). Le segnalazioni già fatte si ricontrollano da sole con le regole nuove.",
+                                          "Associazione automatica: fra più film con lo stesso titolo SXS prende quello che dura quanto il file. Prima un film di 95 minuti poteva finire sotto un corto di 4.",
+                                          "«Non riusciti»: le voci «File non trovato» di film che invece ci sono (rinominati nel frattempo) vanno via da sole."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.30/AVX-Suite-Windows-4.30.zip",
+                                                           "sha256":  "d54ac2874ab2e4098581f2d2cbf9265dd1128a24c3b600d89ba3a9ac3dae304d",
+                                                           "byte":  11725811
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.30/AVX-Suite-macOS-4.30.zip",
+                                                         "sha256":  "6ab55407df180273d5e857259046707ef83c470ef725d620f272bc76e5c79522",
+                                                         "byte":  13858877
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.29",
                          "data":  "2026-12-28",
                          "nuovo":  [
