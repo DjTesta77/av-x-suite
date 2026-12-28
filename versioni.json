@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.42",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Raccolte in Plex: pulsante «Ferma», percentuale e, mentre si applica, il tempo che manca. Se chiudi la finestra e la riapri, ritrovi il lavoro in corso."
+                                   ],
+                         "corretto":  [
+                                          "Raccolte in Plex: l’anteprima poteva restare ferma per decine di minuti, perché chiedeva a Plex i film uno alla volta. Ora usa quello che ha già letto: su una libreria di 17.000 film ci mette circa un minuto e mezzo la prima volta e pochi secondi le volte dopo.",
+                                          "Raccolte in Plex: quello che è stato letto si salva subito. Se ti fermi o si interrompe qualcosa, la volta dopo riparte da lì e non da capo; si rileggono solo i film e le raccolte cambiati.",
+                                          "Raccolte in Plex: una raccolta per genere o per qualità non può più finire dentro la raccolta di una saga."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.42/AVX-Suite-Windows-4.42.zip",
+                                                           "sha256":  "51cdda4bf30a44fa6206f6143f36fd10241199467b59cfaccaa58355c338986d",
+                                                           "byte":  11874914
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.42/AVX-Suite-macOS-4.42.zip",
+                                                         "sha256":  "857de832384ca565b4b2d947627f15ce114f2cba82cdb478907d3d9d4003c244",
+                                                         "byte":  14007980
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.41",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4868,5 +4893,5 @@
                                       ]
                      }
                  ],
-    "firma":  "pznW8bIBOWX/fOJk5Vak7C26S5CI2XQwSArsjitzwv7lMG2MAnK3yUudTSGMocE+rhY0RNybAiT4gX0ieer1s2vYgURHp4EmV/4DBIsLxfYMhnX6KtzPfJ25Lo3PrqJ/QhVv/suFccI0LgXLo/a8oKYGO/h5by/3QjgLoMbSKMQ6djM0twVAOi3ZAno5rXji0MCwc1ZElS8me9Pxr+xMgYWkPXLHAI9YLd7hb1QiuUZ8OVRLSBhoB/YXWIVK/bWei616fXnhAI63+qR/49SFLz6VGX6huhFauze44vweSM7ljdCjY5Gei3sQhL233yuz+srjbVgNHaHjKcDaCZzc5Hf9cjWa9mkm7zj6nthMhgMW3rmsmFPP/7mg9Xteh0oNrkPstg4AbjQrOuOZfVr7HARUYjw0dyV+RIAetlerRrEN3IB/8/fAovojZCMi9bxiTRC1iZnpwEo/+2lV5MOMnIq4jcfbISIkKQZcA1Ebb7Ofn0wh7S/SWKTVs/xODNfk"
+    "firma":  "GokZ1WkI99A7Y5uP++QkNAzZAUovbPjG0jNj3cRFK8mikfdcoKlMYMpUyPNf0hlVmdGqeIhF1ljf4f2DncOM51rEjKX7wfB73E6BUxmXzHJUC0vzz+UseFlhimpXDSod/HAg6glqQdGRMHsaP7tmj5Zszp2yv9v+W4pOYrpw2isJpERoqNCDQ/naHuG834eqgrWm3SJP0IBmoEK8ZPRijrhJuROtvoRtz2n8Zd9ZQKbtPVYiNg2hr00qGQTy2QAQlfwgdOLgbc4B/ZfmHgmICjhCaIMuJ2xPu4/8A8X3LWZEOEEQoZYjf+qgobJgjCGjKtCytpaTTNz3565j96/jeHsi8/oy26S4Yw+XOlz/QOIaXb+r7FVTep5Q7HgEFkFMaVRZW+2wvMg9one7N4MN0tFZmi80NDG2phqv4md/dUNHumWWvkJLNDrNXbLNp08tZBbMNzB8hz9HqUDcjv66BpX0kpg0f6GNnbfvk2JWz2V90MP7xCokfr9O5uiYQURV"
 }
