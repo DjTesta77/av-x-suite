@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.32",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Anche gli strumenti di Duplicati («Analizza tutte le coppie», «Elimina tutte le copie che non offrono nulla», «Aggiorna elenco») mostrano una finestra con il tempo e l’avanzamento. Lanciati dalla Libreria, la finestra dice che cosa stanno facendo."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.32/AVX-Suite-Windows-4.32.zip",
+                                                           "sha256":  "aaccc67b1f06e2610b87f9cac9d4ca1fae391df9c4e3cf7011de9a7432913c49",
+                                                           "byte":  11727971
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.32/AVX-Suite-macOS-4.32.zip",
+                                                         "sha256":  "ff8ec86ef3e79d9642674a9d7fd91374be89d8e053b3938128017316a51436f0",
+                                                         "byte":  13861037
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.31",
                          "data":  "2026-12-28",
                          "nuovo":  [
