@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.46",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Rete fra amici: la protezione la mette SXS da solo. Quando apri «Amici», o prima di aprire la porta e di invitare qualcuno, SXS blinda il computer con il firewall di Windows: serve solo il «Sì» di Windows.",
+                                       "Rete fra amici: SXS scrive anche la regola di Tailscale, senza che tu debba toccare il testo delle regole. Serve una chiave creata da te nel sito di Tailscale, una volta sola: SXS cambia solo la riga che lascia passare tutti, fa controllare le regole a Tailscale, le salva, le rilegge e cancella la chiave. La regola vale per tutti i computer del tuo account, anche Mac.",
+                                       "Rete fra amici: SXS controlla da sé che cosa Tailscale lascia passare verso questo computer. Il riquadro «Protezione» mostra le due serrature, firewall e regola di Tailscale, e dice quali sono attive davvero."
+                                   ],
+                         "corretto":  [
+                                          "Rete fra amici: non basta più dichiarare di aver messo la regola. Senza una protezione verificata SXS non crea inviti."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.46/AVX-Suite-Windows-4.46.zip",
+                                                           "sha256":  "e08f3c18856afcd7c5c8733ba4d58419bc30dab6464b1ffceb8b2f979f49c68a",
+                                                           "byte":  11915681
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.46/AVX-Suite-macOS-4.46.zip",
+                                                         "sha256":  "6b8b973d1436bf8baad9c2511a506ff5ac5fa0e2d9b1e813ae8a752142c8222f",
+                                                         "byte":  14048747
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.45",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4967,5 +4992,5 @@
                                       ]
                      }
                  ],
-    "firma":  "SLMeYAloffsRZ/oltP9JgFPu4UJRGl+/A5Uuw21mwQOiIifjsPOHzeaY/QNsjg49tmUVlH5khtmUrbZGkfhKqUpkv38wD/I3rJqMPQPsSP4C/OWl4n+fEUN1vPnWVpbAE2taWa5hvc3V9OC/8WDYdHarvKMmT8HHpKR0PrvAHWed7XdNVc7JQOwh4pjdQ1Jt1eko/CsaiT4UDJ96bmbu1OUJtcOl0eP631rBS1twbgYS2J1we4ZMmqIz0YD8OMvRnA8T9v45F10tRDLJ7aLQKUzGn/hfPv6iplx5WzeoOQFzPyjZXG5YFRJRYOJTjmiQhv87JPBBNQXlr67SaZi1YxzA9YwdPWAw8y8v3p/PgHaJO5T0OPbqw61G5FxpX0u3Oq5X0VXO/h+5h95vpgbFDZW6aYd7KHuYwzYTcNxgY0lFNrIj4zMxmoP98ibqTpXq88JpbxTC/XC2KdVen5Vtx5dtUv1Re0wjLEo0HB2yJtsrQkt9wKkDKS4HwSGVqmYW"
+    "firma":  "hO4R6qLK36IBSjO+WVlqNue3rHgz9A7z0BLwoTebECkJJHiZxTWcY9EDVJsJsgtPhFJzZo2A3PEk/BeGqluPsCckocLW3tQjbACBGe9qzK2MqJCnoEQkL0gUeNU57XtlMTICKfef1hOaoVCCsszegSj3JyHsCAXgfUV5uozikE95iuh/5KlS0WJ8XiUvkS4VhM0xo45WvMNThznibZEM0T99ninZOwZ0PIwNCJHFvWrwpt/B5e/nC4MUvZO/Jn0TrVDbeh30mVGG9cXVWAw2eYsbXQWKQNFwlp2UiwRbXnDK7aRnFenc8p+GMdvEukprwQtggaOH+x2HyzFgjKHqJn0exDhrukG5ZJ8WNo3/jR3VE96zMGe9K9gwa+B5LKeftUM8Qis5ZZOyUfekgOkImhRsVnrA8yYfKH6Gqj8p5FErS6ZEtkoNkJL0SJ+Y7oRF9fHLxhPIPvj+aUbyCQfMBR8q4yFZee9e+ky9j5w+3eqUKoVZZlmt2RccyJf3W1tm"
 }
