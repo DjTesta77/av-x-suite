@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.31",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "«Nascondi» nella finestra di uno strumento (per esempio «Riconosci le lingue mancanti») ora la nasconde davvero: nella 4.30 ne compariva subito un’altra."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.31/AVX-Suite-Windows-4.31.zip",
+                                                           "sha256":  "15f74117c54d1e3bbc331d73976dcbb34a11f7e7bc92e079158245f365f6a598",
+                                                           "byte":  11726675
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.31/AVX-Suite-macOS-4.31.zip",
+                                                         "sha256":  "8ea4f3e31ab5c306e432c1522d0aadaf25f571e94270425b76b4a1d00e3a5fe4",
+                                                         "byte":  13859741
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.30",
                          "data":  "2026-12-28",
                          "nuovo":  [
