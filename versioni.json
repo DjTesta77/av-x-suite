@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.45",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Rete fra amici: pulsante «Proteggi questo PC». Con un clic, e il «Sì» di Windows, chi inviti in Tailscale raggiunge solo SXS e nessun altro programma del computer. Non serve più incollare regole nel sito di Tailscale. I tuoi computer passano come prima.",
+                                       "Rete fra amici: senza protezione SXS non crea inviti. Sul Mac, o se il firewall è di un altro programma, c’è una guida passo per passo."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.45/AVX-Suite-Windows-4.45.zip",
+                                                           "sha256":  "f8a62eb1c841a1cc93bcac1fed092a019d14d3e35bb6248624b820ceb9db94c9",
+                                                           "byte":  11899682
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.45/AVX-Suite-macOS-4.45.zip",
+                                                         "sha256":  "2dd18366e455e65f37292cb9b82826d297cd085a6b3ccd9ff64623800b420e08",
+                                                         "byte":  14032748
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.44",
                          "data":  "2026-12-28",
                          "nuovo":  [
@@ -4943,5 +4967,5 @@
                                       ]
                      }
                  ],
-    "firma":  "l7DN2pw6RFcV0z+ySoh8GrzYymRP9agB9meVfPCNWdQ36v66SRKsiv4Em81brsECPQhFkdhJH5fPFx/Ll473U3jhOHthD08ow2eIDo5FBZ67CFm3fyFSbOdBdVm/U2H4hNDFaHApqZHxfpwsp48nTfVHU2om1iWPlNNnLESTDhUlvc4WoeBxgNBWI1t5sp2/Xo8+C8vcpl/M1GT9R3I/crQ4V15iHryiYKBfD559GKHNuGlud86+6Hfaj4msnDkZ+QiLq9shKZmN18pwxH86ElCpdhDCXaDL69txXvvFHW0jC97yN4gz86Byqk2JTKgYVYKprH83zHaXqe03OtKT24RFFq74q/sNh4dN/cSB3oXX+XNLmvVpGUG+PuaZppscjAWPpwZ9lxLYErBoE1O3jMb254ieLLztEGoDCsEWNiMwvb2fchk/y5UTyIH0LDlDz5rHdhsgeW6x03P1lMOA9YJLh/krpfzIoSLzPjszCE9fLGfnVEE34+OuY2rPWd6l"
+    "firma":  "SLMeYAloffsRZ/oltP9JgFPu4UJRGl+/A5Uuw21mwQOiIifjsPOHzeaY/QNsjg49tmUVlH5khtmUrbZGkfhKqUpkv38wD/I3rJqMPQPsSP4C/OWl4n+fEUN1vPnWVpbAE2taWa5hvc3V9OC/8WDYdHarvKMmT8HHpKR0PrvAHWed7XdNVc7JQOwh4pjdQ1Jt1eko/CsaiT4UDJ96bmbu1OUJtcOl0eP631rBS1twbgYS2J1we4ZMmqIz0YD8OMvRnA8T9v45F10tRDLJ7aLQKUzGn/hfPv6iplx5WzeoOQFzPyjZXG5YFRJRYOJTjmiQhv87JPBBNQXlr67SaZi1YxzA9YwdPWAw8y8v3p/PgHaJO5T0OPbqw61G5FxpX0u3Oq5X0VXO/h+5h95vpgbFDZW6aYd7KHuYwzYTcNxgY0lFNrIj4zMxmoP98ibqTpXq88JpbxTC/XC2KdVen5Vtx5dtUv1Re0wjLEo0HB2yJtsrQkt9wKkDKS4HwSGVqmYW"
 }
