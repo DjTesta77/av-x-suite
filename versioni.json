@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.29",
+                         "data":  "2026-12-28",
+                         "nuovo":  [
+                                       "Nuovo modulo «Blu-ray e DVD»: porta un film da un disco, da una cartella (VIDEO_TS o BDMV) o da un file ISO a un file MKV, senza ricodifica. Video, audio, sottotitoli e capitoli restano quelli del disco.",
+                                       "Il film lo trova da solo (il titolo più lungo); sui dischi delle serie sceglie gli episodi. Tu scegli lingue, nome e cartella, e alla fine puoi mandarlo alla Transcodifica.",
+                                       "I dischi protetti contro la copia vengono riconosciuti e non si estraggono: SXS non toglie le protezioni."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.29/AVX-Suite-Windows-4.29.zip",
+                                                           "sha256":  "63d14e0e47e11894c0984342a7fdae77df529d4cde5f273594fc2e40ad968cdc",
+                                                           "byte":  11712179
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.29/AVX-Suite-macOS-4.29.zip",
+                                                         "sha256":  "5e3419a79b39b48163ed746972b9fc62df1bab774d8e0ea78ad268a04ecbaccc",
+                                                         "byte":  13845245
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.28",
                          "data":  "2026-12-28",
                          "nuovo":  [
