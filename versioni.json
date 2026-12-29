@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.77",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Un film difettoso o incompleto adesso si vede ovunque: etichetta rossa sulla locandina («INCOMPLETO», «DA RIPARARE», «NON SI APRE»), nella scheda, su ogni copia, sugli episodi, in Duplicati e nelle code, con il motivo scritto accanto.",
+                                       "Nella scheda di un film con più copie leggi subito qual è quella buona, da quando ogni file è sul disco e qual è la più recente.",
+                                       "«Non riusciti»: se di un film incompleto hai già una copia intera, SXS te lo dice e quale. «Vedi le copie» apre la scheda del film.",
+                                       "«Elimina» c’è sempre, anche quando del film hai una copia sola: nella scheda e in ogni riga di «Non riusciti». Prima chiede conferma, e il file va nel Cestino.",
+                                       "Libreria: nuovo filtro «Difettosi o incompleti». Il difetto compare anche negli elenchi esportati."
+                                   ],
+                         "corretto":  [
+                                          "«Play» con più copie e «Film a caso» evitano i file incompleti o che non si aprono.",
+                                          "Un film rinominato non perde più la sua voce in «Non riusciti»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.77/AVX-Suite-Windows-4.77.zip",
+                                                           "sha256":  "7b12fd33de927c4801e07bbebc49a6699c958e3c6c0a33834acc3c492ca9040d",
+                                                           "byte":  12285002
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.77/AVX-Suite-macOS-4.77.zip",
+                                                         "sha256":  "45956b75d51d23a98fc28bb951a26ccf16f604412892e72848ae9fe8ffd1ae97",
+                                                         "byte":  14418068
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.76",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5740,5 +5768,5 @@
                                       ]
                      }
                  ],
-    "firma":  "pCdG4DhRde4zO6C/sLJJ4BKu4waMLUdyF2XnAXXzTx0DROIBgx8WdQoxgA+dTcqQsct3VrvIiwsnml7BIVYDpu9HUi4KOxvBswVstW4YuWNwFk5GigLXszxMDX8cmaH0+xDgES1kplDyfYQxqdtE9d9QijcD+/ztUV1B98B49W3z8HNbyckXZJghpSDMi79Oq1kYDTdQY37MrrpO7iEOU1HXvOYviXtLsO+YfXa3Vv2ll80A0CWzB3rtAT+70pX61yytVkL2WwWYCQThzF9ZOJ5lruev8YD7NETTexclebouvpHklrJV4An1wFROLjBZDiJFbT9q2tGvXCfYyrSZZ4smrxC9jsAZzE51o5MUP0Jgjt4/X+UGT+6OiSXgEyQbNwAMUorNrndr5mL9+s3hJN/d0N7eMxE+btPmdnmw5is+oj3f1RljvvuUKzSfGrm/KYQVkazRrePTsgo76DreH51Tcmq5EWRimfOYZG7eJdjhv4zxqcWsyHusazX/vmgO"
+    "firma":  "aZ6rwUVtIfbQUgtOqzzOujWDjdU6XwramE9I6p5rEc16yTJdIIYCMPuWkL2CIiN652tg6vQqYs560BUj651I+d8O5edxOEtUwDHVGj0pmXWQpRpxRbiPwSWW+Vrisbg/RwkMpGYRTDgr78JLQzbfxBZ7jeZ3EE7yMExaoVsEb32LvLT1nBWCLmewQdEGEG658IsuLdkLYpHIjFxxXt/XMlmHGRSHH8Wl5tcv+c3j8337FuuyQQoBF7oYcDpAXSVfcs/ZmWGEqE0hd1ZzKdSptE3vei34dYjZn0GfcdcKxw+RsPSmHV2pohzx3xzkqWG+MnZm/oJFMHgcvZi1PADhatCyvpaCTYfZizb5iNVJgS6gWXQ3Z4ewFLNJcAfAZl9de5rDdRpfSFVOMp0MR1TkgdSeMZhiBEgzgFrYugnkWvHMvmFsdkuN8IV7M7TpDyIWTBjgLXkFS2HepHj/IqtPnnsUoZimmkoujS1v0N+EQZ0Bg7GoIhSv4FEtR8QDI30i"
 }
