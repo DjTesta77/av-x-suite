@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.67",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Lingue mancanti: quando SXS non è sicuro, la lingua più probabile è già scelta. Se è giusta basta premere «Scrivi nel file».",
+                                       "Lingue mancanti: «Info lingua originale» spiega che lingua si parla nel film e che cos\u0027è, con i collegamenti a Wikipedia e a TMDb.",
+                                       "Oltre quaranta lingue in più da scegliere a mano, fra cui xhosa e zulu."
+                                   ],
+                         "corretto":  [
+                                          "Lingue mancanti: su alcuni file MPG la ricerca si fermava con un errore."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.67/AVX-Suite-Windows-4.67.zip",
+                                                           "sha256":  "9e655fbf712b26eacd4fe8a4db25d2cb91dffcfb7f74ba1de99053198556308e",
+                                                           "byte":  12209099
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.67/AVX-Suite-macOS-4.67.zip",
+                                                         "sha256":  "a8f90d0381dd1975b9e22abb67057dc2f86071baf8de34e86f43df72b278427a",
+                                                         "byte":  14342165
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.66",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5496,5 +5521,5 @@
                                       ]
                      }
                  ],
-    "firma":  "dirf6UTousfVr+b2p9jifsMBEGSvUQ3L3aIQrvk2wKeDbEhsh7A095lV6hcgHXFZsMuUuPxWJM1v/E8ruCBnkjeacpOiR7Ng7jamiRk8IAs2ysUJyLM+QWnaIMx8jgsfdrDk3mcIR7AMl4+kTAXDVBHgnpUalUytbk1YfEhuxRKrvLdLzxqBqfAE/EhasUbDvDZTHAoW356yQMVlCv7BEC6op8bLaYR3Gwkh5sh05xEQHO48H3nccLxV0iUzqR5vQIZGrZwLigNiCMs3uTSxjJSSNUX1Ud52eLNGHCd82H5NbTdpYKJSA57HoT4y6HUoHz8UE8QpmXxqT8tr+IHVaoLztpJcxC+sN+0cujKCpxiN/cUzky+DrcJ4NVCToQYCjZYtmXcpKIARTCD1OMiQ7hzcbgwer8nP8OXgDi7VnQFFC1SAQQ/Gr7gckKbGmUYZw9/2J3s8MKyT8FnVdp77HfzW9M7H49VsPYi+EplUftAfM/8W6dCUNXl7G49l2m91"
+    "firma":  "JoaJGoq3txBFL+F9C7Eu5Tz2tkhfmcx1PtlmsJzvdAbZiGrU8+Ezv3JgJJ3CzVb6GBchL627wTo/KfrOHQZydBRXkJARlWfl44dfGpD+60y4BORDDjDsI7ADWBJmiXypTIwRy9zdL+QT+r2cEIMPDlXjuAHY6ajOBY6TcqWx/7vOg6JZipGgMYGo7ug6gO6maG3hetiyn/04anPgFF64CynAPTVp64aP5Htz4Vc+CqKeIeTAptR7ieim1d7H2uR+YK2x7y5zvI593887vLe6860EPMD02yguUaLTFdzf62hGsyVmjLrcwqZXxVxuytK/CiOg05AHo8AWIKHbLEkyDI0Em1iPzGRLHlQzYsdRZ/ApWz4Wq5VhYfXzTpiMgJRNg+AAmortNiaphy2SnfQcBnOvqsIyOEZyT1U/eYH5D2Z44B0qmnNSBg3y8u3TAwJpe93wUaW9n5RGkWjkvq76kA3y5AyAgqILYu5NnvGoym+2ol5f7zoAYfmC0O1Eebsl"
 }
