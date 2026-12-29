@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.64",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Sincronizzazione: quando le due copie di un film sono montate in modo diverso, SXS cerca ogni scena in tutto il donatore, anche se sta in un altro punto, e la mette al posto giusto. Dove una scena nel donatore non esiste resta l\u0027audio del target, e il rapporto dice in quali minuti: non ti viene più chiesto di controllare quei punti."
+                                   ],
+                         "corretto":  [
+                                          "Sincronizzazione: nei punti dove si sente solo un rumore che si ripete, o dove una delle due edizioni ha gli effetti sonori rifatti, l\u0027audio poteva finire spostato di mezzo secondo o di un paio di secondi. Adesso lì decidono le immagini."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.64/AVX-Suite-Windows-4.64.zip",
+                                                           "sha256":  "71b9383e44ddd6d010169362aa7d8a0fd862dbc01aaddf1c85708d801d34de3e",
+                                                           "byte":  12174620
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.64/AVX-Suite-macOS-4.64.zip",
+                                                         "sha256":  "e57237a954734012ba7886a7e76545e4afaa8579bea39053dcb840d13299dab5",
+                                                         "byte":  14307686
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.63",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5425,5 +5448,5 @@
                                       ]
                      }
                  ],
-    "firma":  "b2mGMtIOIPlMG6OseMSgOaUGkHHPewFSZ/3sUiRYCZrxh0233YjdWj2P0636SgWF+I18WtalEPYmR8bYwQ22TdZL6KP+ObENVbMnuRfAIGoo7G+QDm0q55m9cbPOWmNSpCfolmqwFFtzdI5pMagxi5lvAvEwcaM23z+uWZnQEzzufXf7n1ixkMNIjDheW9ROKEOWq/9R3MCn/y9DTUgj2sbb1zeMpR0/IqX9A8uhg2VFbF16lexUHA1V4gej4QDXZQ1Zw+D/Q6HerV83YitofCpLppZdjB87yBuNcAZaUjr9HyBP/TDIV7NEwXcuDDdVhTjNeU2h0wjD8tPqoNFmWRKZV5ifKhSYfIUgjQPpm5X8HrxYilv9aLYnrX5vkvWBY/pV9RP4bkttVOywXn1qfiLM6l8yrQqWH3N16i4pXvaRJ72bLMHfU3LjKJIoWNn0JmOyIoaL91JXr1DmQq3WtwGAZxxORl9dlKOX/Nd3BfeXIVn5ASnpjbEWQB9AJHE/"
+    "firma":  "uyDxln95nf2Yr1E6biYn354hVBX0vFXg6B0isz+bp0ZvVkS7/rc0xLLBAjcnzYE30+6J1D+my4ecYikB9zM2mByrO0GRMfH6D5WvS+TjgD/UKkokuTxyXTGBKuEY9rAd9jLzZmXUo5oEdC74L93DEwkuZf5TSWAMtbZuPNJRGk+jPo87VjtdVpvDNw/UYOY8u7dDgeSq44xoEIYO4QjXiIvDT5npm4kzooIFY9g5EJ9BYwiU0HkIF5aztVvUJERsy/bZqxkb3SbZ42r5VSwEiakhJlKPZmgIXQQGKuIw61wKwyubQ6mI3DbfyRPcMkC9tJ2K4jpClTdj911KZrqcy0IHKkyQq3pF8rgzSsWCTHgQOzGPCGsWNqryshH5R2Bi3DitJ/lBu3TX5rjMmgIKQ8c5y9gYrLLjuHQktvxFMgOyY7e41SoFdKR36goSHCPjQly8c9oFWAQOhVEXDq7hPIgy0QidyExIJLGUeHqD7pKVhc+ExOS5C/2cVbx9ZEgj"
 }
