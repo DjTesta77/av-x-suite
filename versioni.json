@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.70",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Associa: un film diviso per capitoli («Chapters 1-2-3» e «Chapters 4-5») si riconosce come diviso in due parti.",
+                                       "Associa: se una parte è già in Libreria, SXS lo capisce dalle durate, la propone con il suo numero e sistema tutte le parti con un clic."
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli segnati FORCED ma lunghi quanto quelli completi delle altre lingue: SXS li riconosce come completi e non dice più che mancano."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.70/AVX-Suite-Windows-4.70.zip",
+                                                           "sha256":  "b17313fbadfd1cf4440c4bf5a9540d27714ba49095cece074ca3db2cb71b82b7",
+                                                           "byte":  12232283
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.70/AVX-Suite-macOS-4.70.zip",
+                                                         "sha256":  "11c9a57b506ecd50b0224da31b6aecd2aba2c14b3ba707aeeedf56aad73444b9",
+                                                         "byte":  14365349
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.69",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5572,5 +5596,5 @@
                                       ]
                      }
                  ],
-    "firma":  "r9+YqpyL5gBbId0AvlqkqxGb3Rd0mA1YbVtEYH6rkL0B77Xr+f58vcqFQuGZK1rmBBkuhzSbELhwN/L+2hjh0jb6XXGwnuU982WjtDOR1ZaS908LnM8VybNc/2crpYc8uQlOQJGMtmvzYnJz18mGwoaZ9z9g0oTH15EHKf9HPel7DyHf+9PwayGtwY4Yt1BHBprWEXQarXtQc6PooxiL/HUWM4tDv7QtEfw094EeVQNt7KIkjEQ8mOJZ4l6/so/Nvoij8G7Q6LMuPT8cA54gta1X/wUkwtUHgKuoKNsq6cTcU0+hjUB8V0dBvWi1aQM4GsJiMm4NCWWANprE6d+Uqu4MDa03Rx0qv5n9TuSlQWyoWzjr5mL+weHUEZ5IQmcyQ5fs78j1ohEfkkbi0RgYCLzxD0WOl3N5J65NH7BCl64cqX6psrtko21EdmFP/e7amqKpkkZpNqJ7oRexuwL+jQ7giOGykpUJm0eWID5wtksFgPJ1XcORPp6DWipaGLac"
+    "firma":  "vYr4tCfjZGQ472tYETKck60ju3EGtWVS5HERVQAR9wAAGZF3LCapR+BzEPYIX+Y8ItyvWiy8ZZKuvgWfSLpBL5KO96D20CyqOtA5EQ60Fnflyv05mX9p9rv6xfmoDGluJkvnI7tXOvjJJJ4136eH8FqkxeY24rtqDJFVNTTbJRroll4/XOqHTgSe4+i6dW/Mp8Z4c+npwoCnxbBlBjWaf2AZYDy4E3cIdkNw7awq4IfD6nzpDoXfba9bZdAz7ge9cvwj40Zh2WKwGAi5SHo4c5mXZ8xjqf7mJpHAu9UyMfdpEocQiF/TU9dkV3HqtpshqjH2CBAeMaz6NwsDyu1h5p8dSsryHZfGKrJaItH/+JhI/AKjTj/3OJsSwScyCTZy6VaTjhrCKtBEfFAvDJT3l642KdUYi7581U0XIvzMP79JuPvVCYv3kOQcVxHYv2il4rrEMoNdJf1eO6hqkoB6LJYuHRvBD6xFfAL62k4c1hbF/hDye9CNJN7OD98Rqkyu"
 }
