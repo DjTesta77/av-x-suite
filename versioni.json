@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.74",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Riparazione e «Inizio e fine»: SXS si accorge quando le immagini finiscono molto prima dell’audio, lo dice con i minuti esatti e segna il film fra quelli troppo corti."
+                                   ],
+                         "corretto":  [
+                                          "«Non riusciti»: finito un lavoro avviato da lì, la finestra si chiude da sola e torni all’elenco, nel punto in cui eri.",
+                                          "Finestre dei lavori: se il rimedio è riparare, «Ripara» compare subito accanto al film.",
+                                          "«Inizio e fine dei film — mostra» e «Ascolto dell’audio — mostra» aprono sempre la loro finestra, anche con una ricerca o un filtro attivi.",
+                                          "Con una ricerca attiva, «mostra» non mette più da parte il lavoro in corso per rifarlo solo sui film trovati."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.74/AVX-Suite-Windows-4.74.zip",
+                                                           "sha256":  "8882b567bf24521f6d6be870a325b1d95435e8a8490d9d2437a916322b1ad027",
+                                                           "byte":  12257498
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.74/AVX-Suite-macOS-4.74.zip",
+                                                         "sha256":  "b6b1a0fd4d5bcea36f35cbce04cb57c25eaa84c1717a5be739ed2294165e8484",
+                                                         "byte":  14390564
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.73",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5668,5 +5694,5 @@
                                       ]
                      }
                  ],
-    "firma":  "PobEutr7crRZ76wfpIodbJ7MqSo4Eq2Ht+VPAEltlkoJ2DC/s2/qds//MHh1w0DTYSLR7lhb9TwwG011OOHFVBp/YSI2uTxS3cvmqlTLqznFqAsbHxyCObT4Nj+fojCE7iK0kfGFq9mIzmyiDg/BugARZRJM1y+j200npaZpvMzViqr3lJ2o7yokHF6guPi8TRrEMrl4Kspe39yh141/gwL7kmqq4soEcxc9zp2p/9Cp7BrzjB60OFmA9cdOeypsDTY6tfx/eif0OtCAZZBmboZZbSrUTxlzrMQ1zf++gfTe2E7IilOh73lAgoB60EkGnjaQGtr6OqaMzOCsNpHDflGj0A26IUniXqk/L4RNGb8TlSMXO/uGhs9k0axF4eEB7ENNS2yyoc/f0ZXSuV1M3Cg3YveCKExIMYMeU0Ff21yM3FDzmTlugHJJ06GQ3UCgHNNwjKLnLI4M0eVCqkehD/zkZ/lG4vijThUIsOV8N/xIyxNHLD05SUnE0tHaHcW4"
+    "firma":  "xH93Sm/bJf3GzzpAVykZ5g3gHt0bHRtO9VPhazEhj62bXp3AlrfK/Gg4L/YTA8k+k3oasdiuiF+bFwsXr9KyEMHroM2GbNkzWm+tiPfEznCbL6beoPwkMOtd4RCgvwTbyBw2tya1Jt8yFP/JjY9uxCIqvu6IDcpHjwMo/lGlkoiy69ppXiD3ShWcnTV7OcqMS4jugXY5yeRseEdW9ZrxKKyR9vMRQA3c8VpvSqAzzBjYQG4wDwlDgHUld/jiLdbJwd/K8RYgVLZ9QgMHqA1jsn3aUyrIanxP9cVOAgzJLRP6KomP3jHqLAEKAyxvM53nt7q9AtCds7mLCyeM990frxW6+bBMchwOU0cUCssal7slWClO9S1U5ZELsOagND6Ede6TALqY7qRRdvYn2DRxE4eqx4YF/4NOFNJJ9aqeXssZle9TOc6cd7tE5EvDomegoRHw50L4YS/V0G1e1tkh2OJxYdW1kd4MgYBvdwETyE+bFIt6Ofy8jp9rzQXHwU1X"
 }
