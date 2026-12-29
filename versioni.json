@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.51",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Raccolte: SXS trova da solo la cartella delle raccolte scelta in tinyMediaManager e ne usa locandine, sfondi e trame. Non serve aggiungerla fra le cartelle della Libreria."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.51/AVX-Suite-Windows-4.51.zip",
+                                                           "sha256":  "48bfd906e28c3a1f739085fa81dc21894c6a6c611be84b094c3d511a2e90ec31",
+                                                           "byte":  11936465
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.51/AVX-Suite-macOS-4.51.zip",
+                                                         "sha256":  "cdd89648987a1e83fff1ca51507295aa4c8eceac58a56eee4d03b981d691971e",
+                                                         "byte":  14069531
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.50",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5092,5 +5115,5 @@
                                       ]
                      }
                  ],
-    "firma":  "qyspT4CWPx/IvflMq+K4HdMyOFn3Qi9YiSSkdFEDNkiqT5o2y9J158KROQIc1Ru9z+QWGW/lhT17hNVt/i/ILyJBB0OhqOdSDpAJBViIkV2K1cZm7tZweclXygIj3hUrXxEiobyMDQKTzhvo7Qf/RTEEtHX5r2nsXIjRtjH+UO0sBAZ7T2sLbe7BIjOkkuoj45oiORZPsTP81C6gKiD+cbWzf3UrA4WzGHnnaebCdPkCcCHslmxeUqW6MgjbRTvEyOCrOR3I/QHASEpaQfhiWx38N1cGWFzepf168cgFBJGpYSfgF3nubIJYiJwwstBEbrkQ/tNTzzcEj5xaKtB68HSj3yQeOaKqTjohS2+ILJ8gl4obfM/Vyvz4zV080VtAp1yruBVMECeH/zo64A5fq/e34cAiPqmzbyB/NJfOcWhYXj8Y9nVR/V6hQp//n9Bw+z3AEptU1LH/TWCsYvi+T8mg+iaJ4smU09qETIrKiEctdTKDObBC+luymGzsfOF8"
+    "firma":  "j1sCcXk2HFQFF7OryHgzLYpumPorhQNJ5V3dgonzDpQVDkEYGSt+scGe5CN4TTp8QwQMq5Z2veX3cvP+oLUa1aWwzYAZQhudhaobZ14vrzm5WMunQ7dpYy2vu7V4DimrUkUFpPgkGZ3hYyiGN7xZ0d9rP0wdj3yUH/mxxuFJDSFRwv7l0OVLMStr+nE76INgXaewv7+1eVBgAqoMKDAiM2ZCOprdM8OhNQ4fYGEm0c6bmlJ+MCxQj5r5Vn7MX+gXYeL4pd0JYZdJtpUCFgz0mFcJPnqNAEkT7BbHCPDhvJp91UJWGQw74RnRfPFaT+KBXeLr2EI96VCRIgZuP+Bt9cbIHxPsBLsDv1WkG6k4PhnZK319TYbQ5MfdbEmKbFzUR18yYbJ0JJXLguACJDJVDQRStW7snrBMNTwhKHBLnKa723U6ztJoULnP2O+G2sDDmOLNSztqzbwa773eaxy1mHgWL7NdpE/k+cn7IzO8r+bre+LVFxnBGDXUf1lwn7JI"
 }
