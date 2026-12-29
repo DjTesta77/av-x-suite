@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.61",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Sincronizzazione di film vecchi con audio rovinato: quando i tempi presi dall’audio si spezzano in centinaia di tagli, SXS confronta il risultato con quello delle immagini e segue le immagini, se tengono a tempo le stesse scene.",
+                                       "«Film da riparare» riconosce i file che dichiarano di durare molto più del film che contengono, per esempio per una riga di sottotitoli che resta accesa fino alla fine. «Ripara» accorcia solo quella riga: tutto il resto non cambia.",
+                                       "«Film associati male»: quando esiste un altro film con lo stesso titolo che dura come il file, SXS propone quello, invece di elencare anche film che non c’entrano."
+                                   ],
+                         "corretto":  [
+                                          "Un film giusto finiva fra gli «associati male» solo perché il file dichiarava una durata sbagliata. Adesso si giudica con la durata vera.",
+                                          "Nel controllo completo di un file, una durata dichiarata sbagliata veniva scambiata per la fine del film che manca."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.61/AVX-Suite-Windows-4.61.zip",
+                                                           "sha256":  "0dc71d1821bc5924cd38cded7c0b9ba099d97a02d437ec51bdafa9239fa459b3",
+                                                           "byte":  12127373
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.61/AVX-Suite-macOS-4.61.zip",
+                                                         "sha256":  "708b6743b876f80044bf1191ab35d003e3e29b5223acbb859f29d0231c9d459f",
+                                                         "byte":  14260439
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.60",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5345,5 +5371,5 @@
                                       ]
                      }
                  ],
-    "firma":  "vnHitzjwWpBmziWkvr30tfAk17ApOFHRbQS2YXGiu6aPT5mYYWSd/aBgvaaMJnJJpycsZdCgmKsxIQkSbwg4//J0apcFTz8PrytXuy3TFpfYbq2Ah68TovxCqV3VObJC13NImTdWCLLHWNrlaqQ6ahKRT1NLLcGweE4iq9amhSzm7rDi5B2ns78FuW/+Igduc/I7jCtP6tO7svjUOliY6caqgOOi6oqNaAukmYq6wcq1GQwsamJn36QA5lXPXTLp/WRu2w6bqy14+FVC15WV91P1yy+qqQfIIX0QbKHd1F+u+FQuNEilm4w4oMvkchZqyEaZI3gip9I5UJgUg4gLFUO+ic7CU0mIpg29mUIhA7IulXHq01q0FMpJ+kZ04XT+G3mgPiYhI+iu1AdK0tylbx+5a3IRU5iHjEoMn2iFu7bX2ddkMX7ajZJLO4KI3hhRzJp0X0+he8/tP5ruwgLcko0TzIdkrrQbFav0C/YL/TUlnawZOSy/1l+2g2brPqWb"
+    "firma":  "RgAO98CbnJhaguUGglsN9sRtnEUKdZqkdWA5hasOo2sdX4JR4Br/x5pRK04CPt1MNN5a3VQte5J5ltOBatt5JTy/byeOKiLGXDv9VPFZITlU/PNYUoo92VCeXsFwxcrxDA5cf1o9URME1ugQN8k00jqO5rlf/MuiGCPdwAESJYXwFE93uQsbXtZOviC4Goli/jdFNBlox43cPh5Ud8XbzRkgwzQ3in54tVXO0euauZDpI064CUHQ+20fwpjdy3i6fc0Uyu3qBNidnX7iIfdCU6cRdD3u32qPWtA6AG09REdlmDKByyfX0xP805VHG8vh6geINw6CnpzUcr3r5cS5wLdqN2x+E85LV9D8eu0tW+rMSEfjCuW+vYdm/UNC+eLy9EwebhYYXd/d3ZQVz3M37TmaVkYPGadb4r+6gV2h5bYeCB5jYUffbwQIa3PBLFlj+PK0+6Xd8sqWEP5rF+GFQ6Z7SCR6EWiwYVPraB6lPfTaxScf6tPQqmH9+saNClYh"
 }
