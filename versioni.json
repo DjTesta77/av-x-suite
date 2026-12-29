@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.60",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Dischi più tranquilli durante «Inizio e fine dei film»: la testa e la coda di ogni film si caricano nella RAM in poche letture lunghe, a turno, invece di tanti pezzetti presi da tre film insieme. Le letture scendono a circa un terzo, i risultati sono identici.",
+                                       "«Riconosci le lingue mancanti»: se la risposta non è sicura SXS ascolta altri dodici punti del film prima di arrendersi, e usa meglio la lingua originale. Le tracce che erano rimaste a mano si riguardano una volta da sole.",
+                                       "Sottotitoli di poche parole (cartelli, forzati): la lingua la dice l\u0027AI del computer, o quella delle Impostazioni se quella manca.",
+                                       "In «Non riusciti», per i film senza punti di salto: pulsante «Prepara la ricodifica», che apre la Transcodifica con il film già scelto."
+                                   ],
+                         "corretto":  [
+                                          "Tracce di sottotitoli vuote, senza nemmeno una battuta: SXS chiedeva la lingua di un testo che non c\u0027è. Adesso le segna e non le chiede più.",
+                                          "Rumeno, ceco, greco, georgiano, basco, armeno, islandese e altre lingue: SXS le scriveva nel file, le rileggeva con una sigla diversa, credeva a un errore e rimetteva tutto com\u0027era.",
+                                          "Etichetta della lingua che non ci stava nel file quando quella vecchia era più corta.",
+                                          "Film non inglesi con audio vecchio e rumoroso: l\u0027inglese sentito senza convinzione non viene più scritto."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.60/AVX-Suite-Windows-4.60.zip",
+                                                           "sha256":  "6154a444490bdf4506c5bcfa23b43f3238b0e49bfddc83cddbeebedd27af6781",
+                                                           "byte":  12120077
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.60/AVX-Suite-macOS-4.60.zip",
+                                                         "sha256":  "7ab5dc7d215fca9e89daaa4fbc12feb74778a9f2c085129d3fc7c55d43d7ad19",
+                                                         "byte":  14253143
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.59",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5316,5 +5345,5 @@
                                       ]
                      }
                  ],
-    "firma":  "x5C1Qb5Y549w4+tdsco8T8vhrYOcn21ZC475P7Je2M/E3BoP4SLA8N7YIHsohLe3D5vjLQs8jJ7VIyl37s6E5etfhFrlsunDUhBhVi+3AkWoiUrYAXhBii9tzJpHH1UDS/UliLk87zd7uVtSPTBmaisxcOGeRBTjzLD81WBjRwFAb1wN6ZRfhjYOcaK9Yw5fMlj/bBuWWYuKyfyZOzwli9PI8HZ1XAi1TwTbd1mvkCZK3nAWk6YdikWLHOMrNAFa/kmwPmME3ni0+BTyYlazjQeFI/U4uPwizU1wt6LcFfHjvYGsqF9uv/nwMRRkM5fb//N/r4exABSPsDp7s2P9IjCYfQIXIYe7Ev/5k/dM4bwh+qgqOKuCu32alYYvtc6wUzzb5MKovtqgLECqDOtB2yE/h0Fhn7TEsJtpTEK8tF5kSDJ+kp3+P+v3fP19Qh3bYagYk3LjiRIi8U8fgV2N7ge48S09XNZE/3/TAUlG4mnw52awbTBPCl7f0E0R4LEl"
+    "firma":  "vnHitzjwWpBmziWkvr30tfAk17ApOFHRbQS2YXGiu6aPT5mYYWSd/aBgvaaMJnJJpycsZdCgmKsxIQkSbwg4//J0apcFTz8PrytXuy3TFpfYbq2Ah68TovxCqV3VObJC13NImTdWCLLHWNrlaqQ6ahKRT1NLLcGweE4iq9amhSzm7rDi5B2ns78FuW/+Igduc/I7jCtP6tO7svjUOliY6caqgOOi6oqNaAukmYq6wcq1GQwsamJn36QA5lXPXTLp/WRu2w6bqy14+FVC15WV91P1yy+qqQfIIX0QbKHd1F+u+FQuNEilm4w4oMvkchZqyEaZI3gip9I5UJgUg4gLFUO+ic7CU0mIpg29mUIhA7IulXHq01q0FMpJ+kZ04XT+G3mgPiYhI+iu1AdK0tylbx+5a3IRU5iHjEoMn2iFu7bX2ddkMX7ajZJLO4KI3hhRzJp0X0+he8/tP5ruwgLcko0TzIdkrrQbFav0C/YL/TUlnawZOSy/1l+2g2brPqWb"
 }
