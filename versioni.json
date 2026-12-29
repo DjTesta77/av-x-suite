@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.53",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Un film senza anno nel nome si associa da solo se su TMDb un film solo ha quel titolo e dura quanto il file."
+                                   ],
+                         "corretto":  [
+                                          "Ricerca su TMDb: i titoli con le lettere accentate di certi file, come «Céline e Julie vanno in barca», non davano nessun risultato. Se con gli accenti non si trova niente, SXS prova anche senza."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.53/AVX-Suite-Windows-4.53.zip",
+                                                           "sha256":  "b09da5634c438415464a6922d79df4d1f5e1071401c722d0828278a98329a783",
+                                                           "byte":  11957888
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.53/AVX-Suite-macOS-4.53.zip",
+                                                         "sha256":  "1109fb566983932252fe7c8afdd6d5dae6b4cf80780d40d17f8b3a2411ee3a84",
+                                                         "byte":  14090954
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.52",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5138,5 +5161,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ZrBu9i+m7mBwwII627E0dX0i6SV4kSoE51V6OY3Ok7vsagXSWvCgWY5TVfSxIL+pDxnVZp8KPo34EfPELRiHPr89j8krrdUgpngrU4B3aIkNhrd7YJ5WF4sxD5vW5VNpQCD5Zkfbg5cS50PS4EjgMl4p6Ui501DUOgHiNX1xY8Yh99X3nEKKnmEI5bX/pOO4a8q2031s6W+jyO8yjU7dumZub3FBlhjzKom4BRltwwvb6uJ9qey6NavD59AwqfYgazr2kkd8ZQJJaSi7nxu2Bf/KuZH7UY6nHIgCvHEQOBaTDml77hIImgBZ+zgNWEuhQGF5j7WJiR2H40hFC1gTYRJPMU2KvCVo/tz7Sq83Z5SDulo/yCDWN/5PAf1Db8fPZ6KCZrZ/PG6DfVFYxFYs2tkx5+Ez6s3VQ75lkPiLQvT4U9SiNR9fyEQZy1qHr8DVljN2eC/q0jcb5sLOqOtRYmo3+hq6wsdPEn1Vkk1wU+Y4OFg8Kf3oJ2nSqiOVE0IV"
+    "firma":  "KsJHVZ2f3701KRJqtFyVhMBSSvtQ0oquVCHV9D+2K+DfUVC5nS+s7+hFCPOr5JhfRJV2WB3O93nE+XlNj6V8IPS+sk1PcLfxNUcgTAX8CYrPC3CYtEvmG3paloqOdtTYmcs8Aob0jUjWNTF8lBv4Ot7hLLfQZLgcTzQIzG+Jf94Knod+Zhp67jvIarHPiICb0NUAMFJegVJshtaUtkm9Bs0cWNJUwKXg/4+UF/TbFSbHyaamCnHR7HSBmm/re1w7PKiinjpwqz72knm2Ei/uKAwhHBXGRp6pMgVYEHQHiuIbEfp7YjKUcK8qBnUARpcLnBhJgMIbC49gqW/0tTZ61JynkGIIr25+QhWTTN9obI05wBVIfr/T+akWbcesB1tueYAdqwwssaujUwORDmy+lr4y+FiQ9VG+HZkngat2/IlxGNo1zrk1AyHt1S8H5ForQE2YH1o0GwH5mtx5IPr+bycjLEZuaZreCql0w26Vm5HDk2hEFKl5oMLyUgCf7jXs"
 }
