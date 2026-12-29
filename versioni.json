@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.55",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "«Associa a TMDb» per i film cerca anche fra le serie TV: una miniserie in un file solo («IT», «Come quando fuori piove») si associa alla sua scheda e resta fra i film. Funziona anche con il codice TMDb o IMDb della serie.",
+                                       "Quando un film sembra associato male, SXS legge anche il titolo scritto dentro il file e cerca su TMDb le scritte dei titoli di testa. Se un titolo solo torna, per nome e per durata, corregge da solo.",
+                                       "Nella finestra «Associa» si vede quanto dura il tuo file e se dura come il titolo scelto."
+                                   ],
+                         "corretto":  [
+                                          "Dopo «Riconosci la lingua» la scheda del film si aggiorna sempre: restava su UND se il film era stato appena associato a un altro titolo.",
+                                          "Cercando un altro titolo, la scheda sbagliata di adesso non compare più in cima all’elenco con il 100%."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.55/AVX-Suite-Windows-4.55.zip",
+                                                           "sha256":  "b0df850b7f73440b7d5918f82260c5acef11ade1f16fa329e315a5624f9920f4",
+                                                           "byte":  12012191
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.55/AVX-Suite-macOS-4.55.zip",
+                                                         "sha256":  "52d99126028058f1c769b03b065668a376523ae9d12f9e19b446b45a7f9e84f5",
+                                                         "byte":  14145257
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.54",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5187,5 +5213,5 @@
                                       ]
                      }
                  ],
-    "firma":  "JN0JMdVXkTtplnC/q/Tcg/ejs3bePnQpHgIQF4rg4KQkXOJirf/sZb5yCedkOo4j3h9rnivzaT6VWqYkCdj/nZdPMqFN1Nz5nIMZZgwuoaIMXI4NOjv/oxDlRXi4/3FSIfIngVQpyq5oZRL4ph89iwwqan0NGpLJTsRx4oCF7IuWzPm12cUPbxVzGRYzwIksFFSZ6MgQ4vB+QXtdQ5LOfL7OxDgB94SJK73BLVOjKSzbkG9Aa4DljlJ5ulU5V/hSy6C1kQtUkoCjU4IoaX17y86TyHtXtwdsB4Ss0YRBoS0LtAI5IpPRWK5eACmOz7WY+xF/YzflDqftM7C3eKNe3ChRq2Tmh640p+N1iw8NYVZLMMFJe6E6X3YqLslyts+3yxtWqRZs9mKNXSfIuRpstkoHlq3q3E6dwgeGZ14IiysxsJNyPxRBS5eEcL9u2PptyggD6QIYcoKzy31WPbGOVW26TPk1yRpeTMIEpor7Fa/Dk25XcemKbhlGaROmxwyE"
+    "firma":  "QdlEjLv8jNSnnOsAuF+aRbADC2uiWjrToWK56oHhCFFuwenupPvVKUEToadj0pOVHp57hW8qttl+9GgUINPsr4eCFf01UgKVwC7Lg5oS4PnUYudR88scJ1992oVft81l+4L/LBs985Z4xnN4M+UzH/DH1D5Gn9P5xJqO6TLuQ9wpHrJDFybvTbE6jL7ghIZGMJZlWH811OmxZlNRZ+SjEzrKapCNQGlny8O2gw+fK3gZWXtZWSh7lV5ZzgTGVF1g2E8oFZZlYsf3vbM7OZTsPb6FuIUqGEjSO0pNHiZEyV4ZKxzoGotnkjI2CAE+g7bYXodvc8Iovbi9MSO1CPs6/CjVeFSfH+fmIJt9lrIdMCcS0RPB3gdjHRmpO+/tKUeJw10rY/3rtC9h1nd/2qc/Kwfus9gkZFomyr0J0hnuJjqFA73P+CQnIsrtilBPHkwn3ywRx92MjpY2lYYkzs+VWP1LQCWOYQYUEpO9q28XjaXp7PFMP5Y7kHJnadIhgv6L"
 }
