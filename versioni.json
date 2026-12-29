@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.56",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Nella finestra «Associa a TMDb» la durata del tuo file si legge bene, con ore, minuti e secondi: appariva come «1h 33.900000000000006m»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.56/AVX-Suite-Windows-4.56.zip",
+                                                           "sha256":  "73670851fe4c27c360563ee7385b9488d7293025a515276e9e74629ea862413e",
+                                                           "byte":  12012383
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.56/AVX-Suite-macOS-4.56.zip",
+                                                         "sha256":  "ef1cf0a30ac7a2a8753f8c2a60289b7c59ec44ab7b4d66cb1705ee04edb0c8ef",
+                                                         "byte":  14145449
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.55",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5213,5 +5236,5 @@
                                       ]
                      }
                  ],
-    "firma":  "QdlEjLv8jNSnnOsAuF+aRbADC2uiWjrToWK56oHhCFFuwenupPvVKUEToadj0pOVHp57hW8qttl+9GgUINPsr4eCFf01UgKVwC7Lg5oS4PnUYudR88scJ1992oVft81l+4L/LBs985Z4xnN4M+UzH/DH1D5Gn9P5xJqO6TLuQ9wpHrJDFybvTbE6jL7ghIZGMJZlWH811OmxZlNRZ+SjEzrKapCNQGlny8O2gw+fK3gZWXtZWSh7lV5ZzgTGVF1g2E8oFZZlYsf3vbM7OZTsPb6FuIUqGEjSO0pNHiZEyV4ZKxzoGotnkjI2CAE+g7bYXodvc8Iovbi9MSO1CPs6/CjVeFSfH+fmIJt9lrIdMCcS0RPB3gdjHRmpO+/tKUeJw10rY/3rtC9h1nd/2qc/Kwfus9gkZFomyr0J0hnuJjqFA73P+CQnIsrtilBPHkwn3ywRx92MjpY2lYYkzs+VWP1LQCWOYQYUEpO9q28XjaXp7PFMP5Y7kHJnadIhgv6L"
+    "firma":  "ZC335I1FGdLeT++SHJQSbd3GmPcIfGsI0xRhKIv5rmmQM4DDMl1dTrkVWdEZKN94UKkwxfeELhNHNpSYi5Rgl9J2yKfspIx4SMwYHXaPx9kAmzOFjbK00N30LQvGfCX8pWGFxFwNOVVU5e1xomdNDRBzUBOnRN9U2xJEqabcB+suDfYl3YJrW177qbXlzVkKoEdhHcb22RFNJXSejebirh3flrZvbfp5ollWu36xO1Eog6blIktGbtYVSMk/fcPoWY1vs860kyQ5CrjTo2SGUcAI3uXvASsfALq93PEM8djOScgb5hQLnVhZ9hjgONH7OAY6+qIxfAKob8XCt4oQVKsrnvnPeFxGodgKIi4s6fFVwnaFhABsvb1COlF3NagdWDMlCiLDmqg5jrsOERmL0Ekp+BzSueg/NSVewOD+3TD/SkgxMMYZRrWs0PJOdgYvCRR1jLHTBp/qn23OM1opqFR8tFXfahhOUgylPwlu9VJp7ztNEcdCtJZmGJQ+lLOy"
 }
