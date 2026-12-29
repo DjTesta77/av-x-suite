@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.68",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Lingue mancanti: «Scegli le lingue» apre una finestra con le sole tracce che aspettano te, anche mentre SXS lavora. La più probabile è già scelta e si possono accettare tutte insieme.",
+                                       "Finestre dei lavori: in alto, divise per tipo, le voci che aspettano te; quelle già a posto stanno sotto, in un elenco che si apre e si chiude.",
+                                       "«Non riusciti»: prima quello che chiede una tua scelta, poi quello che si risolve con un clic, poi quello a cui pensa SXS. Ogni elenco si apre e si chiude con un clic."
+                                   ],
+                         "corretto":  [
+                                          "Lingue mancanti: i sottotitoli che contengono solo la firma di chi ha fatto il file non vengono più chiesti.",
+                                          "Lingue mancanti: in un film in più lingue SXS poteva scrivere la lingua originale anche senza averla mai sentita.",
+                                          "Lingue mancanti: alcuni file già a posto tornavano a ogni giro."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.68/AVX-Suite-Windows-4.68.zip",
+                                                           "sha256":  "e903f279405e6a7a62f9ab2de2b914a40bef6e46c2933dc38ec83d83f5434927",
+                                                           "byte":  12221627
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.68/AVX-Suite-macOS-4.68.zip",
+                                                         "sha256":  "d6a0a91eed78039d5c6121711490eda50041ac5001c4ef439f355514bad378b9",
+                                                         "byte":  14354693
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.67",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5521,5 +5548,5 @@
                                       ]
                      }
                  ],
-    "firma":  "JoaJGoq3txBFL+F9C7Eu5Tz2tkhfmcx1PtlmsJzvdAbZiGrU8+Ezv3JgJJ3CzVb6GBchL627wTo/KfrOHQZydBRXkJARlWfl44dfGpD+60y4BORDDjDsI7ADWBJmiXypTIwRy9zdL+QT+r2cEIMPDlXjuAHY6ajOBY6TcqWx/7vOg6JZipGgMYGo7ug6gO6maG3hetiyn/04anPgFF64CynAPTVp64aP5Htz4Vc+CqKeIeTAptR7ieim1d7H2uR+YK2x7y5zvI593887vLe6860EPMD02yguUaLTFdzf62hGsyVmjLrcwqZXxVxuytK/CiOg05AHo8AWIKHbLEkyDI0Em1iPzGRLHlQzYsdRZ/ApWz4Wq5VhYfXzTpiMgJRNg+AAmortNiaphy2SnfQcBnOvqsIyOEZyT1U/eYH5D2Z44B0qmnNSBg3y8u3TAwJpe93wUaW9n5RGkWjkvq76kA3y5AyAgqILYu5NnvGoym+2ol5f7zoAYfmC0O1Eebsl"
+    "firma":  "Mw1E3453QPSmXeqy6odTneYGlq4yfZa4QllXmSRNA7k3mJjzvuCx4zWA6W7tLz2hg3NMeUeLxI/ubpT7lkooJYIS5KfSC7uVs4eOwGmO54PgvvlYuhPeXQkDIc7tAKymt2UNOTBqA+MJPdW4J7Pav0/3AV0saJy19XVZnT+MKubIitXG0bBPpNdcvkVH7ND4RR1UZ6gZBvZC4Xuiru2ygWsSAWme1ajLLiJ/hinCOGOuPboHl8zTfw3u2+FkZZM/t4tYRNdtRjdM9WXB70ctr4qAEq56m1i+oy5/gOod3HJtUKb6hp8+xfsKJ6gDEorllATsYFJAJQrQHDO67uIdPDkIdqWAIJCunFTu7Wg1m5upb2RC+N29dGGYr5PSTRn0014ofNcR+8tiD6l6OjUzvrqfAD1p0i94ne9XZpx4Z2ROABNvCgnExPtsOgXk2uVZKYKtCRrDVs3zigLyCg8kM1+e6e0iUw7DetcnOy/NTENpuaXBmuUwFD5T+11r5mD6"
 }
