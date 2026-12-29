@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.52",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Libreria, «Strumenti»: «Metti in ordine le immagini dei film». A ogni film restano locandina, sfondo e logo. Prima mostra che cosa farà; poi rinomina gli sfondi in «-fanart» e mette nel Cestino i doppioni e le immagini che non servono."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.52/AVX-Suite-Windows-4.52.zip",
+                                                           "sha256":  "f8355a2f014531f2758c81d60d61bc98d1910710d3542d38511936cd032140d7",
+                                                           "byte":  11956352
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.52/AVX-Suite-macOS-4.52.zip",
+                                                         "sha256":  "2bbd83b3eb8a67b3bf0bf3d6f637d541479fec305cff8d5e71d5b08516f13059",
+                                                         "byte":  14089413
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.51",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5115,5 +5138,5 @@
                                       ]
                      }
                  ],
-    "firma":  "j1sCcXk2HFQFF7OryHgzLYpumPorhQNJ5V3dgonzDpQVDkEYGSt+scGe5CN4TTp8QwQMq5Z2veX3cvP+oLUa1aWwzYAZQhudhaobZ14vrzm5WMunQ7dpYy2vu7V4DimrUkUFpPgkGZ3hYyiGN7xZ0d9rP0wdj3yUH/mxxuFJDSFRwv7l0OVLMStr+nE76INgXaewv7+1eVBgAqoMKDAiM2ZCOprdM8OhNQ4fYGEm0c6bmlJ+MCxQj5r5Vn7MX+gXYeL4pd0JYZdJtpUCFgz0mFcJPnqNAEkT7BbHCPDhvJp91UJWGQw74RnRfPFaT+KBXeLr2EI96VCRIgZuP+Bt9cbIHxPsBLsDv1WkG6k4PhnZK319TYbQ5MfdbEmKbFzUR18yYbJ0JJXLguACJDJVDQRStW7snrBMNTwhKHBLnKa723U6ztJoULnP2O+G2sDDmOLNSztqzbwa773eaxy1mHgWL7NdpE/k+cn7IzO8r+bre+LVFxnBGDXUf1lwn7JI"
+    "firma":  "ZrBu9i+m7mBwwII627E0dX0i6SV4kSoE51V6OY3Ok7vsagXSWvCgWY5TVfSxIL+pDxnVZp8KPo34EfPELRiHPr89j8krrdUgpngrU4B3aIkNhrd7YJ5WF4sxD5vW5VNpQCD5Zkfbg5cS50PS4EjgMl4p6Ui501DUOgHiNX1xY8Yh99X3nEKKnmEI5bX/pOO4a8q2031s6W+jyO8yjU7dumZub3FBlhjzKom4BRltwwvb6uJ9qey6NavD59AwqfYgazr2kkd8ZQJJaSi7nxu2Bf/KuZH7UY6nHIgCvHEQOBaTDml77hIImgBZ+zgNWEuhQGF5j7WJiR2H40hFC1gTYRJPMU2KvCVo/tz7Sq83Z5SDulo/yCDWN/5PAf1Db8fPZ6KCZrZ/PG6DfVFYxFYs2tkx5+Ez6s3VQ75lkPiLQvT4U9SiNR9fyEQZy1qHr8DVljN2eC/q0jcb5sLOqOtRYmo3+hq6wsdPEn1Vkk1wU+Y4OFg8Kf3oJ2nSqiOVE0IV"
 }
