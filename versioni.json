@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.75",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Riparazione: quando l’audio continua dopo l’ultima immagine, «Ripara» toglie la parte in più senza ricodificare e la durata torna giusta."
+                                   ],
+                         "corretto":  [
+                                          "Film che finiscono nel nero o sui titoli di coda: SXS non dice più che manca la fine e non chiede un’altra copia."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.75/AVX-Suite-Windows-4.75.zip",
+                                                           "sha256":  "c1eee8358f755731276016a6d9be753f3c36ed40b22791eabc5a1a1bf26dcbcd",
+                                                           "byte":  12262010
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.75/AVX-Suite-macOS-4.75.zip",
+                                                         "sha256":  "236c8b3f12ae67005786344a4506f45668d493664143a7b7790e8b5d969be80a",
+                                                         "byte":  14395076
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.74",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5694,5 +5717,5 @@
                                       ]
                      }
                  ],
-    "firma":  "xH93Sm/bJf3GzzpAVykZ5g3gHt0bHRtO9VPhazEhj62bXp3AlrfK/Gg4L/YTA8k+k3oasdiuiF+bFwsXr9KyEMHroM2GbNkzWm+tiPfEznCbL6beoPwkMOtd4RCgvwTbyBw2tya1Jt8yFP/JjY9uxCIqvu6IDcpHjwMo/lGlkoiy69ppXiD3ShWcnTV7OcqMS4jugXY5yeRseEdW9ZrxKKyR9vMRQA3c8VpvSqAzzBjYQG4wDwlDgHUld/jiLdbJwd/K8RYgVLZ9QgMHqA1jsn3aUyrIanxP9cVOAgzJLRP6KomP3jHqLAEKAyxvM53nt7q9AtCds7mLCyeM990frxW6+bBMchwOU0cUCssal7slWClO9S1U5ZELsOagND6Ede6TALqY7qRRdvYn2DRxE4eqx4YF/4NOFNJJ9aqeXssZle9TOc6cd7tE5EvDomegoRHw50L4YS/V0G1e1tkh2OJxYdW1kd4MgYBvdwETyE+bFIt6Ofy8jp9rzQXHwU1X"
+    "firma":  "Q9MKJZmACNLE8fFFnJ/+Qok2IfO0zNjePye0kYw5RAdiERxo1vkYQ7+dsv7gADvpLuUW1t/U+oxj0LbmQcV670awR1h60uKW4cNnU7q3E1xTcMdp9nXkaLHH9HRPBViFXzSL/Y2L1O2bXY51eFnVF/S3iRRnA59FFHCzXrgs4G1yY6YUjY8jkYHtse69MWD1cpulZBMpUT8nH+aGdbhXZcSTMKhtR7nKutbUhoFqPwUNwBS84x2lV4qeARBeJuIPdqjYsP8D92xWwlxV1teZ98DNjca2uU5EGtdqGqYh28b/YuDBpN1tRl7qPFXsdRU5okkFsaJiCfM8yg6W7FAwkE6wA/yAX9Q7KL7eFZ3Hv8cVuXnLWAO6WIfSoigJmfDPOfJwnO5BUxkyHGSzAzaY1qBA5zXQGqui8v2ft1Z0WZQ0rqKqFa1BXuDXiqwpn2Qy5nlYkXj/FwOJWvsqey84qwsukXM8uQ/XlGjvGWG8tQRpU416z8OF/w84Oi+4Z4TD"
 }
