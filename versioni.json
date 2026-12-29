@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.76",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Libreria: il voto di IMDb è sulla locandina di film e serie, in basso a destra. Passandoci sopra si legge quante persone hanno votato."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.76/AVX-Suite-Windows-4.76.zip",
+                                                           "sha256":  "3616f8153846b69fde11184ffb6baf0747c39c4a31dc984cec29aeee0c33d676",
+                                                           "byte":  12264122
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.76/AVX-Suite-macOS-4.76.zip",
+                                                         "sha256":  "ed3e4eac1af7091b9819963a01fd33b2962f74c9d9b248bbf6b908026b689d98",
+                                                         "byte":  14397188
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.75",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5717,5 +5740,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Q9MKJZmACNLE8fFFnJ/+Qok2IfO0zNjePye0kYw5RAdiERxo1vkYQ7+dsv7gADvpLuUW1t/U+oxj0LbmQcV670awR1h60uKW4cNnU7q3E1xTcMdp9nXkaLHH9HRPBViFXzSL/Y2L1O2bXY51eFnVF/S3iRRnA59FFHCzXrgs4G1yY6YUjY8jkYHtse69MWD1cpulZBMpUT8nH+aGdbhXZcSTMKhtR7nKutbUhoFqPwUNwBS84x2lV4qeARBeJuIPdqjYsP8D92xWwlxV1teZ98DNjca2uU5EGtdqGqYh28b/YuDBpN1tRl7qPFXsdRU5okkFsaJiCfM8yg6W7FAwkE6wA/yAX9Q7KL7eFZ3Hv8cVuXnLWAO6WIfSoigJmfDPOfJwnO5BUxkyHGSzAzaY1qBA5zXQGqui8v2ft1Z0WZQ0rqKqFa1BXuDXiqwpn2Qy5nlYkXj/FwOJWvsqey84qwsukXM8uQ/XlGjvGWG8tQRpU416z8OF/w84Oi+4Z4TD"
+    "firma":  "pCdG4DhRde4zO6C/sLJJ4BKu4waMLUdyF2XnAXXzTx0DROIBgx8WdQoxgA+dTcqQsct3VrvIiwsnml7BIVYDpu9HUi4KOxvBswVstW4YuWNwFk5GigLXszxMDX8cmaH0+xDgES1kplDyfYQxqdtE9d9QijcD+/ztUV1B98B49W3z8HNbyckXZJghpSDMi79Oq1kYDTdQY37MrrpO7iEOU1HXvOYviXtLsO+YfXa3Vv2ll80A0CWzB3rtAT+70pX61yytVkL2WwWYCQThzF9ZOJ5lruev8YD7NETTexclebouvpHklrJV4An1wFROLjBZDiJFbT9q2tGvXCfYyrSZZ4smrxC9jsAZzE51o5MUP0Jgjt4/X+UGT+6OiSXgEyQbNwAMUorNrndr5mL9+s3hJN/d0N7eMxE+btPmdnmw5is+oj3f1RljvvuUKzSfGrm/KYQVkazRrePTsgo76DreH51Tcmq5EWRimfOYZG7eJdjhv4zxqcWsyHusazX/vmgO"
 }
