@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.54",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "«Ripara» recupera i film AVI con la testa del file rovinata, quelli che nessun lettore apre anche se il film dentro c’è ancora: SXS ritrova i pezzi di video e audio e li rimette insieme in un MKV, a tempo. Dove qualcosa è andato perso davvero resta ferma l’ultima immagine e c’è silenzio.",
+                                       "«Ripara» corregge anche i film che dichiarano di durare zero secondi.",
+                                       "In «Non riusciti», per «Inizio e fine dei film», c’è sempre «Riprova». Se il guaio è del file, la voce passa da sola in «Film da riparare»."
+                                   ],
+                         "corretto":  [
+                                          "Un corto di due minuti o un film con la durata scritta male non viene più chiamato «rovinato». Quelli segnati così si riguardano da soli.",
+                                          "Un file che nessun lettore apre si può spostare nel Cestino: prima SXS rispondeva «si apre» perché ne leggeva solo l’inizio."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.54/AVX-Suite-Windows-4.54.zip",
+                                                           "sha256":  "b233541d267b08e491a522b4c8adab9e3e3dd66336791af2fa0201aa16a661bf",
+                                                           "byte":  11992544
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.54/AVX-Suite-macOS-4.54.zip",
+                                                         "sha256":  "34c1bc6d9800ba8e69d9f031c71a766e08177d1fc96139495379643a62f0162f",
+                                                         "byte":  14125610
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.53",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5161,5 +5187,5 @@
                                       ]
                      }
                  ],
-    "firma":  "KsJHVZ2f3701KRJqtFyVhMBSSvtQ0oquVCHV9D+2K+DfUVC5nS+s7+hFCPOr5JhfRJV2WB3O93nE+XlNj6V8IPS+sk1PcLfxNUcgTAX8CYrPC3CYtEvmG3paloqOdtTYmcs8Aob0jUjWNTF8lBv4Ot7hLLfQZLgcTzQIzG+Jf94Knod+Zhp67jvIarHPiICb0NUAMFJegVJshtaUtkm9Bs0cWNJUwKXg/4+UF/TbFSbHyaamCnHR7HSBmm/re1w7PKiinjpwqz72knm2Ei/uKAwhHBXGRp6pMgVYEHQHiuIbEfp7YjKUcK8qBnUARpcLnBhJgMIbC49gqW/0tTZ61JynkGIIr25+QhWTTN9obI05wBVIfr/T+akWbcesB1tueYAdqwwssaujUwORDmy+lr4y+FiQ9VG+HZkngat2/IlxGNo1zrk1AyHt1S8H5ForQE2YH1o0GwH5mtx5IPr+bycjLEZuaZreCql0w26Vm5HDk2hEFKl5oMLyUgCf7jXs"
+    "firma":  "JN0JMdVXkTtplnC/q/Tcg/ejs3bePnQpHgIQF4rg4KQkXOJirf/sZb5yCedkOo4j3h9rnivzaT6VWqYkCdj/nZdPMqFN1Nz5nIMZZgwuoaIMXI4NOjv/oxDlRXi4/3FSIfIngVQpyq5oZRL4ph89iwwqan0NGpLJTsRx4oCF7IuWzPm12cUPbxVzGRYzwIksFFSZ6MgQ4vB+QXtdQ5LOfL7OxDgB94SJK73BLVOjKSzbkG9Aa4DljlJ5ulU5V/hSy6C1kQtUkoCjU4IoaX17y86TyHtXtwdsB4Ss0YRBoS0LtAI5IpPRWK5eACmOz7WY+xF/YzflDqftM7C3eKNe3ChRq2Tmh640p+N1iw8NYVZLMMFJe6E6X3YqLslyts+3yxtWqRZs9mKNXSfIuRpstkoHlq3q3E6dwgeGZ14IiysxsJNyPxRBS5eEcL9u2PptyggD6QIYcoKzy31WPbGOVW26TPk1yRpeTMIEpor7Fa/Dk25XcemKbhlGaROmxwyE"
 }
