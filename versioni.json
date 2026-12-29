@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.63",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Film senza punti di salto: «Ripara» prova a rimetterli senza ricodificare, perché spesso i fotogrammi giusti ci sono e manca solo il segno. Se il film ne ha davvero uno solo, lo dice e il file non cambia.",
+                                       "I film già riparati si ricontrollano una volta: quelli rimasti senza punti di salto tornano in «Film da riparare»."
+                                   ],
+                         "corretto":  [
+                                          "Riparazione: un film più corto dell’originale non può più prenderne il posto. SXS confronta i fotogrammi dei due file prima di sostituire.",
+                                          "Riparazione degli AVI senza indice: il file nuovo poteva fermarsi al primo pezzo rovinato e perdeva i punti da cui saltare avanti e indietro.",
+                                          "Riparazione della durata sbagliata: se l’audio continuava molto oltre la fine del film, la durata restava sbagliata."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.63/AVX-Suite-Windows-4.63.zip",
+                                                           "sha256":  "b0419a40327fc3a221b88cf17419e78da2d82610735a2fd64882492f6ea8cbc5",
+                                                           "byte":  12164828
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.63/AVX-Suite-macOS-4.63.zip",
+                                                         "sha256":  "c4e2684f743b8d7a8a30b4a119447d5b97c42892321eb1dd00aed045f59cf27f",
+                                                         "byte":  14297894
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.62",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5400,5 +5426,5 @@
                                       ]
                      }
                  ],
-    "firma":  "st64NDhU8Pp4Ubv6xX/ZyapCzoGeFmDbygzNK7OewZg9N/r3lhYK0UrEQ5JNK2VSa3x44C49Z5ZwtyxxA91d5xSBYwJJUlV7QIJtf20UfBZ07PQvug4nvgjcNHC2OEmfRBuaYMdyPc5ffOdKyuZmQUyJepmvDS4SoCXZs/WLT9Vs1ZVHqIpJQLoj2ISDrxA0+fj3H9mkd7ZlC5wGXKAFQY2zH5t4wbJrkiX0BKdYNp6IO7umPBf28ehXerHKJD4IpEiHUN7MqgLLcuKTRQkVUnQZDZI7+4Sb/Gf6/vq1WVXibPfenbv3W38pMmXiCpTJ16CvYQL69qD+HRix4A06YiUs8BrQoNIymLa9XK7cExxj0e67arDeVFDic/ihokfhobqmw+FaTe8oJLK3J+IdRiiZZLg+a9edWCkTZ7MHZvwd0yyKpro9twjenq8+EufY3bupQgBNVLrbmDeUhRUDN+46BixMU5Dsa4gyXqQeNQ/y5QwhUHLf5k+dLL8svxiJ"
+    "firma":  "movR4RZLs6tj2AxErW77T+9FPcXrTWVOOdShjtdqTerNg9BV2FpctqK+EXzo2yTyg5mf/6Q0SPF8vzIHMuXBR3+MiKR3Wa4FQhecGHdzVfYskNdKW7s3SDpqye/xbPXCCZJa0D/R/bLWU+0V7dIXkHV02HhoT5InuDMguUOz4YzTBGBfg4Ioz+89mnrZCO+GG4l4yjgaCSxeWZBNtliCFvNjDXLAVOQzOb3gyrV8exl2iP1sdW7zNX4h0ZOfCDYK/eJl3kkTMIiGV64dTJYC4MJ/pflTQSnmB4vdeV06h8AY/DoZO8opJfYzMOGvBymIwkq1oraLctsrptITpCnHHnraNR77tax84i17XI0FszRZUAuCUU6wRhuNGDm1q+2bnFUas71XTfmjkxllFz6d8u1Qzfr7gCkyrbnCu5I1KX3x3TOOUafd66ZbYqqGXFN2giCHWiLPM5V0x0QnL6TvXXMjmXaiy8kkmLhfggX71jg1nT8MKM5ZDhNhl/v8+LGa"
 }
