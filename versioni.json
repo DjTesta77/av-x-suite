@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.69",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Finestre dei lavori: accanto a un film non riuscito c\u0027è «Apri cartella», con il file già selezionato.",
+                                       "Riparazione: se il posto della copia riparata è occupato da un altro file, «Sposta quel file nel Cestino e ripara» fa tutto con un clic."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.69/AVX-Suite-Windows-4.69.zip",
+                                                           "sha256":  "61f7efebee44b7c23dffeb00dc6dbe0ced032057aca93d7bd839ea8ad78e5124",
+                                                           "byte":  12225035
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.69/AVX-Suite-macOS-4.69.zip",
+                                                         "sha256":  "6ce5c9f298293041ca4db82c33ef9e04416d60ad4ec6596acca8d0e686b299ce",
+                                                         "byte":  14358101
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.68",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5548,5 +5572,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Mw1E3453QPSmXeqy6odTneYGlq4yfZa4QllXmSRNA7k3mJjzvuCx4zWA6W7tLz2hg3NMeUeLxI/ubpT7lkooJYIS5KfSC7uVs4eOwGmO54PgvvlYuhPeXQkDIc7tAKymt2UNOTBqA+MJPdW4J7Pav0/3AV0saJy19XVZnT+MKubIitXG0bBPpNdcvkVH7ND4RR1UZ6gZBvZC4Xuiru2ygWsSAWme1ajLLiJ/hinCOGOuPboHl8zTfw3u2+FkZZM/t4tYRNdtRjdM9WXB70ctr4qAEq56m1i+oy5/gOod3HJtUKb6hp8+xfsKJ6gDEorllATsYFJAJQrQHDO67uIdPDkIdqWAIJCunFTu7Wg1m5upb2RC+N29dGGYr5PSTRn0014ofNcR+8tiD6l6OjUzvrqfAD1p0i94ne9XZpx4Z2ROABNvCgnExPtsOgXk2uVZKYKtCRrDVs3zigLyCg8kM1+e6e0iUw7DetcnOy/NTENpuaXBmuUwFD5T+11r5mD6"
+    "firma":  "r9+YqpyL5gBbId0AvlqkqxGb3Rd0mA1YbVtEYH6rkL0B77Xr+f58vcqFQuGZK1rmBBkuhzSbELhwN/L+2hjh0jb6XXGwnuU982WjtDOR1ZaS908LnM8VybNc/2crpYc8uQlOQJGMtmvzYnJz18mGwoaZ9z9g0oTH15EHKf9HPel7DyHf+9PwayGtwY4Yt1BHBprWEXQarXtQc6PooxiL/HUWM4tDv7QtEfw094EeVQNt7KIkjEQ8mOJZ4l6/so/Nvoij8G7Q6LMuPT8cA54gta1X/wUkwtUHgKuoKNsq6cTcU0+hjUB8V0dBvWi1aQM4GsJiMm4NCWWANprE6d+Uqu4MDa03Rx0qv5n9TuSlQWyoWzjr5mL+weHUEZ5IQmcyQ5fs78j1ohEfkkbi0RgYCLzxD0WOl3N5J65NH7BCl64cqX6psrtko21EdmFP/e7amqKpkkZpNqJ7oRexuwL+jQ7giOGykpUJm0eWID5wtksFgPJ1XcORPp6DWipaGLac"
 }
