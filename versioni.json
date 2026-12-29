@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.59",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "«La pagina non risponde» cliccando su Libreria: succedeva quando la ricerca o il filtro lasciati aperti trovavano meno titoli di prima, per esempio dopo aver corretto la scheda del film cercato. La Libreria ora si apre sempre.",
+                                          "Se la ricerca lasciata aperta non trova più niente, la Libreria si apre sull\u0027elenco intero.",
+                                          "Riaprendo la Libreria si torna davvero al punto in cui eri, anche molto in basso, e alla fine del riordino l\u0027elenco non salta più verso l\u0027inizio.",
+                                          "Un errore che poteva fermare il riordino appena avviato, mentre l\u0027archivio era ancora in lettura."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.59/AVX-Suite-Windows-4.59.zip",
+                                                           "sha256":  "e4de9330395f37df57727238b4ee4871b854c9ea41f1b5b22daceaf643342baf",
+                                                           "byte":  12104045
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.59/AVX-Suite-macOS-4.59.zip",
+                                                         "sha256":  "f34ef07b8817f3d775cbe45bbb4530970b9323c8fc77b406456f282bbe84f9e7",
+                                                         "byte":  14237111
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.58",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5290,5 +5316,5 @@
                                       ]
                      }
                  ],
-    "firma":  "V5rc/2ZLrerc9z/rkOe2bzGaRUIDpIHhh4Se4UO3zEG5Tg5LMmY7vgK7XWXqYknJ6KMqcm6ELGRRNJQ98qsgDlE59c2Ac2vJq5r3EqBycTKKYLIReOUA4tMwXtFslTDhxRZ7mWg9/FIWYt+ullrknaK/R8bRjbdshoTDhOH8m4tTDKd7W/95YnOCiO3XC53lfjpA9N3HzlgLnbfWNnJNvhLMzMDSyHVFybDnCav9/PcSPMToqlsZeXVuOU30Y5Kbw7STudITzbJ4NxegZCNBEc4jgHFMszBJciLv8jxNYF0e5jMZ2I3m+p4OCHs5DoKBK8C7vVFhV4xe98HCmP7OPy9fUwr0E2OHm2Id3i1hQ0IcpEgDnjc2XCoxmmJ3twAXncodD0VFoTWZDzqeVwWxpLcFJSMeqofKOlfwDXaZbXaV30D8y6o+nh7rQ5K88YB/gQqegZ5N3UAYUJFFDTD53bNyYoUF21k4zap7lmt/dNYrJXMPFgF0Na3co6gnXp8m"
+    "firma":  "x5C1Qb5Y549w4+tdsco8T8vhrYOcn21ZC475P7Je2M/E3BoP4SLA8N7YIHsohLe3D5vjLQs8jJ7VIyl37s6E5etfhFrlsunDUhBhVi+3AkWoiUrYAXhBii9tzJpHH1UDS/UliLk87zd7uVtSPTBmaisxcOGeRBTjzLD81WBjRwFAb1wN6ZRfhjYOcaK9Yw5fMlj/bBuWWYuKyfyZOzwli9PI8HZ1XAi1TwTbd1mvkCZK3nAWk6YdikWLHOMrNAFa/kmwPmME3ni0+BTyYlazjQeFI/U4uPwizU1wt6LcFfHjvYGsqF9uv/nwMRRkM5fb//N/r4exABSPsDp7s2P9IjCYfQIXIYe7Ev/5k/dM4bwh+qgqOKuCu32alYYvtc6wUzzb5MKovtqgLECqDOtB2yE/h0Fhn7TEsJtpTEK8tF5kSDJ+kp3+P+v3fP19Qh3bYagYk3LjiRIi8U8fgV2N7ge48S09XNZE/3/TAUlG4mnw52awbTBPCl7f0E0R4LEl"
 }
