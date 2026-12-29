@@ -2,6 +2,29 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.66",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Con il browser protetto di ESET (la cornice verde attorno alla finestra) SXS poteva credere chiusa la finestra ancora aperta e spegnersi: compariva «Failed to fetch», anche premendo «Aggiorna ora»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.66/AVX-Suite-Windows-4.66.zip",
+                                                           "sha256":  "d79745200e3ab10fd7c4a26f29df351b0eb6818545499d340ec8399db393e0f3",
+                                                           "byte":  12200780
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.66/AVX-Suite-macOS-4.66.zip",
+                                                         "sha256":  "031cc349e2a472402c2f63fae937331f7dc96c79bff567ea67b6ff6ea9b5b0b6",
+                                                         "byte":  14333846
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.65",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5474,5 +5497,5 @@
                                       ]
                      }
                  ],
-    "firma":  "tHLR7dn6umXCWR+3kuZ85Ifd/CnhhtZfWlFjlGOONEuXSTpO8QU+71GK05qD2pyW3uWEpdKdI2dOYmburcFCz68XhweiUStALjtwwihIAJkm9v+Z60e4NaILxRIVuYAcQQp5UsZqXqqi+CFhwgWgYvFp6E1sLocdNUZkKyQewlhV0o/Rb0LDbv0IJMYrjtFi2v/6abGUrriTAY0kyGNL6iLo+SM/JikbEC9jvp7Wv5eT+S4AgbmHZP3IRHbg89IUlPXug1BJMOXZa15LtO0FtJJOaJKrrY/OppENO9mYYc2pGUhglTha6Xgw8d06spfZ2esmMxtcDepI/9f16sRz0TkItrJ+SekYl9HSS8X/9wieM89VbQ+j+6NRe7o2NNQIgVk6zmCnEhfiUoyInZ/rEk+Y7Zd02MpRbZQDplzVogUm17VUYumgOAoSNKQ3Rb/f8hNn8g8R+2VFWZqbgyN+I/lFDx0SQFHvpYx5PbquBEBAsFF5Z1/A7pmevT9Jll2q"
+    "firma":  "kG7mLT689y5Bj2w/z0MuSw4xlqt9ZoV+FQnu63+TYc6zarZl7FDRiDKq9VsgFVTN1rYjhKINoZ9y86GO8GYhHCdixRIRwlQR5hokJA+Rkphpsthn57CEi1XNq++lZGdmy4nPOqEWYosIIUKK7+XH9hONNZ0VRujOeRB+DKKuDg201D8kAGJ0d4Ufakcwn2pBRimA++pxrt7b+Gp8ObhSa3IaoyLriZMVvwC9tB33eXgVzO4MQAhxz/8Da6jLbgtOVE6lN7LE6IDYdP6ukks0oSghmwT685rUK1OxVPZbGbFMt5yw4detWhcPsegpM0AxzGlZIFSstyONXPIwPdKknK8JqFMohHH/PtrRFgXBmfwhyw6ZYqJ5E82lqyPuxsGyaHJJF3K2SsvvMGsg0QYlgCuQx9KdQq+Oe7+YLWB0UY3Q8BN5E70ihuTO+YcJCPaX89yd/mDZU3PLpWKiVuz19m11rZI7cSGmrKqJIzvQNpcQSrdd72/Ppk5XSNGAQAUY"
 }
