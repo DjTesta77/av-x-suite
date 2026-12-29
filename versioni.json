@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.57",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "SXS riconosce da solo che film è. Legge i nomi nei titoli di testa e di coda, li cerca su TMDb e trova il film in cui quelle persone hanno lavorato insieme. Se non basta, fa guardare alcune immagini del film all\u0027AI delle Impostazioni (Gemini, OpenAI, Claude o Groq) oppure a quella del computer.",
+                                       "La risposta di un\u0027AI da sola non cambia mai niente: SXS rimette a posto il film soltanto se tornano anche la durata, il regista e quello che ha letto sullo schermo. Altrimenti ti propone il titolo, con il motivo.",
+                                       "I film già segnalati come associati male, e quelli rimasti incerti, si ricontrollano una volta con le regole nuove al prossimo riordino, oppure subito da Strumenti, «Cerca i film associati male».",
+                                       "Pulsante «Riconoscilo» accanto ai film associati male, in «Non riusciti», e pulsante «Riconosci dalle immagini» nella finestra «Associa a TMDb».",
+                                       "Il riordino prova a riconoscere allo stesso modo anche i film rimasti senza scheda."
+                                   ],
+                         "corretto":  [
+                                          "Se TMDb scrive una durata troppo corta (25 minuti per un film di 94), associando il film la scheda tiene la durata vera del file."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.57/AVX-Suite-Windows-4.57.zip",
+                                                           "sha256":  "d5d42cba7a9f72890012a211eae2f48e8eed2fd981d242e206956009e7f76f2b",
+                                                           "byte":  12066398
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.57/AVX-Suite-macOS-4.57.zip",
+                                                         "sha256":  "2280f48c1700825e3fe0d147dbfce2451ddf762ec7f5bc037d5362987a0462ad",
+                                                         "byte":  14199464
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.56",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5236,5 +5263,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ZC335I1FGdLeT++SHJQSbd3GmPcIfGsI0xRhKIv5rmmQM4DDMl1dTrkVWdEZKN94UKkwxfeELhNHNpSYi5Rgl9J2yKfspIx4SMwYHXaPx9kAmzOFjbK00N30LQvGfCX8pWGFxFwNOVVU5e1xomdNDRBzUBOnRN9U2xJEqabcB+suDfYl3YJrW177qbXlzVkKoEdhHcb22RFNJXSejebirh3flrZvbfp5ollWu36xO1Eog6blIktGbtYVSMk/fcPoWY1vs860kyQ5CrjTo2SGUcAI3uXvASsfALq93PEM8djOScgb5hQLnVhZ9hjgONH7OAY6+qIxfAKob8XCt4oQVKsrnvnPeFxGodgKIi4s6fFVwnaFhABsvb1COlF3NagdWDMlCiLDmqg5jrsOERmL0Ekp+BzSueg/NSVewOD+3TD/SkgxMMYZRrWs0PJOdgYvCRR1jLHTBp/qn23OM1opqFR8tFXfahhOUgylPwlu9VJp7ztNEcdCtJZmGJQ+lLOy"
+    "firma":  "sU1WYGV6/OYKl/bndO0Ees9JRRQCp4sEGgNBg5BIQFbN7uSZV8wf7T0iwNLD2blk6j8lY/1F+Q4/Zba5YDFDTAjQDKf2S9lp3mbA+c+9OJTLmzrqfZ5kwWkblG5Yp0hIfAwuZhxYtYX8ksaQgml260thpaL+PvGEEbIQS27ZLCMSb29VGzzs7IhxV5ROZBYnkgcuihJyhGvwpt+mOXarJwklxSoYDikOgxHKLeo9yiJ8ncptDSGXEMsRgWLelMiN7avpkpnoVALl7LwG+A8jXzHH3iKnkMiQsZER5q+kWl7VHFz+s9zPob1qSJtP8InnwLp7h7uYex4Il9yrcIBHMqEXI3CjzYowXolJmJPAjVyLLckE2/MB/H6nDG0qaz30WBsbbLQJlaaAqYAmOy0ntIKVzJI0rxoFOt/D/TdjIy5qfSRZtDcqLxiIk0r66Efiths1US1CZBvsOPYVLV4N79BN7gsWhH1rGCUkbqYcP1U4oMWHibtJf0fw6G86NySa"
 }
