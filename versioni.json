@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.73",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Lingua dell’audio: le lingue del film si chiedono anche a Wikidata, che conosce pure quelle rare («Ixcanul»: kaqchikel, lingua maya).",
+                                       "Più di 70 lingue in più da scegliere: maya, nahuatl, cherokee, hakka, siciliano, romaní, lingua dei segni…"
+                                   ],
+                         "corretto":  [
+                                          "Il riconoscimento della lingua dalla scheda del film ora è lo stesso di «Lingue da scegliere»: stessa proposta, Play e informazioni.",
+                                          "Percentuali sparse fra tante lingue: SXS dice che non riconosce la lingua e non ne propone una a caso."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.73/AVX-Suite-Windows-4.73.zip",
+                                                           "sha256":  "0fce4c9c57d0524b51e227407653013d7afaf1ea69ef81c38e716124dc14176e",
+                                                           "byte":  12249755
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.73/AVX-Suite-macOS-4.73.zip",
+                                                         "sha256":  "59a04c6348caab518954aa4c65b674295546b893413cdb77a0a111cac4753084",
+                                                         "byte":  14382821
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.72",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5643,5 +5668,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Ph3riP58deYbJr5fHFpEOW9jpbfZsq69uIXxAEDteSSKQlNKuMQ1Of6G1tOJanS+Va6cQfXMp6FUrt3SxvZ2CoYG/F854fcRrSvS72oFvAasfNncQLIQVidHUAjxHemIGOZtawI8kM78N8wpFN8hZofa1JJWGmYjf2udzFJC2ToU9KAvsCzuTb7kqJJgAninvogUL5yTzJ3iHP9bmVeVVapS7ZVSpx4lF+OJxLHMr3MMk97WlVIMxPAzwidYPy5/9DWOpSD0EEEYXSezUuHEOIji4pGC+jlAAgw6ku8F8XEl7Zyf6cJmd+FYwBMol27TrUfVePO4VOan/eDC6ltxc+0XJgxea8ltetChsh1VxhFcl06g9JMpXcoE3pvk+oqvKO8xTl7fWqEYPsidrz0rDjgHZDrnFnxTAabbRSmBcJlJXqd14WBttXTbAZvTFWeO3O5fPbI6VtNrEYtmHqExsdf62VXpdsYBNnIXPHAcu8LLxE1K80cTFtlgg4ApwLHJ"
+    "firma":  "PobEutr7crRZ76wfpIodbJ7MqSo4Eq2Ht+VPAEltlkoJ2DC/s2/qds//MHh1w0DTYSLR7lhb9TwwG011OOHFVBp/YSI2uTxS3cvmqlTLqznFqAsbHxyCObT4Nj+fojCE7iK0kfGFq9mIzmyiDg/BugARZRJM1y+j200npaZpvMzViqr3lJ2o7yokHF6guPi8TRrEMrl4Kspe39yh141/gwL7kmqq4soEcxc9zp2p/9Cp7BrzjB60OFmA9cdOeypsDTY6tfx/eif0OtCAZZBmboZZbSrUTxlzrMQ1zf++gfTe2E7IilOh73lAgoB60EkGnjaQGtr6OqaMzOCsNpHDflGj0A26IUniXqk/L4RNGb8TlSMXO/uGhs9k0axF4eEB7ENNS2yyoc/f0ZXSuV1M3Cg3YveCKExIMYMeU0Ff21yM3FDzmTlugHJJ06GQ3UCgHNNwjKLnLI4M0eVCqkehD/zkZ/lG4vijThUIsOV8N/xIyxNHLD05SUnE0tHaHcW4"
 }
