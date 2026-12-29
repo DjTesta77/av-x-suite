@@ -2,6 +2,32 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.65",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Segnalazioni: quando qualcosa va storto, «Failed to fetch» compreso, compare subito un avviso con «Segnala un problema». Chiede che cosa stavi facendo e prepara sulla Scrivania il file da mandare, con i registri e le ultime operazioni della finestra.",
+                                       "Se SXS si chiude da solo, la finestra lo dice chiaramente e spiega che cosa fare. Alla riapertura propone la segnalazione già pronta; se non si riapre, la segnalazione si può salvare direttamente dalla finestra.",
+                                       "Accanto agli errori di analisi, creazione del file e transcodifica, e nella finestra «Non riusciti», c\u0027è il pulsante «Segnala»."
+                                   ],
+                         "corretto":  [
+                                          "Una singola richiesta andata storta non può più chiudere SXS: viene annotata e il lavoro prosegue.",
+                                          "Se SXS si era chiuso da solo e lo riaprivi senza chiudere la finestra vecchia, quella nuova poteva smettere di rispondere dopo pochi secondi."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.65/AVX-Suite-Windows-4.65.zip",
+                                                           "sha256":  "e32f891de72adc0b8d5b5a64673c4a9321fd307802bfd2d55911b49a6b3fbc1a",
+                                                           "byte":  12199532
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.65/AVX-Suite-macOS-4.65.zip",
+                                                         "sha256":  "ef848868dc656e5f87e05224d5e62c5ebefb6e005e1508f7fd0607e962071007",
+                                                         "byte":  14332598
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.64",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5448,5 +5474,5 @@
                                       ]
                      }
                  ],
-    "firma":  "uyDxln95nf2Yr1E6biYn354hVBX0vFXg6B0isz+bp0ZvVkS7/rc0xLLBAjcnzYE30+6J1D+my4ecYikB9zM2mByrO0GRMfH6D5WvS+TjgD/UKkokuTxyXTGBKuEY9rAd9jLzZmXUo5oEdC74L93DEwkuZf5TSWAMtbZuPNJRGk+jPo87VjtdVpvDNw/UYOY8u7dDgeSq44xoEIYO4QjXiIvDT5npm4kzooIFY9g5EJ9BYwiU0HkIF5aztVvUJERsy/bZqxkb3SbZ42r5VSwEiakhJlKPZmgIXQQGKuIw61wKwyubQ6mI3DbfyRPcMkC9tJ2K4jpClTdj911KZrqcy0IHKkyQq3pF8rgzSsWCTHgQOzGPCGsWNqryshH5R2Bi3DitJ/lBu3TX5rjMmgIKQ8c5y9gYrLLjuHQktvxFMgOyY7e41SoFdKR36goSHCPjQly8c9oFWAQOhVEXDq7hPIgy0QidyExIJLGUeHqD7pKVhc+ExOS5C/2cVbx9ZEgj"
+    "firma":  "tHLR7dn6umXCWR+3kuZ85Ifd/CnhhtZfWlFjlGOONEuXSTpO8QU+71GK05qD2pyW3uWEpdKdI2dOYmburcFCz68XhweiUStALjtwwihIAJkm9v+Z60e4NaILxRIVuYAcQQp5UsZqXqqi+CFhwgWgYvFp6E1sLocdNUZkKyQewlhV0o/Rb0LDbv0IJMYrjtFi2v/6abGUrriTAY0kyGNL6iLo+SM/JikbEC9jvp7Wv5eT+S4AgbmHZP3IRHbg89IUlPXug1BJMOXZa15LtO0FtJJOaJKrrY/OppENO9mYYc2pGUhglTha6Xgw8d06spfZ2esmMxtcDepI/9f16sRz0TkItrJ+SekYl9HSS8X/9wieM89VbQ+j+6NRe7o2NNQIgVk6zmCnEhfiUoyInZ/rEk+Y7Zd02MpRbZQDplzVogUm17VUYumgOAoSNKQ3Rb/f8hNn8g8R+2VFWZqbgyN+I/lFDx0SQFHvpYx5PbquBEBAsFF5Z1/A7pmevT9Jll2q"
 }
