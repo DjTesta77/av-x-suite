@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.58",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Film che non sono né su TMDb né su IMDb: pulsante «Non è su TMDb: crea la scheda» nella finestra «Associa a TMDb», e «Non è su TMDb» accanto ai film associati male. Si apre la scheda e SXS la compila da solo: guarda il film, legge titoli e sottotitoli, cerca sul web con l\u0027AI delle Impostazioni (Gemini o OpenAI) o, se non c\u0027è, usa l\u0027AI del computer, e prepara locandina e sfondo. Tu controlli, correggi e salvi.",
+                                       "Quello che scrivi tu non viene toccato: SXS riempie solo le voci vuote. Se la scheda l\u0027avevi già scritta, resta com\u0027è.",
+                                       "Dopo il salvataggio SXS toglie i dati del film sbagliato, rinomina il file senza codice e non lo cerca né lo segnala più, anche se in seguito cambia nome.",
+                                       "«Film associati male» guarda anche il nome che ogni file aveva all\u0027arrivo, scritto nella scheda da tinyMediaManager: trova i film finiti sotto un omonimo di un altro anno. La prima volta legge tutte le schede, poi solo quelle cambiate."
+                                   ],
+                         "corretto":  [
+                                          "Se in «Modifica scheda» toglievi il codice TMDb, il file non si rinominava e nel nome restava il codice del film sbagliato. Adesso si rinomina con titolo e anno.",
+                                          "Cambiando attori e regista a mano, nella scheda restavano nascosti foto e codici delle persone del film sbagliato."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.58/AVX-Suite-Windows-4.58.zip",
+                                                           "sha256":  "7998efa4b004ddeda85bcbccf1d62ce1e0c5cc5e223fd48ccd968f7af61e0e1c",
+                                                           "byte":  12101198
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.58/AVX-Suite-macOS-4.58.zip",
+                                                         "sha256":  "16755e23fe4ceee4fd533a5832e713469114023a966e31136f50d544050ec559",
+                                                         "byte":  14234264
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.57",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5263,5 +5290,5 @@
                                       ]
                      }
                  ],
-    "firma":  "sU1WYGV6/OYKl/bndO0Ees9JRRQCp4sEGgNBg5BIQFbN7uSZV8wf7T0iwNLD2blk6j8lY/1F+Q4/Zba5YDFDTAjQDKf2S9lp3mbA+c+9OJTLmzrqfZ5kwWkblG5Yp0hIfAwuZhxYtYX8ksaQgml260thpaL+PvGEEbIQS27ZLCMSb29VGzzs7IhxV5ROZBYnkgcuihJyhGvwpt+mOXarJwklxSoYDikOgxHKLeo9yiJ8ncptDSGXEMsRgWLelMiN7avpkpnoVALl7LwG+A8jXzHH3iKnkMiQsZER5q+kWl7VHFz+s9zPob1qSJtP8InnwLp7h7uYex4Il9yrcIBHMqEXI3CjzYowXolJmJPAjVyLLckE2/MB/H6nDG0qaz30WBsbbLQJlaaAqYAmOy0ntIKVzJI0rxoFOt/D/TdjIy5qfSRZtDcqLxiIk0r66Efiths1US1CZBvsOPYVLV4N79BN7gsWhH1rGCUkbqYcP1U4oMWHibtJf0fw6G86NySa"
+    "firma":  "V5rc/2ZLrerc9z/rkOe2bzGaRUIDpIHhh4Se4UO3zEG5Tg5LMmY7vgK7XWXqYknJ6KMqcm6ELGRRNJQ98qsgDlE59c2Ac2vJq5r3EqBycTKKYLIReOUA4tMwXtFslTDhxRZ7mWg9/FIWYt+ullrknaK/R8bRjbdshoTDhOH8m4tTDKd7W/95YnOCiO3XC53lfjpA9N3HzlgLnbfWNnJNvhLMzMDSyHVFybDnCav9/PcSPMToqlsZeXVuOU30Y5Kbw7STudITzbJ4NxegZCNBEc4jgHFMszBJciLv8jxNYF0e5jMZ2I3m+p4OCHs5DoKBK8C7vVFhV4xe98HCmP7OPy9fUwr0E2OHm2Id3i1hQ0IcpEgDnjc2XCoxmmJ3twAXncodD0VFoTWZDzqeVwWxpLcFJSMeqofKOlfwDXaZbXaV30D8y6o+nh7rQ5K88YB/gQqegZ5N3UAYUJFFDTD53bNyYoUF21k4zap7lmt/dNYrJXMPFgF0Na3co6gnXp8m"
 }
