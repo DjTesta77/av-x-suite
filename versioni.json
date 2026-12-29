@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.62",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Strumenti della Libreria riordinati: in testa «Consigliati adesso», con quello che c’è da sistemare e un clic per arrivarci; poi i lavori che SXS fa da solo, numerati nell’ordine in cui li fa, con le etichette «da sistemare», «in corso» e «fatto»; poi quelli che partono solo a mano.",
+                                       "«Non riusciti»: ogni elenco dice che cosa fare e ha il suo pulsante per tutte le voci insieme («Ripara tutti», «Riconoscili tutti», «Riprova tutte», «Prepara la ricodifica», «Riprova adesso»). Anche i film troppo corti e i titoli da scrivere a mano hanno il loro pulsante.",
+                                       "Film riparati: etichetta «RIPARATO» o «RIPARATO IN PARTE» sulla locandina e nella scheda, con le note: com’era il file, che cosa è stato fatto, che cosa manca ancora.",
+                                       "Scheda dei film che non sono su TMDb: se lo sfondo era quello del film sbagliato, SXS mette un’immagine presa dal film (con un clic si torna a quella di prima), e la compilazione parte da sola anche quando mancano solo generi o regista.",
+                                       "Film troppo corti: se il nome che il file aveva all’arrivo dice che è una parte (DVD1, CD2…), SXS lo scrive."
+                                   ],
+                         "corretto":  [
+                                          "«Da elaborare» diceva «Non ci sono altre copie» di film che in Libreria c’erano: guardava solo i film con più copie e solo i nomi scritti «Titolo (anno)». Ora confronta con tutta la Libreria, anche i nomi con i punti e senza parentesi.",
+                                          "Duplicati: un file rinominato o associato meglio tiene tutto quello che SXS aveva già letto e analizzato. Prima veniva riletto e rianalizzato da capo, insieme alle altre copie dello stesso film.",
+                                          "Il pulsante «Prepara la ricodifica» dei film senza punti di salto non si vedeva.",
+                                          "Scheda senza TMDb: «Compila con SXS» non diceva niente quando tutte le voci erano già scritte."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.62/AVX-Suite-Windows-4.62.zip",
+                                                           "sha256":  "6965c2fd01149d24e77d6efd40a355eb3166c55fed8078a832f37c7b784b32f9",
+                                                           "byte":  12155900
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.62/AVX-Suite-macOS-4.62.zip",
+                                                         "sha256":  "790a8985c0a3e280dc97eddd47c3b5bb050f96b6b025edd9f335bef30912d02e",
+                                                         "byte":  14288966
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.61",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5371,5 +5401,5 @@
                                       ]
                      }
                  ],
-    "firma":  "RgAO98CbnJhaguUGglsN9sRtnEUKdZqkdWA5hasOo2sdX4JR4Br/x5pRK04CPt1MNN5a3VQte5J5ltOBatt5JTy/byeOKiLGXDv9VPFZITlU/PNYUoo92VCeXsFwxcrxDA5cf1o9URME1ugQN8k00jqO5rlf/MuiGCPdwAESJYXwFE93uQsbXtZOviC4Goli/jdFNBlox43cPh5Ud8XbzRkgwzQ3in54tVXO0euauZDpI064CUHQ+20fwpjdy3i6fc0Uyu3qBNidnX7iIfdCU6cRdD3u32qPWtA6AG09REdlmDKByyfX0xP805VHG8vh6geINw6CnpzUcr3r5cS5wLdqN2x+E85LV9D8eu0tW+rMSEfjCuW+vYdm/UNC+eLy9EwebhYYXd/d3ZQVz3M37TmaVkYPGadb4r+6gV2h5bYeCB5jYUffbwQIa3PBLFlj+PK0+6Xd8sqWEP5rF+GFQ6Z7SCR6EWiwYVPraB6lPfTaxScf6tPQqmH9+saNClYh"
+    "firma":  "qOE5H21Hm/cuuYK9113Kuq9g8g3McI7dHbvqb6I0IT/QS+rPuCvXO+APt9hS3mUZT5u6qVz1E72S6/V2sk+RJa/wWItPtNRsUL8UntA616gvLCJUzxWdKaztoZVjGiuz0wqcTWH0MLn1dn7Vnv30qp1ZP44yAui9ZX+GlpsekyBbwE7cEWhUcz7Lnn6u6RGHRZt/v2dajV/MPR51sMBAwXYAJRR12HkRQ9gYKkHbYlXzDcDidVfXUIc03hK4PZACrrN2sGIi6+yafDqsGcO6zOzq0uTpollRM+AgEUUD1kKJhXaH9zB6f9lTe2QuT+Y6S3iJ/0dxxT9Dphi+glMr1ucLZ/GKiK4npIl+doUYANxd2y7qBa9x45wxDAGpXDlYxO/D7dYBwV1kwWXnzOTpnEykp20YgW2QCyOCHjTTkW/EgKzvtAduYLV0ScFpia95zIXR5SJ2hjTzxlFH9BWBUFCesyB7cuXyhL9nVDO9X9VU66MV0MF27oE3DG6hbVAc"
 }
