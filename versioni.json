@@ -2,6 +2,30 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.71",
+                         "data":  "2026-12-29",
+                         "nuovo":  [
+                                       "Scheda di un film o di una serie: «‹ Film» resta sempre in alto, anche scorrendo.",
+                                       "Libreria: «✕ Filtri», a sinistra della ricerca, toglie in una volta ricerca, filtro, genere, età, regista, attore e raccolta."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.71/AVX-Suite-Windows-4.71.zip",
+                                                           "sha256":  "a4bf507ca1dfcd7061c571cbea3822af94b41be396160a8b57d9442d5a8b867f",
+                                                           "byte":  12234731
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.71/AVX-Suite-macOS-4.71.zip",
+                                                         "sha256":  "8beaba25647bd21aa3ec5ff0bda072b3059ca1bd374baf620e758bc46c053aab",
+                                                         "byte":  14367797
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.70",
                          "data":  "2026-12-29",
                          "nuovo":  [
@@ -5596,5 +5620,5 @@
                                       ]
                      }
                  ],
-    "firma":  "vYr4tCfjZGQ472tYETKck60ju3EGtWVS5HERVQAR9wAAGZF3LCapR+BzEPYIX+Y8ItyvWiy8ZZKuvgWfSLpBL5KO96D20CyqOtA5EQ60Fnflyv05mX9p9rv6xfmoDGluJkvnI7tXOvjJJJ4136eH8FqkxeY24rtqDJFVNTTbJRroll4/XOqHTgSe4+i6dW/Mp8Z4c+npwoCnxbBlBjWaf2AZYDy4E3cIdkNw7awq4IfD6nzpDoXfba9bZdAz7ge9cvwj40Zh2WKwGAi5SHo4c5mXZ8xjqf7mJpHAu9UyMfdpEocQiF/TU9dkV3HqtpshqjH2CBAeMaz6NwsDyu1h5p8dSsryHZfGKrJaItH/+JhI/AKjTj/3OJsSwScyCTZy6VaTjhrCKtBEfFAvDJT3l642KdUYi7581U0XIvzMP79JuPvVCYv3kOQcVxHYv2il4rrEMoNdJf1eO6hqkoB6LJYuHRvBD6xFfAL62k4c1hbF/hDye9CNJN7OD98Rqkyu"
+    "firma":  "gPDsK0BQLud294V37gLj5U3dCakaH8GT1Z3fLISfv1jIFBC5xNy7ByqMsbBUVl/szuKWXRaCyA73KSu50fS/EMdgb0M4Ljgf7tFVANC2qIbJJDwSGFSyMDIeqtmpk7XKV8fdUouqUfXJF+CSl8IwCVGjyKo10sbGUNLEnriIog92JansNh2JY3Ld9j0rzhZjvtGesLBFKT72pVvM1x3YjiowDBJmY8b84j11edLfVQ0zxO8UlKqXr6d8NUiabntLq2VZAiC0sCh5naniKYUXwv0e+FAyUDtJWQORzh4Pdnct7fLsKmVjf8g/f1NR20ssRkgLHk6etYBoZ7o51cTt5UqBLF4UTJHwtVGgqm28jXgwhXZh5cQxSYWGHD4dCAHBZ/DuxwNCJhiaQUekzQYHmyD0tMXesPjLeKdVtszQovZaEIuGJ465hgZiXSDu1zOpUqg+2h1ItZSssX/Qe3cxulBS+mVB2AVUPJzRQO+DpYeV6U+6JXlAaN0bQkKHTG/N"
 }
