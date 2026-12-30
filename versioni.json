@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.85",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "AVX Suite arriva su Linux: SyncX Studio, AudioX Ultra e SubX Ultra con lo stesso motore e la stessa interfaccia di Windows e Mac, per computer a 64 bit con Ubuntu, Debian, Mint, Fedora, openSUSE, Arch e derivate. Il pacchetto si scarica dalla pagina delle versioni su GitHub; «installa.sh» mette le tre app nel menu delle applicazioni.",
+                                       "Su Linux, al primo avvio, l’app propone di installare MKVToolNix e HandBrake dal gestore dei programmi e scarica da sola quello che le serve (PowerShell, Node.js, ffmpeg, whisper e il modello di trascrizione), con una finestra che mostra l’avanzamento. Ogni file viene controllato con la sua impronta.",
+                                       "Su Linux l’app ha la sua finestra con Chrome, Chromium, Edge o Brave (anche installati con Flatpak), altrimenti usa Firefox. Per scegliere file e cartelle si aprono le finestre del sistema. I file tolti vanno nel Cestino di Linux e si ripristinano dal gestore dei file. Gli aggiornamenti si installano dall’app, come sugli altri sistemi."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.85/AVX-Suite-Windows-4.85.zip",
+                                                           "sha256":  "a055a43b4f48ce4eb1335cdc1f0420d7d7d50d793e08b948eb3ced12ee703d83",
+                                                           "byte":  12798038
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.85/AVX-Suite-macOS-4.85.zip",
+                                                         "sha256":  "ed436457e45bf5bbba1e3b1ec939846b64faf79b2cbab3a3d9f7f4a51ebf9b68",
+                                                         "byte":  14931104
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.85/AVX-Suite-Linux-4.85.zip",
+                                                         "sha256":  "f822a2aa0a7ed5adfdeaedf1139df84a99b89c7922240563025079fb1aeff116",
+                                                         "byte":  12307849
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.84",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5973,5 +6003,5 @@
                                       ]
                      }
                  ],
-    "firma":  "kBpdXioI4P9NSf7o67bBEaLMwv4gAuayFZem1JVO7VNlmESC0zxHhtiB9gkxfwz7nPSPtH2lcfC07oajr9EWDL9vnckXnlRVmROqWAt29egUyxpEhHDCmHxSRC9iQ/rkfM6ASuCfRHby/Ejn0gVNTNDh0UtKqIEgdMGVQ2C8mTep7kwKn8urQ8MPoc0HBE5xNdvFGOlptYNKhT9OxFLXDHudJRJ3Z3vGU+El8Ii0kFUqBdVxJWR+9AxDPW3bHseo1j416o/iMPMQvMXvnDMmiQuwa76K99ZHBFp655OZ16+KA7wY8NZCLP7JTRB/pjgZVcjNuLY8+Op/be369KTs36T7krTl34fUupRMwCyXHZVVevtUN3b8Jgso+RR4oDpmsAI3XtlTkLYyN5m7a1EAlxxGdNiT+2ulJrNEXn0JrRwN3vKwlRk44YQBBs6eLrD9NoL1sNFuu21ELIcmCeAyfD1O2hdEsds5J/YwfQqHJ52yWU3glwyVXvBTCqxLtR+0"
+    "firma":  "B56PWzzskFOtHBTahdhUaSs60lHAFu+eYKIQd+JKU/Bxu6oLsP4X8OY1zh5mD+6EUFl1wf3iFPVS5DMzJmUY4hrVrcH38v90/x0/ikkrywJ9ZQhBVywQK8LAaHewbvrWi41pFJCQZhG8+3ckzcgdDcyypdggTXakFphmMmBfo0mvli1SC1/siASImL4ISJGeHjABwvpPqnw2eKsSAGE51BZ2QdC9pDygmprSUk7d+y9OZvJoi/65T73T0qfAov4FYwM8/MF7waAuZrP1MwTnyFuKLMRTKSOcGjP3qz3w0Qa9RoBrNDXYgT2W+Ht04nYtA8qqKhqQxALnYwvYhmM/70I9FY2tQXnLG+0QdJKyUqt+S7vSTnGDqzFRqLwaREhgbtoz4srp/qWK0n8T2FjNPGsUPWJDhZ3Zz7j64HV89AX031NmGm7dWBg+bvMAlff63f3y3QVgoCfDrQVtYQ81JZ9QU5yoBxc7g1+f+ZRzMr8Vhxh99o9I7UU0hXIJK5rp"
 }
