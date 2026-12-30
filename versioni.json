@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.97",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "«Scarica i sottotitoli mancanti» ricorda dove è arrivato. Ogni film guardato lascia il suo esito e non viene riletto finché il file non cambia: chi i sottotitoli li aveva già non si rilegge più, chi in rete non ha niente si riprova dopo un mese, chi è rimasto senza risposta dopo sei ore e in coda agli altri. Ogni volta si riparte dai film mai guardati."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.97/AVX-Suite-Windows-4.97.zip",
+                                                           "sha256":  "137b10789ad39e203695ca82a8135d1ba99107df7405a3b4ef8c5c4bc7596078",
+                                                           "byte":  12852434
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.97/AVX-Suite-macOS-4.97.zip",
+                                                         "sha256":  "cd22c9bc231f846ad001188e2425b13d27670685ff6499823b90914dc271912b",
+                                                         "byte":  14985500
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.97/AVX-Suite-Linux-4.97.zip",
+                                                         "sha256":  "bd683e45d9505a6f759a373d042cf9d2a320f6940156b9fd23d00b9797c60adc",
+                                                         "byte":  12362736
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.96",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6324,5 +6352,5 @@
                                       ]
                      }
                  ],
-    "firma":  "JZseZHAcwGcwBjGh0Ds+9xSA5hlTD48i+D9EP9xP2B/GnSXy75JBH6N26LyHE8IhAgp5YNqgKZUxgkSfMWvPWc/oBDjjgYF/zo+sOCEiQ7Sl4SX0P1sXHfsyqBgg0iSy82z9atNq0HB1/YZDm74ipTPWXVim5K9cyxI5SvL03ZT3ujVY0r+/LEOOemXHCigy6m/sjHmOeo4xSZoRGb/x68erb4RC3WxdtVaCNNvciJxQCN2OHAVB/Zhrq7BueP333L0XGJn7qCNJlg8Nfdw2Ow/6NusVgWs0qlZ+PPgVMloOosqSHMi20/EfMxOjlrLK0wSkKingIQlgSFpZM/7YHR/lEtPwaUWZRlw8Ba6hzdUoLJnwT6pJxv66+sir9aI/wrdGg5xlUkx1PS7+9LXdT8bvhQdCW+gWrBwxmZ1KDixIxhEm6mS8mbp5BqIqaLJkyAudO7VPRnZE9dtVYAJJfhGyCQZduHyUZeaHZHdehP5lNE4G9o88j5/bViKxKleQ"
+    "firma":  "JF/294XxAJD4lmZpwfHSUt36Ujj4+2RBdaaoo6GUbFaLzwWuirTHxKNG8Hx1yjWH3rjAXAc8MZOt4FOTCP9m2w9Drtrk520ThA8hJu/dnTgY8NBA/5BM60Qb+TFX9du99FCZRFSI6Jffx6RGC3mmrXPYm5jvDvs1+/nijdujRuD9gRGGANyYPlDDVG99WwVNxCzua1GtHu09Kmy7hTV8jUIj/2a/U/YhE3fXBV6d4NVfHMJZqDxT/GCCw5v0mw0Juw/N4aKyRdbVWBAtSZzsfxcrcfzLMRiM+uEef/OQD29yYUkGFTz3BQikbgafnmH6cSWUpm2k45+5OzJXfNituWUJDgX1HxFEDpxfm/lFjpxkWubTujTABkOZkJe7zNNQxyk4f5r3a//6E62Zk+iBW5NFYyU/EgFopX0a+sLrpNi5mDyfzHO1/s9dSAINKzOHmwope/1+sPerh5CJCc2ix7ni/zzzHSAYUtnOvHzSIcM9Z2I1EtSa1929x59J14g1"
 }
