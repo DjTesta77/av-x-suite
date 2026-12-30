@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.93",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Sottotitoli dentro i film, «Di che lingua sono?»: funziona come «Lingue da scegliere». SXS lascia già scelta la lingua più probabile e dice perché; sotto scrive quello che sa: se il film è muto, le lingue del suo audio (anche riconosciute all’ascolto), la lingua originale e quelle parlate secondo TMDb e Wikidata, che cosa sembra il testo e le prime battute.",
+                                       "Nella scelta ci sono «Muto» e «Multilingua».",
+                                       "Se dell’audio del film non si conosce la lingua e SXS non l’ha mai ascoltato, lo ascolta in quel momento, poi propone.",
+                                       "«Info lingua»: che lingue si parlano nel film, spiegate in due righe, con i collegamenti a TMDb, Wikipedia e alla ricerca sul web."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.93/AVX-Suite-Windows-4.93.zip",
+                                                           "sha256":  "0771855fdc7d7d1b29ce5230151e4dccbe37301b04f1c36e594540e2f48532d6",
+                                                           "byte":  12844706
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.93/AVX-Suite-macOS-4.93.zip",
+                                                         "sha256":  "a99afa5ed221458aca33a8adc1c71cfaeb67a9fda3c59cfa5ee174cb48fbcab6",
+                                                         "byte":  14977772
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.93/AVX-Suite-Linux-4.93.zip",
+                                                         "sha256":  "aef9ea066b9d419f97083604581099a491342281799fed31915a44be803a37df",
+                                                         "byte":  12355008
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.92",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6207,5 +6238,5 @@
                                       ]
                      }
                  ],
-    "firma":  "vDHTsiLG0gZcLOeCcIu8yYXAAZxJUVmTh0nYyY983cdU74QSdLszHTtrud3Mt4DbGm9Uw9njismy8sHOSJURvHq5u3mZPQuKqbzvelW4Nx7RjUrJMo8Cpn6/fjk2qMJpbsLccfHw22yaItce4p1vAx8dA3bVq7tDORYGOsfLVQzhSDLPgf3i8lMOm3R+XLGGoNbW3oddPUG0Ptr03fJOzjF/ZYLQbJMRkCeIbWQrX1aEYnmvu2+8wV+uBV2MuSQrSrVs20nccUE7nXHjRzzo4MEqmMQNMilxArxcHeLq33KIXZDnXLnpx2BgH7SLJ1aFcUF1TiAzJFRcs5Njaz7JGXdH+y9odyegFNgxbQs4iuV7sLbv2rISLBXhUnv5Ei2w0Eny5nXSk400IREpxYPGTDhAKTIlJv9gvZzIvivmxE0ANOfHy6IKgQUyz3BJfqQA0TrFhG9QrsIp/PE4x27tBgPJHQOK+YaIHpuEzp0wMaR8avMsuOMYW6gTeVp+iOBA"
+    "firma":  "JP4QSJePtVY/R3E5/cU5v7wPvSgcsO0jmvLY1fWal5jOiyecDtuTleEe2Wjzg+v1zMl2wKM6ONFJsm5g3GnFi8dIenQYeFOp8NSX5n8YJgzMZ3HHDFaamSP+cbc2RbEHx9VHfm5ysbSh4OxJ3DGkcvPJ1YdFtcx7MIv9jAFEI9vvcLaEgID184Y85cL1E05yt7oHVVSM0MIAmzfn3RgRYOy0EyZ5ONhqJ5gs6NZGjlICUQ3VqChPQjfeEBdtL6lFguG7i5obZbgRpw64NVY1JxUUFOUZErN0WzwGj7bN1NIphSajmpshr2CrwBdXTgPHQtApkEKD4ZFS8uOXwAu73tNdzFoRGDuAu/h+rSwFOBqQnU33PM14M5f4SqmE2RuMjxwt4gPE5D8ycE94Hwooa09jGCBicyXvIAlk5yDd4wZaS/24zTEVOMqLlvFS/kd+9VKM2VDVTpTRjTqcug0XAhptMsLNnmUwZCeSqfk5svmmGEGtXC3rBdaZcqEH9aU6"
 }
