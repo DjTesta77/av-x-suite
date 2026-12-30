@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.99",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Un\u0027altra fonte per i sottotitoli dei film: YIFY, senza chiave e senza iscrizione. Si aggiunge da sola a OpenSubtitles, SubDL e SubSource.",
+                                       "Quando una fonte blocca o chiede di rallentare, SXS non aspetta più: passa subito alle altre e ci ritorna da solo più tardi. Si ferma soltanto quando nessuna fonte dà più download."
+                                   ],
+                         "corretto":  [
+                                          "«Verifica SubSource» non fa più comparire l\u0027avviso «Il sito api.subsource.net non risponde»: la richiesta passa direttamente dalla strada che funziona."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.99/AVX-Suite-Windows-4.99.zip",
+                                                           "sha256":  "a724e80f672fbf7c1b568ceb920b4ca5bb1b68a0d4bc0760c7fe58d418834f30",
+                                                           "byte":  12867329
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.99/AVX-Suite-macOS-4.99.zip",
+                                                         "sha256":  "c209960059e840c1d760c23831d4d4b7830880773b7d22d53799db683a8dbae7",
+                                                         "byte":  15000395
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.99/AVX-Suite-Linux-4.99.zip",
+                                                         "sha256":  "2de8ddad689043396beb56538296dde04b4bc09ca7b62db64881936502b611e4",
+                                                         "byte":  12377631
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.98",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6380,5 +6409,5 @@
                                       ]
                      }
                  ],
-    "firma":  "a+Xg9lhVm9dEM3T1UFg1ztQNp4PgoKeGnoRCq2h29oMu/mjizELfa80+G89pn6T6AKvzxIwpHSJ6WLtw280o96bSgsDJ1Kma/d1R5hJk+2/2hAF84ooW4aJInf/IUVUvpbS4A1su1QM7hC9fHm48qeMm12AXGCpZ5GBGdhCrK3/9EI/p67TG2C1evt2mXHyNtSUV0rnOs8pL9updlZs42GMtnnm3TVtyAa9kfvgGKurOeIrbJ4WXC1+M02Uif578JlJAejHsxeGRSwrWTqhZJEd6t2zg32/JFJSTjnKpJVNKACgVS35CfdAynDor+z3Ra1Ez75vsb2TBHOOGOff1OosQaqpmMs6aH/Y2mwt9tC/It+etGETHCd2G5Q9uP5IgTuDx8t9AGYvGZlOUG0Rw1KVeAIK4Tg2VUzJa63j/vZV8j5ypk47rgSj+01Nxx3hgNWCT3km8RFW9MRLUDmU3n9TvCm0sWF3NvcmRjTN/QiRhWzCaNch9b7Uf5BFzMIn4"
+    "firma":  "q4BUlYnJGSZ7utfEBtZAt637BcVpyPADu2f9A9BHD2mPi8CMU8OPNAvr1I661XTvvPnQuO2zI/HfBiQFuip3YBkpegBgvJyftIpIHm+vrA/Zznvyud2GTm+r9JTI5MFYfzNzSERHN6+prLhbuaWqJ6OSFjbIJvkC7om/wI/t1j2Ydo2JJhqGPy32LZRVVdvAFNnvdVUjV5UkCpdKrvNxaiMG3SpLyO4Q6Yeuql+yCa9Rp78RbQAt7jJFgPijzZo179PsVoBfvZBne/hxExRWGM203U3BhuUQVYW5uTLvXdvkj03Nozruq/YFws7a+myaVHZw/jNwPGTkA7gtqSShkdQRVDDb2+aVybYGrZykfNn72UtlB9vfK0I5pgwZSB1na2b3Sj1EczSL4AJHr/grvj0HlBGi+iayXLDM05YmsquCSnqixiR/2uUv7DM01oJzXM9eYFn2+cjkPp1yEQJxeVsipzXXqVncJO0Lk5D9EiuFr80uxtlo2JTCIHYMf7IJ"
 }
