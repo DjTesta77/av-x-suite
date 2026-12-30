@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.80",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Libreria › Strumenti › «Scarica gli sfondi mancanti»: ogni film senza sfondo lo riceve da TMDb nella sua cartella, con il nome del file più «-fanart», così lo vedono anche Plex, Kodi e Jellyfin. Prima ti dice quanti sono e quanto spazio serve su ogni disco; se lo fermi riparte da quelli che mancano.",
+                                       "Se un’altra copia dello stesso film ha già lo sfondo, SXS lo prende da lì senza scaricarlo.",
+                                       "I film nuovi ricevono anche lo sfondo, da soli, durante il riordino."
+                                   ],
+                         "corretto":  [
+                                          "Uno sfondo aggiunto accanto a un film già in Libreria non veniva visto, e restava quello preso da Plex o Jellyfin. Adesso vale quello nella cartella del film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.80/AVX-Suite-Windows-4.80.zip",
+                                                           "sha256":  "7095421c9f99f8e48317eed768585686a8caddd88ffdadc05f7ad8c30bbcd290",
+                                                           "byte":  12315737
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.80/AVX-Suite-macOS-4.80.zip",
+                                                         "sha256":  "bd2081685d38b868793e0ee4a9ad599e8a1792b2d387fe11a81bf404114fd18d",
+                                                         "byte":  14448803
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.79",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5822,5 +5847,5 @@
                                       ]
                      }
                  ],
-    "firma":  "0bWAsAoPnjgVQ6sTcvlkWnDL9x9XdOjLulRIz9zf92Ju/t0T40fcmZO289xv9/Vu3EmFY4CuCqC7CaBRcRPa12h9sv8YW35NMwS6VQi1kNYBGu2maZg3/PqbT82dbqJS/kkPnSeMgCpjdvgrjZz8z5FYBs9qK8lbeSVrKDUfimq6H09DCpmMbDNrUkVnsUH9FYYavVyXy6y4D/14dTQEmXrVblaVMWy0FEBBP3Ibi5/gkD7lN3S6atp2xeXWQ875t613kINqdD7OK+6Zw+etDehQ/dOvP7Ci/h13Ag9FYFbM0GEeRKl2jmF73arAyedIAIS7UBk8CphCcdYMepYdugkHrsa/i1m8IECeFYTnmFFNvw/jwCa8jyNyFCkxKaHnIOFUxZdmXMNOOfDCBe71Hv8XCykqBiyU8TBIeRhf+Ia2bjuPD9I4Sj9TTpn+EyBeLczebQgQ3pPhmm3tu2aUTaQQxmJmKJ0wUxgBDc78wMGHQHx2OmUv6xca7uH/2emn"
+    "firma":  "Ei/LgGyNXiZMClSwgsnGsVgaa3wKiNk7Aq125GomPx18tzf3U6OMNodkLK8LwvK8wfnDEmns4Tezq9HatdvpOdTPOeau9Yo07B7/tHBuFA1Tj11yo7z6j9iRWRxEBExXjRAVz0p/a/FqCpzZId5s4p40bsF3llaPYMxMvfpi4X4IxsoboSIKdAajUHrawG8WIsGiOh3oWnEihF1uEzoAGnakM20Oc4KGy2OUH3p5AanrN3aSyESdp6Su0LV6Xd6XULVRx0T8LV/XZIhrqPnKy9IPGAAjkVik3rmeKii/t4MytrbopcivzPR7fsVYspJVPamPWQHX+XX/IEEY38qfkYPh8NkLyLSzR0bjFDHjDoKr+wjwXGg2IiSk9WU3exROBWDDtXRtZFg7sjC3+o/M0eXGIx7rhXEJFMwDLeuqM6Uiy2bYF1XdwaICSN0oB9O5VmVJEC6XgGp99qvcJy1FcKhFm3vHao41DIZrLaYuOLr6rc5/k/HhW45rqG/zB2QE"
 }
