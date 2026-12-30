@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.87",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "«▶ Guarda» accanto ai sottotitoli di cui SXS non capisce la lingua: apre nel lettore tre minuti del film con quel sottotitolo acceso, partendo da una battuta. Così vedi in che lingua è, e se è a tempo, prima di scegliere.",
+                                       "Linux: il guardiano dei dischi funziona anche qui. Legge quello che i dischi dicono di sé (se prevedono di rompersi, ore di lavoro, temperatura, settori rovinati), lo spazio libero e gli errori di lettura e scrittura segnati dal sistema dall’ultimo avvio."
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli dentro i film: quasi tutti i film venivano rifiutati con «Il file nuovo non è identico al film (video)», anche se il video era identico. SXS si fidava di numeri scritti dentro il file che, nei film passati da ffmpeg o da vecchi MKVToolNix, parlano di un altro file. Adesso li usa solo quando sono veri; negli altri casi controlla tracce, durata e grandezza del file nuovo.",
+                                          "Un AVI con l’audio in WMA («Generazione 45») MKVToolNix non lo legge: ora SXS ne fa prima una copia in MKV, senza ricodificare, e ci mette i sottotitoli."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.87/AVX-Suite-Windows-4.87.zip",
+                                                           "sha256":  "9b9e57176d26b6c8e7434c9a5336c022cf5e838c21d2c31b0670aa1944a17463",
+                                                           "byte":  12817250
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.87/AVX-Suite-macOS-4.87.zip",
+                                                         "sha256":  "7195825c8258ff40dd3fbe18026082ca834f20245d5e1999e556745cf7ddffc4",
+                                                         "byte":  14950316
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.87/AVX-Suite-Linux-4.87.zip",
+                                                         "sha256":  "e946c6f7f65451e5049f51b17f3d2ea917bc17b8fddd7db999de6b57e22a1cdc",
+                                                         "byte":  12327552
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.86",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6031,5 +6061,5 @@
                                       ]
                      }
                  ],
-    "firma":  "XKBSDzVX6E35H5p/jjHW6+cR91FD2PBc6imbsw4nN9OST8PNhRdv651KNFaaTv7Wj4XOckaO/uGoj3qlc1atBrLMnobi5bAJSLDDfEy9XAA8c9FeawvUji06TRReC7HMqOfSxM4s1nQ2Du9KUYp13i6CGNaRK7FKY6tPo8gfEaHFPkHGU1QtfnUUcQMUm1q2eOIuEwGeAArCiy+wEwni2kxNiopZiLKcgxuwEVQO7vmce0iWPyDKAMQANmTIThpoRUuuf50dpkfzU0UX7KgkO6NPaK/UOoaxaXeusvg3+eibWIxyXvyXkYnM6QktHOfINZKsvIfKFN0eUH7SYG5on4dx0lKfKZBGR7rvAI9xoE+KHEZoT/1WkeHXK7ih9RoiNuJpuOwS+hWI97+EMhenLcub64UAj+0bX/nuBO5psEDRw9+tkuVdVX8dd/mv/PD2P/wkJQb8iqbUbFYv9AJQL03WFUl4Lx6D0NlILDJGzCFDWLqR+6PAjLUuGl42NnZ2"
+    "firma":  "ynMnFKARYtpM02Wo+hAZZ+gvS//43uHOMY22aeqXT+s4bNxuXtH1i9d4oQkxZe8qEht1IHRSxdw7vG9cosl8Q/f83SoZkm61GcOs7ggHz+tcSREIIwtj7jY3aF7pyV1UxZaBmVHu4zu20irNvAhTTXduq9RfXJxLDDJgNjTBZBgdf3XHO8Uy6UudcRyAT3/dHOKvp8FcBJTAUSHMqJib6cmg8pjKQsCIqmddw3d2aPBv5Kggy0UK+xRcXUZ2FixI6WM7g80clljVyWMCxxdcAhlfxJph+EuVQ0TP7PVAABQ2141PkGsEUHnszUvr9CWEOkOQWYjvo2pwUDivAGvnZBvY00m+V5Gj+p3AW5FUclYNUkR/FJahNkKY5PlaSaHnPr7JnCuSCP3+ixosBe1QQio4tNwTYoDmCP90XdQ7iOef4HWZiUy1SuzcDD1Ojcausjp++DFGRtyp1h3WrxhVzQPH0Q3VTtNAsr1esB79EWPFHS0jdRsHc3AD2VUVdc1I"
 }
