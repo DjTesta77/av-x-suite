@@ -2,6 +2,48 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.82",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Libreria › Strumenti › «Pulisci Plex, Kodi, Jellyfin ed Emby»: conta le immagini che questi programmi tengono in più oltre a quelle accanto ai film, ti fa scegliere quali togliere e le mette da parte. Se va tutto bene le elimini e liberi lo spazio, altrimenti le rimetti con un clic.",
+                                       "«Scarica gli sfondi mancanti»: se TMDb non ha lo sfondo di un film, SXS prende una bella immagine dal film stesso. Vale anche per i film che su TMDb non ci sono.",
+                                       "Niente più «aspetta la fine del lavoro in corso»: lingue, rinomine, spostamenti e file in coda si accettano sempre. Se SXS sta usando proprio quel film, il tuo comando parte da solo appena finisce.",
+                                       "Analisi molto più veloci: se le due copie hanno una lingua in comune SXS guarda le immagini solo attorno ai tagli, invece di leggere i due film interi. I sottotitoli si leggono in pochi secondi e la ricerca della voce è cinque volte più rapida.",
+                                       "Una copia con l’audio fuori tempo rispetto alle sue immagini: SXS se ne accorge guardando le labbra, capisce quale delle due è sbagliata e la corregge nel file finale. Se non è sicuro te lo chiede in «Revisione dei tagli».",
+                                       "Doppiaggi rimessi a tempo a pezzi, che vanno avanti e indietro rispetto alle immagini anche di mezzo secondo: SXS se ne accorge, segue le immagini con un tratto solo invece di decine di tagli e tiene la traccia messa meglio. L’altra lingua e i sottotitoli restano sulle labbra.",
+                                       "Registrazioni dalla televisione, copie ingrandite o con i margini tagliati: SXS trova il riquadro giusto e le riconosce. Prima diceva che erano due film diversi.",
+                                       "Due film diversi con la stessa scheda, o lo stesso file con due schede: SXS lo scopre, cerca che film è e te lo propone in «Non riusciti», in «Film associati male».",
+                                       "Le scene che ci sono solo nel target non fanno più ricodificare tutta la traccia: si rifanno soltanto quei secondi."
+                                   ],
+                         "corretto":  [
+                                          "«Fatto» in verde compare su tutti gli strumenti, non solo sui primi dieci.",
+                                          "In «Duplicati» la lingua di una traccia si cambia anche mentre SXS lavora.",
+                                          "«Non riusciti»: spariscono da sole le schede che TMDb ha cancellato. Se il film ha un altro numero, SXS lo riassocia.",
+                                          "Due copie che scorrono a velocità appena diverse, o con tanti piccoli tagli: SXS trova la velocità esatta, e i cambi sono molti di meno.",
+                                          "Sottotitoli fuori tempo già nel film da cui vengono, o in quello dove vanno: SXS li mette sulla voce, anche quando sono a immagini.",
+                                          "Due doppiaggi diversi nella stessa lingua: SXS li riconosce anche quando la musica è uguale, e la traccia resta tutta con le sue voci.",
+                                          "La verifica del file finale non lo scarta più per un inizio quasi muto, e si accorge anche degli spostamenti più grandi.",
+                                          "Nei film con l’apostrofo nel titolo SXS non sentiva la voce, e il confronto era meno preciso.",
+                                          "Film presi da un AVI con audio MP3, o con piccoli vuoti fra un tratto e l’altro: il file finale poteva spostarsi di pochi centesimi di secondo. Adesso è esatto, e se una verifica non torna SXS lo rifà da solo.",
+                                          "Zone da controllare: molte di meno. Dove il suono delle due copie è diverso SXS guarda da solo le immagini di quei secondi, e te lo chiede soltanto se il dubbio resta.",
+                                          "Un film rinominato o diventato MKV si apre anche dagli elenchi che hanno ancora il nome vecchio.",
+                                          "«Non riusciti»: i sottotitoli mancanti spariscono dall’elenco appena il film li ha."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.82/AVX-Suite-Windows-4.82.zip",
+                                                           "sha256":  "d22037663f47cc7c681af89b37e80c73e0b144f9515dcaac314806d5d6466e16",
+                                                           "byte":  12690542
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.82/AVX-Suite-macOS-4.82.zip",
+                                                         "sha256":  "6d4936e97decc5736d8787f9830c339981841ff0380a91a4501093fc99193c58",
+                                                         "byte":  14823608
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.81",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5879,5 +5921,5 @@
                                       ]
                      }
                  ],
-    "firma":  "PXm8zYnBtauT/IqAoBUchv5UhhfVYdPBXP21ZVmls594uf2cLejD130nX/GjJCyt8M9ayEoctWmXNO942P+p79Uu1oH2LwGClGRSkGqhCgDaffytLCmwT7PAAxd+Zbcj8h21YBJvwe4qNGtfuAzb2xFpQ6hCt8BqmpOOi1H2B7+mxrJ9247CuQtsfc9MJzN8mIAABLLVMKlqrAmvG3UG91dZqqk8wO7aDkrHZcKXEABKdreUFc6sK4O+eISp9e+2rpZzyMY8C3ZnZIgRoLRfW4mPLgWR+eFcqYeCfpXQQBfxPMZ9uDHdgkbj4MhDvkUZ4HY/Ra/ImpP6m1RuTTFurBqIW4btQQA9kAmWLqROhagHe7GcFc8B7Q2cL1gF/LBtuPVv0chkGSq2mcRbAwmNrmeVvx30pGo+lhRQyfEIhoCzTutNB5Iq4mBH6vSuA5STMbvIPw2rUERhEiVaOBC/547BpJqqNpUmUkpSCTmWuh3I9QEx83Z6hA2QL7oeAJGU"
+    "firma":  "FAkS04mWLadre8sbPkbLYzGBVYPAvBtkB+vtcI/p9KemQjmRUjSHGKo4b7nxPaPRdm+O0uo/tNrNhnsV8WysuwtJ6gv5YD9U5tWAM13w/aKA9J6D3h8eUr87GrvXVByKYFKBED1AwYK0erPa+JA9cG6OJ1JzRocxNXMLB5aGJS5QCUpgnixRaLuPlJYJWFk2EmZ/Ict9GOuym5NwDzdIIuCVr6cWIoo7kG/N9vapP2R2RV3XyjkoalrwaXQnDErkT7137pxr/Xql8DjUgXk7OzKQDF/F9jf614waWryc5pyGCc+NoJzzo2ZYTjQuAen5KKSDDtqqEa+ugTdO1X4qv7OUtsFRPgLwgHPUkXG3WpJtHWD/WE1gQopuY3V8rZE7+DATbSUkVC2sVGECKDpqC38IFTkteth8daKlSShHbblYjFR6p1PG2Qa2ife5/+LHN8R1d1xbbzMlsKeLwSUHy2ZfkuFTy0QO/QW7BEMb+VEoJmHTzxo+Ds8EaA93vXo7"
 }
