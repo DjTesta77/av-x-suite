@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.86",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Linux: la licenza non si poteva attivare. Il codice del computer usava dati che su Linux legge solo l’amministratore, e ne restavano due su cinque (ne servono tre). Adesso usa dati che ogni utente può leggere: la licenza si attiva, e resta valida anche se reinstalli Linux o cambi il disco."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.86/AVX-Suite-Windows-4.86.zip",
+                                                           "sha256":  "7c2f507c9f5cdaaf37b43f421713d1b012f89638867dacd7cfe1c300f1d3ecc2",
+                                                           "byte":  12800675
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.86/AVX-Suite-macOS-4.86.zip",
+                                                         "sha256":  "b1ca7b4e1d90af4f6c0f3e9deb66e3bae08ad326a7083fbb3fc12025bef28bca",
+                                                         "byte":  14933741
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.86/AVX-Suite-Linux-4.86.zip",
+                                                         "sha256":  "ca4bac95a45ad60648c1288b849e2339c146c9924c17a67c4d74c058181ea2ef",
+                                                         "byte":  12310861
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.85",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6003,5 +6031,5 @@
                                       ]
                      }
                  ],
-    "firma":  "B56PWzzskFOtHBTahdhUaSs60lHAFu+eYKIQd+JKU/Bxu6oLsP4X8OY1zh5mD+6EUFl1wf3iFPVS5DMzJmUY4hrVrcH38v90/x0/ikkrywJ9ZQhBVywQK8LAaHewbvrWi41pFJCQZhG8+3ckzcgdDcyypdggTXakFphmMmBfo0mvli1SC1/siASImL4ISJGeHjABwvpPqnw2eKsSAGE51BZ2QdC9pDygmprSUk7d+y9OZvJoi/65T73T0qfAov4FYwM8/MF7waAuZrP1MwTnyFuKLMRTKSOcGjP3qz3w0Qa9RoBrNDXYgT2W+Ht04nYtA8qqKhqQxALnYwvYhmM/70I9FY2tQXnLG+0QdJKyUqt+S7vSTnGDqzFRqLwaREhgbtoz4srp/qWK0n8T2FjNPGsUPWJDhZ3Zz7j64HV89AX031NmGm7dWBg+bvMAlff63f3y3QVgoCfDrQVtYQ81JZ9QU5yoBxc7g1+f+ZRzMr8Vhxh99o9I7UU0hXIJK5rp"
+    "firma":  "XKBSDzVX6E35H5p/jjHW6+cR91FD2PBc6imbsw4nN9OST8PNhRdv651KNFaaTv7Wj4XOckaO/uGoj3qlc1atBrLMnobi5bAJSLDDfEy9XAA8c9FeawvUji06TRReC7HMqOfSxM4s1nQ2Du9KUYp13i6CGNaRK7FKY6tPo8gfEaHFPkHGU1QtfnUUcQMUm1q2eOIuEwGeAArCiy+wEwni2kxNiopZiLKcgxuwEVQO7vmce0iWPyDKAMQANmTIThpoRUuuf50dpkfzU0UX7KgkO6NPaK/UOoaxaXeusvg3+eibWIxyXvyXkYnM6QktHOfINZKsvIfKFN0eUH7SYG5on4dx0lKfKZBGR7rvAI9xoE+KHEZoT/1WkeHXK7ih9RoiNuJpuOwS+hWI97+EMhenLcub64UAj+0bX/nuBO5psEDRw9+tkuVdVX8dd/mv/PD2P/wkJQb8iqbUbFYv9AJQL03WFUl4Lx6D0NlILDJGzCFDWLqR+6PAjLUuGl42NnZ2"
 }
