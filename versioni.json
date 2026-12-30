@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.94",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "«Scarica i sottotitoli mancanti» si fermava dopo due film con «Download SubDL non riuscito (429)». Il 429 vuol dire «troppe richieste in poco tempo» e passa da solo, ma SXS lo prendeva per il limite del giorno e fermava tutto. Adesso con SubDL va più piano, riprova due volte, e se SubDL insiste lo lascia stare dieci minuti e continua con OpenSubtitles.",
+                                          "Un film rimasto senza sottotitoli perché la rete non ha risposto non viene più segnato «in rete non c’è niente» (che lo rimandava di un mese): si riprova la volta dopo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.94/AVX-Suite-Windows-4.94.zip",
+                                                           "sha256":  "111b36e986e2a1add7456930fd13de62b6ae6e43804db8465834982520fee7e1",
+                                                           "byte":  12847010
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.94/AVX-Suite-macOS-4.94.zip",
+                                                         "sha256":  "5e054503d985a66898470806c769c73a4157e264893c3f0ce90d72ad11e5a2f9",
+                                                         "byte":  14980076
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.94/AVX-Suite-Linux-4.94.zip",
+                                                         "sha256":  "73fc839755e195c0d4faba7f27b844977865003fc47486040bd9eeb2a09ad9e5",
+                                                         "byte":  12357312
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.93",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6238,5 +6267,5 @@
                                       ]
                      }
                  ],
-    "firma":  "JP4QSJePtVY/R3E5/cU5v7wPvSgcsO0jmvLY1fWal5jOiyecDtuTleEe2Wjzg+v1zMl2wKM6ONFJsm5g3GnFi8dIenQYeFOp8NSX5n8YJgzMZ3HHDFaamSP+cbc2RbEHx9VHfm5ysbSh4OxJ3DGkcvPJ1YdFtcx7MIv9jAFEI9vvcLaEgID184Y85cL1E05yt7oHVVSM0MIAmzfn3RgRYOy0EyZ5ONhqJ5gs6NZGjlICUQ3VqChPQjfeEBdtL6lFguG7i5obZbgRpw64NVY1JxUUFOUZErN0WzwGj7bN1NIphSajmpshr2CrwBdXTgPHQtApkEKD4ZFS8uOXwAu73tNdzFoRGDuAu/h+rSwFOBqQnU33PM14M5f4SqmE2RuMjxwt4gPE5D8ycE94Hwooa09jGCBicyXvIAlk5yDd4wZaS/24zTEVOMqLlvFS/kd+9VKM2VDVTpTRjTqcug0XAhptMsLNnmUwZCeSqfk5svmmGEGtXC3rBdaZcqEH9aU6"
+    "firma":  "bEoj2qWmXkxEIVyeh0wzi2gFM22C0Ch1AO4RGriMYGuE1zE7Jfcnt16k6JFqJePglPzw9ggzUCDSnY135xQKhgIg5udb3Rw6UHnWdm23lST79p5DGD3sXTdsxRJhYdVSH80ELQEvf4JrD5MmVGC9LcoZDDpCvqytmmkCecUz1dFEdS+LDFp9KVSbtVhxS8ZwYGuTh+hY38rrTs2Nc6qOPXWcA8AJcfgPyHpDAyuZQYfVq5VP16ix8LmySuQ9S4qELekBHbjSYjTYdSEprJ+ETS37x4dISCIQ0trMfi0h3eh9nxzokhzKnG9QxoMPoYY4XxA5u5qA8jx4JvowYHvOJgAWfJ4n4Jv5OY+eM2RFIrw1xbZwVATccE4zCpxD1J04iPZW7RbHypw7uW36pcmaePQUBGWy9bWbx+QdpBagaTk++5XfDdfE3k5T7YVJUEqjS4iQ8gH4grt2sn74RQ6NJ2AZEj3OrJXqhFPkK3DWstlT8uhYXiKrCUkDhP1ONKWS"
 }
