@@ -2,6 +2,38 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.81",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "«Metti i sottotitoli nel film»: nella scheda di ogni film che ha i sottotitoli in un file accanto. Un clic e diventano tracce del film, con il nome giusto (FULL ITA, FULL ENG…). Video e audio non cambiano; il film di prima va nel Cestino.",
+                                       "«Sistema i sottotitoli» arriva fino in fondo: trova, trascrive o traduce quelli che mancano, li chiama FULL ITA (Trascritto) o FULL ENG (Tradotto) e li mette dentro il film.",
+                                       "Se il film ha l’audio in tutte e due le lingue, SXS le trascrive tutte e due leggendo il film una volta sola: è più veloce che tradurre, e il testo è quello che si sente davvero.",
+                                       "Libreria › Strumenti › «Metti i sottotitoli dentro i film»: lo fa per tutta la Libreria, un film alla volta su ogni disco. Prima ti dice quanti sono e quanto spazio serve; se lo fermi riparte da quelli che mancano.",
+                                       "Scheda del film: i pulsanti sono divisi fra quello che SXS fa da solo e i moduli in cui caricare il film (Donatore, Target, File singoli, Verifica, Transcodifica, SubPolyLab). Sotto a ognuno c’è scritto che cosa fa.",
+                                       "Sottotitoli di un’altra edizione, con scene in più o in meno: SXS trova i punti dove cambia il montaggio e corregge i tempi pezzo per pezzo. Corregge anche quelli che si sfasano piano piano.",
+                                       "«Verifica» controlla anche i sottotitoli che stanno già accanto al film, senza doverli aggiungere."
+                                   ],
+                         "corretto":  [
+                                          "Controllo dei sottotitoli sulla voce: in un film pieno di dialoghi SXS poteva accettare anche il sottotitolo di un altro film. Adesso lo riconosce e lo lascia fuori.",
+                                          "Tracce stereo con i due canali in controfase, come l’inglese di certi vecchi DVD: SXS non sentiva quasi nessuna voce, e la trascrizione usciva vuota. Adesso le riconosce e le ascolta bene.",
+                                          "Correggendo i tempi di un sottotitolo vecchio, le lettere accentate potevano rovinarsi.",
+                                          "Un sottotitolo che nel nome non dice la lingua («Film.srt»): adesso SXS la legge nel testo. Prima prendeva quella scritta nel nome del film, oppure diceva «Completi» anche se ne mancava uno."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.81/AVX-Suite-Windows-4.81.zip",
+                                                           "sha256":  "c9acaa61418df1321f0e4f13151a56ed0e1faecdbb9c5eab405bc003b0892a9a",
+                                                           "byte":  12442115
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.81/AVX-Suite-macOS-4.81.zip",
+                                                         "sha256":  "2eb354af9b5395cc7b719312c77afdf675fa2578602cc1a100f9ae65adb420fa",
+                                                         "byte":  14575181
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.80",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5847,5 +5879,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Ei/LgGyNXiZMClSwgsnGsVgaa3wKiNk7Aq125GomPx18tzf3U6OMNodkLK8LwvK8wfnDEmns4Tezq9HatdvpOdTPOeau9Yo07B7/tHBuFA1Tj11yo7z6j9iRWRxEBExXjRAVz0p/a/FqCpzZId5s4p40bsF3llaPYMxMvfpi4X4IxsoboSIKdAajUHrawG8WIsGiOh3oWnEihF1uEzoAGnakM20Oc4KGy2OUH3p5AanrN3aSyESdp6Su0LV6Xd6XULVRx0T8LV/XZIhrqPnKy9IPGAAjkVik3rmeKii/t4MytrbopcivzPR7fsVYspJVPamPWQHX+XX/IEEY38qfkYPh8NkLyLSzR0bjFDHjDoKr+wjwXGg2IiSk9WU3exROBWDDtXRtZFg7sjC3+o/M0eXGIx7rhXEJFMwDLeuqM6Uiy2bYF1XdwaICSN0oB9O5VmVJEC6XgGp99qvcJy1FcKhFm3vHao41DIZrLaYuOLr6rc5/k/HhW45rqG/zB2QE"
+    "firma":  "PXm8zYnBtauT/IqAoBUchv5UhhfVYdPBXP21ZVmls594uf2cLejD130nX/GjJCyt8M9ayEoctWmXNO942P+p79Uu1oH2LwGClGRSkGqhCgDaffytLCmwT7PAAxd+Zbcj8h21YBJvwe4qNGtfuAzb2xFpQ6hCt8BqmpOOi1H2B7+mxrJ9247CuQtsfc9MJzN8mIAABLLVMKlqrAmvG3UG91dZqqk8wO7aDkrHZcKXEABKdreUFc6sK4O+eISp9e+2rpZzyMY8C3ZnZIgRoLRfW4mPLgWR+eFcqYeCfpXQQBfxPMZ9uDHdgkbj4MhDvkUZ4HY/Ra/ImpP6m1RuTTFurBqIW4btQQA9kAmWLqROhagHe7GcFc8B7Q2cL1gF/LBtuPVv0chkGSq2mcRbAwmNrmeVvx30pGo+lhRQyfEIhoCzTutNB5Iq4mBH6vSuA5STMbvIPw2rUERhEiVaOBC/547BpJqqNpUmUkpSCTmWuh3I9QEx83Z6hA2QL7oeAJGU"
 }
