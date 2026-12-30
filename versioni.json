@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.90",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "«▶ Guarda»: VLC si apriva dietro le altre finestre e, una volta chiuso, se ne apriva un secondo con solo tre minuti di film. Un errore nel comando che avvia VLC fermava tutto prima di portarlo davanti. Adesso VLC si apre una volta sola, davanti, con il film intero e il sottotitolo acceso."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.90/AVX-Suite-Windows-4.90.zip",
+                                                           "sha256":  "97f660a081422df06b0e62fd388964119e9176d6c636ac9867606d496e54cfe5",
+                                                           "byte":  12832370
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.90/AVX-Suite-macOS-4.90.zip",
+                                                         "sha256":  "25c606248659af331b5d54aed53c614fd345ee38fc55ee180b4a74772a016f39",
+                                                         "byte":  14965436
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.90/AVX-Suite-Linux-4.90.zip",
+                                                         "sha256":  "d16e880659f20dbf351dc5d89b26b0c338a6eff79009f2e2b11b5158b4335a6a",
+                                                         "byte":  12342672
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.89",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6122,5 +6150,5 @@
                                       ]
                      }
                  ],
-    "firma":  "sxsiAMwGpTUj0S2sU+Z8pJdqw/PXDkRpZHkZnMnUy0wGeMwRcPFeF03aUZ5PpIkltrogOKFY5i0p0e/c22A5KmG0rShhkM+JqLywSRiDNJ/ttdBdP1wR8R4fUEGMWLqjM65lzMib1FG3ZNeKBLYwp7B88pANkPvuh5U6o57p3ulGDsXIHnKibjtRAvI5vOmE44ZlQijDYGBrR5pOzv4Em7pHGXRrfGLdXEc1nL0IFSnDAuOD4So4ZUvUYL64yc4wbSSDK1cP/qfcjaT9qVYRiLjTVJaOLq1dZUCyrxnH2n17HCzHhucA8+mDIuMfs7zQaTM2hBcF2hv2hVozt7aZICv+Rj5fXy4bRu/jn5ehw8ZxWKe45ufo2X92sjxFB+96cTEGkB/G0xIzNQ6fqKAIiLco5tybtGtvwW0DiTwmrfCeVYQ5eCUAFIqKK3bcqh8jKKsH2pZvf6zHWxy5LBuUmYEx287WYsPdxUcBV7KyOGGL6OI5VSMZdhpIghQJiLqa"
+    "firma":  "jiXu3y1L1RVG8FHT40apnPXOj2nEj3yoXPPgnsHooHvR9c3hCkutF8rH9lyPNVOR55i/BqLzrFR8s/7Tqx4AsK830jK9fwFAYOyYjDYL43VwEzzJ1qBGqB2/WU+kq4S1qWE6JY9/15MO+rhN0PZZWFnSgJP8EJSCM5D4GOJPMzZjLNcDwEBMCiSs4d9Xy8p2GPdkOEBJehG6JR9elN9/i1nevfFtgeCCaxTfwt5c5bSCeDrWOi8Qlp/uQ9BUDYnjraAH4AZV31QyRdtHQAt8aUPXeHY0YOWPzaI41RirSkpxDXtNdGzh+r6bPywgiRCSHSfitv1nBvIYRuA7K9q1QQZwQKYLD+wxUYOtDopXciGgyXjf1efvSXxHy9DHcIDwnK7bhE6XeF0IooVyR8ZQMSyS/nwE8th6apUQFvFCCk2iBGtKQn+Bhj/ABFeww/hHG+cXUvKpklfAF2qDxxlafS2+nUkaEvIFubAd9QKAa07YSWWYjj61LH0dHQEYao0t"
 }
