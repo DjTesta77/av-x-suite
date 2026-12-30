@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.83",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Audio in controfase: in qualche film i due canali di una traccia stereo sono uno l’opposto dell’altro (è il caso dell’inglese di «Ferrari»), e su una cassa sola o con il surround le voci spariscono. SXS lo cerca da solo, una volta sola, in tutti i film e nelle puntate delle serie. Quelli trovati vanno in «Non riusciti», alla voce «Film da riparare»: «Ripara» rifà soltanto quella traccia, il video e il resto restano uguali.",
+                                       "Trascrizioni riviste: appena ha scritto un sottotitolo ascoltando l’audio, SXS toglie le frasi che il trascrittore si inventa sulla musica o sul silenzio. Poi, con SubPolyLab, l’AI che hai collegato corregge parole sentite male, nomi e punteggiatura. I tempi non cambiano. Se il film è trascritto in due lingue, una fa da controprova all’altra.",
+                                       "Coda: se il donatore non ha niente da dare al film, SXS lo dice e ti dà il pulsante «Metti nel Cestino la copia che non serve». Prima ti chiedeva una verifica."
+                                   ],
+                         "corretto":  [
+                                          "Transcodifica, «Punto ideale»: i film con la grana uscivano troppo pesanti. SXS spendeva bitrate per inseguire il rumore della pellicola, che non si vede. Adesso si ferma prima, senza lisciare l’immagine.",
+                                          "Transcodifica: la qualità prevista era spesso più alta di quella misurata alla fine. Adesso tiene conto dei film già fatti, e per quelli con la grana dice anche il massimo che si può raggiungere.",
+                                          "Revisione dei tagli: i marchi in testa al film, quando sono diversi fra le due copie, non fanno più chiedere una verifica.",
+                                          "Un sottotitolo vuoto, o con una sola battuta senza testo, ha l’etichetta «VUOTO» e non conta più come qualcosa da prendere."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.83/AVX-Suite-Windows-4.83.zip",
+                                                           "sha256":  "31e15ff2b0da25cd4d75ac2ffb4a3b0ef59c184d33bba3b6666192171acd639d",
+                                                           "byte":  12759260
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.83/AVX-Suite-macOS-4.83.zip",
+                                                         "sha256":  "531bc770415012812c3dfd839b7fa3c56cab7c41ac373ef74e9913e448e6a171",
+                                                         "byte":  14892326
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.82",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5921,5 +5949,5 @@
                                       ]
                      }
                  ],
-    "firma":  "FAkS04mWLadre8sbPkbLYzGBVYPAvBtkB+vtcI/p9KemQjmRUjSHGKo4b7nxPaPRdm+O0uo/tNrNhnsV8WysuwtJ6gv5YD9U5tWAM13w/aKA9J6D3h8eUr87GrvXVByKYFKBED1AwYK0erPa+JA9cG6OJ1JzRocxNXMLB5aGJS5QCUpgnixRaLuPlJYJWFk2EmZ/Ict9GOuym5NwDzdIIuCVr6cWIoo7kG/N9vapP2R2RV3XyjkoalrwaXQnDErkT7137pxr/Xql8DjUgXk7OzKQDF/F9jf614waWryc5pyGCc+NoJzzo2ZYTjQuAen5KKSDDtqqEa+ugTdO1X4qv7OUtsFRPgLwgHPUkXG3WpJtHWD/WE1gQopuY3V8rZE7+DATbSUkVC2sVGECKDpqC38IFTkteth8daKlSShHbblYjFR6p1PG2Qa2ife5/+LHN8R1d1xbbzMlsKeLwSUHy2ZfkuFTy0QO/QW7BEMb+VEoJmHTzxo+Ds8EaA93vXo7"
+    "firma":  "Tc+n5J1eWtmMGAT4QWrGS/BNKy8omGwsiEOy+jGuLazyU923ghkKRpl3rNNxO9K9obZhvei35Ufi8Np1etXm+pxpqeMVhXAgYmrGUuVUswO3c43uAGnWNHpwnzCZCW2oAf6DBPZ5B+MOuofPyw53bN8sZycWVnQKGwH8ZnlM/9szfm2lg6w4Njs22DvHcapqRwTFmU5cR1jW90jYw1uQXPFS7umU11IGAymaP2bXLBPilcssNRcFx5cyDRhTZ/O5/EJbTDDlMmKivMZ+wsp2bzk2+RD3SapBCkR2PoX3C4pDfgKDqNZZYyb1P07MIb78z/qBBUwfKIdyID2iIMdwpqXqyYfmj+SswgfJ2Ijyw5tJl6RDnET19BH6jHULG19pDENAHJKIFUlYunTEJ9jzaKOpi6XAlJxg7PcJ/TuBKy08BmzNoU5AG9LNcDSmaAXxmS0num8G7YHiNmecNfqxmDg2KMmpGlk0tVnKRUxAfiasKAn4e+MyFPv/o0Hx552W"
 }
