@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.96",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "SubDL: finiti i download gratuiti del giorno, SXS usa la tua chiave. Con un abbonamento SubDL valgono quindi i download del tuo piano."
+                                   ],
+                         "corretto":  [
+                                          "«Scarica i sottotitoli mancanti» con il profilo bloccato finiva subito con «Niente da fare per te». Adesso apre le Impostazioni, aspetta la passphrase e poi parte da solo.",
+                                          "Finiti i download del giorno lo strumento si ferma e lo dice, invece di cercare a vuoto per tutti gli altri film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.96/AVX-Suite-Windows-4.96.zip",
+                                                           "sha256":  "1d3d395951fb25c359a58b0c37ce7b0f4cd8fdb2699e4c0ca6d758816fab34fa",
+                                                           "byte":  12850658
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.96/AVX-Suite-macOS-4.96.zip",
+                                                         "sha256":  "5e9cf0434f60b6cfdfc92371fd5b665d9b3fa03744505bee3b27bf95d3cd5acd",
+                                                         "byte":  14983724
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.96/AVX-Suite-Linux-4.96.zip",
+                                                         "sha256":  "2b633c6338e67f70bd259328fa9d8c608509f0781cc51a16e5a6b7c8d66b1427",
+                                                         "byte":  12360960
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.95",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6295,5 +6324,5 @@
                                       ]
                      }
                  ],
-    "firma":  "qYOWcGlX+P+e0LjYeuxqyMEIz1PZq4FWswJDRlttqgHlguEWUph9VfZliFl1VMWJf0lFIhjuPTBWUB2X5v6+k+HYrNBWVEykqs1YzhlsWtw59d9SbT64uUNwC8iWeNuOJSNGQEzfkFHK/XWA4oz81IWRich6P4hhUhKCamOp+IRrKXh2nzc84DkmsOPNYVgq71ZlQzm5cnMg5TsrjSB0Wkm1qWKNy4QKRsATcyPn3gc5X1wimp0876awSibl3Jhoe37CSRn4b6tP3cfQrfcc08gYCGmXfgdNBOvaJuk5mrG+2XvUbJt3KY96TQ0AhHzUo3lrLQErH+gty/PPakeix8vMywcMA0jzUyGQ5mbVDne98xEhF8LpgMgIqw6ySXxpZMmB51PcdAwnloRi+jDG262MefWXcBm+u/NkzXZbCSGsHQ4X7pKQ57gocbPvpCR862EqrHIuL/1iiNHE34PtjwkoCW/KuTuLOFt5DvdhOZ8PT5IdCx47tsL+ZG4k/Tv8"
+    "firma":  "JZseZHAcwGcwBjGh0Ds+9xSA5hlTD48i+D9EP9xP2B/GnSXy75JBH6N26LyHE8IhAgp5YNqgKZUxgkSfMWvPWc/oBDjjgYF/zo+sOCEiQ7Sl4SX0P1sXHfsyqBgg0iSy82z9atNq0HB1/YZDm74ipTPWXVim5K9cyxI5SvL03ZT3ujVY0r+/LEOOemXHCigy6m/sjHmOeo4xSZoRGb/x68erb4RC3WxdtVaCNNvciJxQCN2OHAVB/Zhrq7BueP333L0XGJn7qCNJlg8Nfdw2Ow/6NusVgWs0qlZ+PPgVMloOosqSHMi20/EfMxOjlrLK0wSkKingIQlgSFpZM/7YHR/lEtPwaUWZRlw8Ba6hzdUoLJnwT6pJxv66+sir9aI/wrdGg5xlUkx1PS7+9LXdT8bvhQdCW+gWrBwxmZ1KDixIxhEm6mS8mbp5BqIqaLJkyAudO7VPRnZE9dtVYAJJfhGyCQZduHyUZeaHZHdehP5lNE4G9o88j5/bViKxKleQ"
 }
