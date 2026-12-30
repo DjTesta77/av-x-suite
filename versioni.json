@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.95",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli dentro i film: i sottotitoli di una variante della lingua hanno un nome più corto, «FULL POR (Brasile)» e «FULL SPA (America Latina)», al posto di «FULL POR Brazilian Portuguese»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.95/AVX-Suite-Windows-4.95.zip",
+                                                           "sha256":  "c12c4dc1457112a959e43203770bd63ac6f6cd76e01249bc923375dcba26992d",
+                                                           "byte":  12847346
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.95/AVX-Suite-macOS-4.95.zip",
+                                                         "sha256":  "6706c5f7380a37a1f10b4328d6b51b9772bed6043dbb173097e7ecb8c94b5730",
+                                                         "byte":  14980412
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.95/AVX-Suite-Linux-4.95.zip",
+                                                         "sha256":  "031aa2a48b0a3858d4aa59267b226703a41f0c0395891116657b27a4aa9e3968",
+                                                         "byte":  12357648
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.94",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6267,5 +6295,5 @@
                                       ]
                      }
                  ],
-    "firma":  "bEoj2qWmXkxEIVyeh0wzi2gFM22C0Ch1AO4RGriMYGuE1zE7Jfcnt16k6JFqJePglPzw9ggzUCDSnY135xQKhgIg5udb3Rw6UHnWdm23lST79p5DGD3sXTdsxRJhYdVSH80ELQEvf4JrD5MmVGC9LcoZDDpCvqytmmkCecUz1dFEdS+LDFp9KVSbtVhxS8ZwYGuTh+hY38rrTs2Nc6qOPXWcA8AJcfgPyHpDAyuZQYfVq5VP16ix8LmySuQ9S4qELekBHbjSYjTYdSEprJ+ETS37x4dISCIQ0trMfi0h3eh9nxzokhzKnG9QxoMPoYY4XxA5u5qA8jx4JvowYHvOJgAWfJ4n4Jv5OY+eM2RFIrw1xbZwVATccE4zCpxD1J04iPZW7RbHypw7uW36pcmaePQUBGWy9bWbx+QdpBagaTk++5XfDdfE3k5T7YVJUEqjS4iQ8gH4grt2sn74RQ6NJ2AZEj3OrJXqhFPkK3DWstlT8uhYXiKrCUkDhP1ONKWS"
+    "firma":  "qYOWcGlX+P+e0LjYeuxqyMEIz1PZq4FWswJDRlttqgHlguEWUph9VfZliFl1VMWJf0lFIhjuPTBWUB2X5v6+k+HYrNBWVEykqs1YzhlsWtw59d9SbT64uUNwC8iWeNuOJSNGQEzfkFHK/XWA4oz81IWRich6P4hhUhKCamOp+IRrKXh2nzc84DkmsOPNYVgq71ZlQzm5cnMg5TsrjSB0Wkm1qWKNy4QKRsATcyPn3gc5X1wimp0876awSibl3Jhoe37CSRn4b6tP3cfQrfcc08gYCGmXfgdNBOvaJuk5mrG+2XvUbJt3KY96TQ0AhHzUo3lrLQErH+gty/PPakeix8vMywcMA0jzUyGQ5mbVDne98xEhF8LpgMgIqw6ySXxpZMmB51PcdAwnloRi+jDG262MefWXcBm+u/NkzXZbCSGsHQ4X7pKQ57gocbPvpCR862EqrHIuL/1iiNHE34PtjwkoCW/KuTuLOFt5DvdhOZ8PT5IdCx47tsL+ZG4k/Tv8"
 }
