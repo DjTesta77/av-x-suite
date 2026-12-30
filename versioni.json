@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.92",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli dentro i film: nei film dove si parla quasi sempre un sottotitolo giusto poteva restare fuori con «non corrisponde a quello che si sente nel film» («Crooklyn», l’italiano). Mancava le soglie di un soffio. Adesso vale anche un’altra prova: il posto migliore, fra tutti quelli provati, è quello dove il sottotitolo sta già.",
+                                          "Avvisi: se dopo la fine di un lavoro sistemi altri titoli (con «Mettilo nel film» o «Riprova»), il riepilogo lo dice invece di restare fermo al conto di prima."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.92/AVX-Suite-Windows-4.92.zip",
+                                                           "sha256":  "a28ee412e0dd14ca7c44312edac03458e2c4c1eaaaba55c672c8f39fd8633761",
+                                                           "byte":  12836162
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.92/AVX-Suite-macOS-4.92.zip",
+                                                         "sha256":  "1f57e396ba03027216ff3ebd3c927d365fda0552d2769f6d9a59b3bea4577548",
+                                                         "byte":  14969228
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.92/AVX-Suite-Linux-4.92.zip",
+                                                         "sha256":  "6580ec01db812ad4eca99069c4c68de35a95c2c11da554992b91e258114c2f12",
+                                                         "byte":  12346464
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.91",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6178,5 +6207,5 @@
                                       ]
                      }
                  ],
-    "firma":  "jvWI14iIvqPoxoTHIS1s6g5Ie+EdGk41rGd8znlDsACbZvRwWgCF/++NwxoddyiWw3rg00kUVG4lEr8zEZXjlfB9Mq/GFn4dcMG18XPZO9E2jwb7QRwkQGWhtcd1n79DWZPkvbqSAui8o6HKTFdidLe4oC/bnZU8w1HUWnhxUaASwRYNrttVFPrQp6cWb5cCY7BbgYbJutwcxBC9Fni9Oz40wg/Vy0Y2UBWDto/yWrxDsaxFm3f29lFXieavgjSzsD8iPGcKadHT/X6PyXtdWhSJU8R/dPOQQgyWkZ9mDkb0aV2rujVQ9OZisBZVGuhDlkHc2o6FD4vioS3WdmsoFKdjVG/FiBrzaw8J19yGytBIbbp9TyQ9LbdWvA7HxCgsxsj2SONZlT1rTLTgMJa91S6q4Ckj6rDZeoIyr3SZCXC9VOQsMftAnZXWWHWAtmGqPXRY8h+OsKv4+rEvEA+UrODbBRCdTmeGrnhPqV4SukqhybTo0p7i6Kew4hVQualY"
+    "firma":  "vDHTsiLG0gZcLOeCcIu8yYXAAZxJUVmTh0nYyY983cdU74QSdLszHTtrud3Mt4DbGm9Uw9njismy8sHOSJURvHq5u3mZPQuKqbzvelW4Nx7RjUrJMo8Cpn6/fjk2qMJpbsLccfHw22yaItce4p1vAx8dA3bVq7tDORYGOsfLVQzhSDLPgf3i8lMOm3R+XLGGoNbW3oddPUG0Ptr03fJOzjF/ZYLQbJMRkCeIbWQrX1aEYnmvu2+8wV+uBV2MuSQrSrVs20nccUE7nXHjRzzo4MEqmMQNMilxArxcHeLq33KIXZDnXLnpx2BgH7SLJ1aFcUF1TiAzJFRcs5Njaz7JGXdH+y9odyegFNgxbQs4iuV7sLbv2rISLBXhUnv5Ei2w0Eny5nXSk400IREpxYPGTDhAKTIlJv9gvZzIvivmxE0ANOfHy6IKgQUyz3BJfqQA0TrFhG9QrsIp/PE4x27tBgPJHQOK+YaIHpuEzp0wMaR8avMsuOMYW6gTeVp+iOBA"
 }
