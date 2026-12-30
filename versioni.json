@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.88",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "«▶ Guarda» apre il film intero, con quel sottotitolo acceso, quando il lettore è VLC. Con un altro lettore, o con i sottotitoli a immagini .sup (che nessun lettore carica da fuori), restano i tre minuti.",
+                                       "Sottotitoli dentro i film: le righe non riuscite hanno i loro pulsanti. «Controlla e ripara» quando un pezzo del film non si legge (riparato il film, i sottotitoli entrano da soli) e «Riprova» per tutte.",
+                                       "Avvisi: «Copia tutto» in basso e «Copia» accanto a ogni avviso. Copiano l’esito di ogni titolo come testo, da incollare dove vuoi."
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli dentro i film, «Di che lingua sono?»: dopo «Mettilo nel film» la riga restava lì come se non fosse successo niente. Adesso diventa verde, dice che cosa è entrato nel film, e i pulsanti spariscono. Cambia anche nell’avviso.",
+                                          "«▶ Guarda» non partiva con i film AVI («Non sono riuscito a preparare il pezzo di film»). Adesso parte.",
+                                          "Sottotitoli dentro i film: alcuni film HEVC venivano ancora rifiutati con «Il file nuovo non è identico al film (video)». I numeri erano veri, ma un MKVToolNix di oggi scrive il video con qualche byte in più di uno vecchio. Quando i numeri non tornano SXS ora confronta le immagini una per una, prima e dopo: se sono le stesse i sottotitoli entrano. Ci vuole qualche minuto in più, con l’avanzamento.",
+                                          "Un file di lavoro vuoto rimasto accanto al film dopo un tentativo non riuscito viene tolto alla volta dopo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.88/AVX-Suite-Windows-4.88.zip",
+                                                           "sha256":  "b59714e84bcba7bb171a66524216477fcf0427cee1853ec1797480bd7cb519e7",
+                                                           "byte":  12827714
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.88/AVX-Suite-macOS-4.88.zip",
+                                                         "sha256":  "390a99d26f9e6dec3d81fa40a84354da01702907cbece29aed2fd907e685a4e6",
+                                                         "byte":  14960780
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.88/AVX-Suite-Linux-4.88.zip",
+                                                         "sha256":  "18757b26d77d83ee59b17e82c947168bf96ac4bb04d56c733b13b5638f7d4f5c",
+                                                         "byte":  12338016
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.87",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6061,5 +6094,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ynMnFKARYtpM02Wo+hAZZ+gvS//43uHOMY22aeqXT+s4bNxuXtH1i9d4oQkxZe8qEht1IHRSxdw7vG9cosl8Q/f83SoZkm61GcOs7ggHz+tcSREIIwtj7jY3aF7pyV1UxZaBmVHu4zu20irNvAhTTXduq9RfXJxLDDJgNjTBZBgdf3XHO8Uy6UudcRyAT3/dHOKvp8FcBJTAUSHMqJib6cmg8pjKQsCIqmddw3d2aPBv5Kggy0UK+xRcXUZ2FixI6WM7g80clljVyWMCxxdcAhlfxJph+EuVQ0TP7PVAABQ2141PkGsEUHnszUvr9CWEOkOQWYjvo2pwUDivAGvnZBvY00m+V5Gj+p3AW5FUclYNUkR/FJahNkKY5PlaSaHnPr7JnCuSCP3+ixosBe1QQio4tNwTYoDmCP90XdQ7iOef4HWZiUy1SuzcDD1Ojcausjp++DFGRtyp1h3WrxhVzQPH0Q3VTtNAsr1esB79EWPFHS0jdRsHc3AD2VUVdc1I"
+    "firma":  "UGkJ/uE/FDT3dwNTCZFw9wSsTt6A1p+cPhg9AaT9LvO31ioXH7lKIUt5nKB4+jk71ujyuICW91OsQnmBVvgILOKZw6XB9KKWibKFGdS/Q1vyRksPegBnSmoaYSqHbYksu3hObNBd0ViGzJq56BXXAzQ+X05zu76kCCyCsy4wziavSo+ZFd8YthzpE4aUuw0+0zILVDCb0wLUZ06BMb9pL8Jd26LSl6XOtUeJjhy9e+3w32YQ3UiinfLEwVXFoxM2exKS/roi3VL0zZ7cS2yPh2YA8TAWCg5/Yx7e2ctHI502H+wrwzc5rVd4/ORD0JIR+qzlaDdmxvy8CcD//bGyn/n1GbDvXijwV1Qot/9Q2zPcwMwAec3RjYpwRIxo5IbsCxMwpikRwCMLoS+xS1ef0P2ZwGjLajAtYOOp8SqdxwZLBtyM1g9zIuQ72rRk2LlV983IX6xDwbQUAgJj8uEwJLUOr9IkpJXrel9s2XQIU3oSXkSoIbDL0HtXR91sX+Pe"
 }
