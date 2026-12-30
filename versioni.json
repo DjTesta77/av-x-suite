@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.79",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Film divisi in più file: «Elimina questa copia» sposta nel Cestino tutte le parti insieme, con scheda e immagini.",
+                                       "Se un file è identico a una parte di una copia divisa che hai completa, SXS lo scrive: «NON SERVE PIÙ».",
+                                       "«Metti in ordine le immagini dei film» toglie anche gli sfondi e i logo vecchi, quando il film ne ha uno più nuovo, e le immagini rimaste con il nome di prima. Prima ti dice quante sono."
+                                   ],
+                         "corretto":  [
+                                          "Più copie dello stesso film divise in parti (Part1 e Part2): le seconde parti non si vedevano e non si trovavano. Adesso ogni copia ha la sua sezione con tutte le parti e «Unisci in un solo file».",
+                                          "Una parte non viene più confrontata come se fosse una copia intera, e non si può più eliminare da sola.",
+                                          "Quando SXS rinomina un film, il logo segue il nome nuovo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.79/AVX-Suite-Windows-4.79.zip",
+                                                           "sha256":  "4f30a5d263c9c9df81d5e7ab26b78775c2758b6a04f9b5fe7f0b6b13ea5aec9b",
+                                                           "byte":  12306713
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.79/AVX-Suite-macOS-4.79.zip",
+                                                         "sha256":  "13b596011f30ff6461647904b33ee1463275cf67f3248bcb0ee59c7522a5ce82",
+                                                         "byte":  14439779
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.78",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5795,5 +5822,5 @@
                                       ]
                      }
                  ],
-    "firma":  "e/AVNehbJsi+HZH7WNKEAeiTFdEJ4O6rx69vY3H2VxS5tLwyiH+JAqEnLoRXZA/JBDk+onYWj6/Yps9WwxJn9rmut1RHKvZ5xHAfTNCkQQfEHCBYlP9dGgqr+wkLyesJBYlZwn1xSLsj4nM6aLCNzlt8uJvMkYs6/n/uzhpDFAAFiUiceuDCT5BkoE0dJo1hd3MLsB+bJ2c0HjtoU2OVy66kZofoMN9Ml5Zw28iLJ//V2PJWqPwIBbPafDfVCYSgR0cug8gtHI4ixmX+iyExOv/bWDBk5uSIETzxff6Y0kn2+c7xppNGc5sJYzk/I4XTDUuYzd/3PN13JdGSIDU2hbxVEvXDjqniBokLY5cj1PK+R5F1Z4zjJTyoKUlnCfUZike4cuPN3TfoLHZFxWdKdiRa5t5CrzgcGx3yugSqP6OHSh7PU9aakvSGSQRd4DD8jxNMZKkCsrSLdgWcxy/xZAS7SdyOLMlZL0okRBvAZCc3L8/Vbo6ji9M6K+yvuKkX"
+    "firma":  "0bWAsAoPnjgVQ6sTcvlkWnDL9x9XdOjLulRIz9zf92Ju/t0T40fcmZO289xv9/Vu3EmFY4CuCqC7CaBRcRPa12h9sv8YW35NMwS6VQi1kNYBGu2maZg3/PqbT82dbqJS/kkPnSeMgCpjdvgrjZz8z5FYBs9qK8lbeSVrKDUfimq6H09DCpmMbDNrUkVnsUH9FYYavVyXy6y4D/14dTQEmXrVblaVMWy0FEBBP3Ibi5/gkD7lN3S6atp2xeXWQ875t613kINqdD7OK+6Zw+etDehQ/dOvP7Ci/h13Ag9FYFbM0GEeRKl2jmF73arAyedIAIS7UBk8CphCcdYMepYdugkHrsa/i1m8IECeFYTnmFFNvw/jwCa8jyNyFCkxKaHnIOFUxZdmXMNOOfDCBe71Hv8XCykqBiyU8TBIeRhf+Ia2bjuPD9I4Sj9TTpn+EyBeLczebQgQ3pPhmm3tu2aUTaQQxmJmKJ0wUxgBDc78wMGHQHx2OmUv6xca7uH/2emn"
 }
