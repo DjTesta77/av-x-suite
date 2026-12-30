@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.89",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "«Controllo e riparazione»: quando premi «Nascondi» resta nella barra il pulsante «Riparazione · titolo: 42% — mostra». Un clic riapre la finestra. Se finisce mentre è nascosta e non serve una tua scelta, l’esito va in «Avvisi»."
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli dentro i film: quando i numeri del video non tornano, SXS confronta prima il video così com’è scritto, tolto quello che non è immagine. Se è uguale byte per byte non serve altro: un minuto invece di un’ora. Solo se non torna decodifica il film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.89/AVX-Suite-Windows-4.89.zip",
+                                                           "sha256":  "35530a6607bc7099e397c3a74b5b76637bfc64264bf618ceeed91078096ff1b3",
+                                                           "byte":  12831074
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.89/AVX-Suite-macOS-4.89.zip",
+                                                         "sha256":  "6ba428646d2c5533139ba5d8c62fe0286ee83b3c25515ec04feb6be16e7b0275",
+                                                         "byte":  14964140
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.89/AVX-Suite-Linux-4.89.zip",
+                                                         "sha256":  "10d67876db359157157986ee432e73ba23cb5e84f03ea8a79d64fb2b9c24dc0d",
+                                                         "byte":  12341376
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.88",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6094,5 +6122,5 @@
                                       ]
                      }
                  ],
-    "firma":  "UGkJ/uE/FDT3dwNTCZFw9wSsTt6A1p+cPhg9AaT9LvO31ioXH7lKIUt5nKB4+jk71ujyuICW91OsQnmBVvgILOKZw6XB9KKWibKFGdS/Q1vyRksPegBnSmoaYSqHbYksu3hObNBd0ViGzJq56BXXAzQ+X05zu76kCCyCsy4wziavSo+ZFd8YthzpE4aUuw0+0zILVDCb0wLUZ06BMb9pL8Jd26LSl6XOtUeJjhy9e+3w32YQ3UiinfLEwVXFoxM2exKS/roi3VL0zZ7cS2yPh2YA8TAWCg5/Yx7e2ctHI502H+wrwzc5rVd4/ORD0JIR+qzlaDdmxvy8CcD//bGyn/n1GbDvXijwV1Qot/9Q2zPcwMwAec3RjYpwRIxo5IbsCxMwpikRwCMLoS+xS1ef0P2ZwGjLajAtYOOp8SqdxwZLBtyM1g9zIuQ72rRk2LlV983IX6xDwbQUAgJj8uEwJLUOr9IkpJXrel9s2XQIU3oSXkSoIbDL0HtXR91sX+Pe"
+    "firma":  "sxsiAMwGpTUj0S2sU+Z8pJdqw/PXDkRpZHkZnMnUy0wGeMwRcPFeF03aUZ5PpIkltrogOKFY5i0p0e/c22A5KmG0rShhkM+JqLywSRiDNJ/ttdBdP1wR8R4fUEGMWLqjM65lzMib1FG3ZNeKBLYwp7B88pANkPvuh5U6o57p3ulGDsXIHnKibjtRAvI5vOmE44ZlQijDYGBrR5pOzv4Em7pHGXRrfGLdXEc1nL0IFSnDAuOD4So4ZUvUYL64yc4wbSSDK1cP/qfcjaT9qVYRiLjTVJaOLq1dZUCyrxnH2n17HCzHhucA8+mDIuMfs7zQaTM2hBcF2hv2hVozt7aZICv+Rj5fXy4bRu/jn5ehw8ZxWKe45ufo2X92sjxFB+96cTEGkB/G0xIzNQ6fqKAIiLco5tybtGtvwW0DiTwmrfCeVYQ5eCUAFIqKK3bcqh8jKKsH2pZvf6zHWxy5LBuUmYEx287WYsPdxUcBV7KyOGGL6OI5VSMZdhpIghQJiLqa"
 }
