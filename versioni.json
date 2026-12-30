@@ -2,6 +2,31 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.84",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Avvisi: quando un lavoro finisce e non c’è niente da fare per te, la sua finestra si chiude da sola. Com’è andata lo trovi nel pulsante «📬 Avvisi», accanto a quelli dei lavori in corso: un clic mostra l’esito di ogni titolo, e con «Ho letto, elimina» l’avviso sparisce. Le finestre che aspettano una tua scelta restano aperte come prima.",
+                                       "«Togli le lingue che non desideri» prende il posto di «Togli le lingue fuori dalle cinque»: prima di cominciare scegli tu quali lingue tenere (per esempio anche il tedesco). La scelta resta per le volte dopo e vale anche per i giudizi sulle tracce «di troppo».",
+                                       "Raccolte in Plex: dove Plex mostra un film o una raccolta in un altro alfabeto (giapponese, cinese, cirillico…) SXS mette il titolo in caratteri latini che ha lui. Lo vedi prima nell’anteprima."
+                                   ],
+                         "corretto":  [
+                                          "Audio in controfase: la riparazione non riusciva sui film in AVI («L’Investigatore Marlowe», «Colpo In Canna»). Adesso li ripara e li salva in MKV."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.84/AVX-Suite-Windows-4.84.zip",
+                                                           "sha256":  "a49dc698eadf7f8adc5e3d208a414155f4cc9a05d4f8b2c1391352442f9194b2",
+                                                           "byte":  12777500
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.84/AVX-Suite-macOS-4.84.zip",
+                                                         "sha256":  "8df98c9c745165ae832711af848ab0c8d9870470d5f2f1af71eb8fae593ac37c",
+                                                         "byte":  14910566
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.83",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5949,5 +5974,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Tc+n5J1eWtmMGAT4QWrGS/BNKy8omGwsiEOy+jGuLazyU923ghkKRpl3rNNxO9K9obZhvei35Ufi8Np1etXm+pxpqeMVhXAgYmrGUuVUswO3c43uAGnWNHpwnzCZCW2oAf6DBPZ5B+MOuofPyw53bN8sZycWVnQKGwH8ZnlM/9szfm2lg6w4Njs22DvHcapqRwTFmU5cR1jW90jYw1uQXPFS7umU11IGAymaP2bXLBPilcssNRcFx5cyDRhTZ/O5/EJbTDDlMmKivMZ+wsp2bzk2+RD3SapBCkR2PoX3C4pDfgKDqNZZYyb1P07MIb78z/qBBUwfKIdyID2iIMdwpqXqyYfmj+SswgfJ2Ijyw5tJl6RDnET19BH6jHULG19pDENAHJKIFUlYunTEJ9jzaKOpi6XAlJxg7PcJ/TuBKy08BmzNoU5AG9LNcDSmaAXxmS0num8G7YHiNmecNfqxmDg2KMmpGlk0tVnKRUxAfiasKAn4e+MyFPv/o0Hx552W"
+    "firma":  "jIGJpqa6mhFa9/J6ONNSRWh43bvmvx1dBWS/PvaPd0/nQ0mzdew2M66HAm/jVnADTyv8bSvjVxSKfeV6RNFqtEjZ8L3SDVnGG2ZWm8E/4fv01pHy23U9yXTVnarvwzaDvs69mkjt6/Zuf6mRS2PiyJe0nsRbt8DYKWQYKlQAd5wH9X2g2sFy+XCuDfoVPMbRSavdJ2ukm7P5DGlJ3H8iudL92so4CZZ+exkALwy329FJ2ws2q08cKWIi2WcIemfA/PCg2eaSpQwb+60mSTgrmqdpf67USTkQ9p5CldBDHPsrBegKWqeUMszcXMRWsBb9mrOKK0EGgEMNa8h1gWMGXMEkCdvpU4xUqwblY9yNyOnvgh8F0n+c+xhYncnBZryGc2GfHPpO1Chb22NejURDWtZce0i8CYB332oMZbf8fG5Dx4TP07CcxHgGGq51f8XsxEFE1de4cg7gt+IKCGdOcjgvIiIkz/YEvhp5ri9ZD1Xd9n951qLvWhQTaNcSX0vl"
 }
