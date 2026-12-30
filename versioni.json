@@ -2,6 +2,33 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.78",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Prima di dire che un film è incompleto, SXS ne guarda il finale: se trova «FINE», «THE END», «FIN», i titoli di coda o l’immagine che si spegne nel nero, il film è intero.",
+                                       "«È intero»: se hai visto tu che il film finisce, un clic toglie l’etichetta e la voce in «Non riusciti». Il pulsante sta nella scheda del film e nella riga."
+                                   ],
+                         "corretto":  [
+                                          "Film interi segnati «INCOMPLETO» perché TMDb scrive una durata sbagliata («Una storia americana»): adesso vale anche la durata di IMDb. Quelli già segnati si riguardano da soli quando apri la Libreria.",
+                                          "Un file che dura più di quanto scrive TMDb non finisce più fra i film troppo corti.",
+                                          "«Film muti»: un film già riconosciuto con «Riconoscilo» non torna più nell’elenco al riordino dopo.",
+                                          "Se l’anno della scheda è un numero preso dal titolo («Westfront 1918», che è del 1930), SXS lo corregge da solo, nella scheda e nel nome del file."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.78/AVX-Suite-Windows-4.78.zip",
+                                                           "sha256":  "bf6610eb258910bd935fcf63e1b09b6b15b6060bf0f250357c9ab7ecba259f52",
+                                                           "byte":  12298154
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.78/AVX-Suite-macOS-4.78.zip",
+                                                         "sha256":  "7641b7df48e78b10fd470cc74a5d5b9304ef334925a264e690aef8ddb70fa72a",
+                                                         "byte":  14431220
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.77",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -5768,5 +5795,5 @@
                                       ]
                      }
                  ],
-    "firma":  "aZ6rwUVtIfbQUgtOqzzOujWDjdU6XwramE9I6p5rEc16yTJdIIYCMPuWkL2CIiN652tg6vQqYs560BUj651I+d8O5edxOEtUwDHVGj0pmXWQpRpxRbiPwSWW+Vrisbg/RwkMpGYRTDgr78JLQzbfxBZ7jeZ3EE7yMExaoVsEb32LvLT1nBWCLmewQdEGEG658IsuLdkLYpHIjFxxXt/XMlmHGRSHH8Wl5tcv+c3j8337FuuyQQoBF7oYcDpAXSVfcs/ZmWGEqE0hd1ZzKdSptE3vei34dYjZn0GfcdcKxw+RsPSmHV2pohzx3xzkqWG+MnZm/oJFMHgcvZi1PADhatCyvpaCTYfZizb5iNVJgS6gWXQ3Z4ewFLNJcAfAZl9de5rDdRpfSFVOMp0MR1TkgdSeMZhiBEgzgFrYugnkWvHMvmFsdkuN8IV7M7TpDyIWTBjgLXkFS2HepHj/IqtPnnsUoZimmkoujS1v0N+EQZ0Bg7GoIhSv4FEtR8QDI30i"
+    "firma":  "e/AVNehbJsi+HZH7WNKEAeiTFdEJ4O6rx69vY3H2VxS5tLwyiH+JAqEnLoRXZA/JBDk+onYWj6/Yps9WwxJn9rmut1RHKvZ5xHAfTNCkQQfEHCBYlP9dGgqr+wkLyesJBYlZwn1xSLsj4nM6aLCNzlt8uJvMkYs6/n/uzhpDFAAFiUiceuDCT5BkoE0dJo1hd3MLsB+bJ2c0HjtoU2OVy66kZofoMN9Ml5Zw28iLJ//V2PJWqPwIBbPafDfVCYSgR0cug8gtHI4ixmX+iyExOv/bWDBk5uSIETzxff6Y0kn2+c7xppNGc5sJYzk/I4XTDUuYzd/3PN13JdGSIDU2hbxVEvXDjqniBokLY5cj1PK+R5F1Z4zjJTyoKUlnCfUZike4cuPN3TfoLHZFxWdKdiRa5t5CrzgcGx3yugSqP6OHSh7PU9aakvSGSQRd4DD8jxNMZKkCsrSLdgWcxy/xZAS7SdyOLMlZL0okRBvAZCc3L8/Vbo6ji9M6K+yvuKkX"
 }
