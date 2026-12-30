@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "4.98",
+                         "data":  "2026-12-30",
+                         "nuovo":  [
+                                       "Una fonte in più per i sottotitoli: SubSource, gratuita. La chiave si mette in Impostazioni, nei download dei sottotitoli, accanto a OpenSubtitles e SubDL; il pulsante «Verifica SubSource» dice subito se funziona. «Scarica i sottotitoli mancanti» e «Cerca online e verifica» la usano insieme alle altre."
+                                   ],
+                         "corretto":  [
+                                          "Se SubSource chiede di rallentare, SXS aspetta un minuto e riprova: non ferma più tutto il lavoro."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.98/AVX-Suite-Windows-4.98.zip",
+                                                           "sha256":  "dae59115106b8ace7c9d53a1e19fd888890832da0d94940678695840a10c58d2",
+                                                           "byte":  12860609
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.98/AVX-Suite-macOS-4.98.zip",
+                                                         "sha256":  "0e620d3fb31a6e6cb0a7fac0330ab507fb1ff83fc6128e1cca52630592b9a0c5",
+                                                         "byte":  14993675
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v4.98/AVX-Suite-Linux-4.98.zip",
+                                                         "sha256":  "5803a55765f4de0b43a7985206248bfc78fb7443a0fb838c7b39e7754e98add9",
+                                                         "byte":  12370911
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "4.97",
                          "data":  "2026-12-30",
                          "nuovo":  [
@@ -6352,5 +6380,5 @@
                                       ]
                      }
                  ],
-    "firma":  "JF/294XxAJD4lmZpwfHSUt36Ujj4+2RBdaaoo6GUbFaLzwWuirTHxKNG8Hx1yjWH3rjAXAc8MZOt4FOTCP9m2w9Drtrk520ThA8hJu/dnTgY8NBA/5BM60Qb+TFX9du99FCZRFSI6Jffx6RGC3mmrXPYm5jvDvs1+/nijdujRuD9gRGGANyYPlDDVG99WwVNxCzua1GtHu09Kmy7hTV8jUIj/2a/U/YhE3fXBV6d4NVfHMJZqDxT/GCCw5v0mw0Juw/N4aKyRdbVWBAtSZzsfxcrcfzLMRiM+uEef/OQD29yYUkGFTz3BQikbgafnmH6cSWUpm2k45+5OzJXfNituWUJDgX1HxFEDpxfm/lFjpxkWubTujTABkOZkJe7zNNQxyk4f5r3a//6E62Zk+iBW5NFYyU/EgFopX0a+sLrpNi5mDyfzHO1/s9dSAINKzOHmwope/1+sPerh5CJCc2ix7ni/zzzHSAYUtnOvHzSIcM9Z2I1EtSa1929x59J14g1"
+    "firma":  "a+Xg9lhVm9dEM3T1UFg1ztQNp4PgoKeGnoRCq2h29oMu/mjizELfa80+G89pn6T6AKvzxIwpHSJ6WLtw280o96bSgsDJ1Kma/d1R5hJk+2/2hAF84ooW4aJInf/IUVUvpbS4A1su1QM7hC9fHm48qeMm12AXGCpZ5GBGdhCrK3/9EI/p67TG2C1evt2mXHyNtSUV0rnOs8pL9updlZs42GMtnnm3TVtyAa9kfvgGKurOeIrbJ4WXC1+M02Uif578JlJAejHsxeGRSwrWTqhZJEd6t2zg32/JFJSTjnKpJVNKACgVS35CfdAynDor+z3Ra1Ez75vsb2TBHOOGOff1OosQaqpmMs6aH/Y2mwt9tC/It+etGETHCd2G5Q9uP5IgTuDx8t9AGYvGZlOUG0Rw1KVeAIK4Tg2VUzJa63j/vZV8j5ypk47rgSj+01Nxx3hgNWCT3km8RFW9MRLUDmU3n9TvCm0sWF3NvcmRjTN/QiRhWzCaNch9b7Uf5BFzMIn4"
 }
