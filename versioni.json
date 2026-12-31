@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.21",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "«Ritrova gli altri film…»: non serve più chiudere e riaprire qBittorrent. I film ritrovati tornano subito al 100% e quelli che erano fermi restano fermi."
+                                   ],
+                         "corretto":  [
+                                          "Motore: quando le immagini hanno già risolto i punti dubbi, il passaggio finale con l’AI non li riapre più. In «Dark City» i punti da controllare passano da 5 a 2.",
+                                          "Motore: un cartello o un’inquadratura diversi ma della stessa durata non fermano più il lavoro, se subito prima e subito dopo le immagini coincidono («Splatters»). Lo stesso quando accanto c’è un taglio ma le immagini sono uguali fotogramma per fotogramma («Cop Land»)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.21/AVX-Suite-Windows-5.21.zip",
+                                                           "sha256":  "20e87339467ac4aeca34462088acb8e813d41229cc3ecc150653b3d096da6dee",
+                                                           "byte":  15425981
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.21/AVX-Suite-macOS-5.21.zip",
+                                                         "sha256":  "1511926e957b97912a8b44cb53c5d874bd8257a6d9654624fc7f63da1ceb08c1",
+                                                         "byte":  17559047
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.21/AVX-Suite-Linux-5.21.zip",
+                                                         "sha256":  "fe3222de0d6f9991d9d0814498f2bf64304f533598282e56072c385cbc37b407",
+                                                         "byte":  14936283
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.20",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -7045,5 +7074,5 @@
                                       ]
                      }
                  ],
-    "firma":  "A76V4bU+xBvBH5j6ZdP978jTnRgLKoBnT9IQmDsHHcd+k9fDhtQ5QwNAUD6EJ95pMhBulcOj2I077GsBlkW6yCcFE+QmYxFNQkmIOXtlPi5l0NKAMeLdflcdLoGzgj1lQCUTkASEGpVXOKAeJdhpe2e1rMPoC6hYPeoTfLQdJGKALu1SDVYS9ZDclUUaapDcgRIDDqXqFdJ9gERHm56NDFSLgj9NnRiS1qV2C5rCYe6v2kjmprmKYCA4KoVUoRELXE2cdeafTuDov0poqgWwdvM+zoSkYEavWA8YW1NWgaMSEqn6frC9Du+ahSbS+0g6EqF+HQHNIvV/9nJhlp3qXbtOrvy0SMmqlU34LYK+QlE8UEuWQql/a5KANPO6nzJv9HVjdbsMWa5Y4Ekpfx39GXUlkiVkbPfHNVBuAIKzZDnCY32baIWbmVzvKIrhnUQgG9AhppflNHqPzivnQNnpsBZz4BCRIJUr8wMOeiPZQDB1/Lp7o2sUjDB2VaEHUxi8"
+    "firma":  "xCfxx82QwqdjQ149JnNKLvxjpytI6siSSrkRbCSeyiD86Y5VFbzmFQtOtT+2yGIkQTNZrhM9l66uoMxZBlMBBI30wvB7L6P7pIbxilbSxEVrL7V0/jln7O6ju6kie9l5apuCnCBJJjyIrOVwMfsAwddk5EBSfQRLGJYb25vZzdBVjSFYkj21lzQTeBaOV3BNLtI7e9v0LbimCEOnCym0bhdeDrzb06vOORlTWLlMFQFlv9gRIvj2KAaT4AKO1Cj6Hvw/QeAKM23XORWdEviVcXafBLSYGidiVudOBVnBqwHTQeIr6Dor2pleMKHfXpaFi7Key+4UbVbMWN/GZPsl8/06kkzq6wl40UggSc2BBNZzJAWb7wRAQ9tc1JmnhqHzTmnYj7OT5Tdf0CM6z4H25YrusQoXDV7B99Wxiy0ZxQWrS81HGlbDn3iZcNCB7Spq7JID1AXOR6DqoRByUoVaj2lvX13bX9HbvkOJmzpLRtaXwPnGL3ZwfzmE+onoar75"
 }
