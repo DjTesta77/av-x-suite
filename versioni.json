@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.20",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "qBittorrent ritrova anche i film spostati o rinominati da altri programmi: in «Strumenti», «Film condivisi con qBittorrent», premi «Ritrova gli altri film…». SXS riconosce ogni film dal contenuto e dice a qBittorrent dov’è e come si chiama. I film non si toccano, e i torrent non vanno riletti: basta chiudere e riaprire qBittorrent."
+                                   ],
+                         "corretto":  [
+                                          "«Strumenti»: un’etichetta come «2 film» non resta più quando non c’è niente da fare. Prima ogni strumento contava anche film che poi non toccava, per esempio i nuovi arrivi. Ora, quando uno strumento arriva in fondo, i film che non può lavorare escono dal conto e compare «✓ fatto». Se il file cambia tornano nel conto."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.20/AVX-Suite-Windows-5.20.zip",
+                                                           "sha256":  "5f1b1483033d015ffc73a71f1cc889e3f4ba2b146ad6a0cde139aab20bd4b15c",
+                                                           "byte":  15423437
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.20/AVX-Suite-macOS-5.20.zip",
+                                                         "sha256":  "b0f885e891e72cf68af3d5e2cb0ca321a21ee9f4e595a55fc00f75808fb29f66",
+                                                         "byte":  17556503
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.20/AVX-Suite-Linux-5.20.zip",
+                                                         "sha256":  "ba6b7fb91d47ff5b194aa929cc57f6d5edf5fcc55d9f8d43d334ff77d0ef5334",
+                                                         "byte":  14933739
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.19",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -7017,5 +7045,5 @@
                                       ]
                      }
                  ],
-    "firma":  "jc3K2DgNZTZQ17rBoYBk5xn9xczfFyF2If91iCOKVbR9iE7E/5tUVaRy5nil0vxuY+l4+D7jRNcsoQY1g1fpZT8o7P0bsF/yRb5wCvmvdYt7ZfIpVlqRtXw96YZN6qiDN8WBkDnM7joXAy0qDQ7JK7sdSnjPn/s3Uv/qg1J9t7AuI2xFpEQIfZmeA33sz1hfOeGTTxbaJGdExG3ZPdI+EJOfo/ouA8qM1jvtx8SSzOqT4yMYBfNbEdWVAngHMBw/y/Zpz/i8xQAQlKSlm0mqEE58EsAy2wttPMFcixS0nmq1P+0TV04jILjIX6Ybq8mBZddPizlfX5MBNlnCG27tejCN9oU7ymvwtwJvQyyY3332vIi1qANUWRqPTcCQ1ZfVAdN3NhUrH/eqHC4g8BJGlw4DmFZwB2dRTGaomk4vuGG/aF8Rosv9acLtinIw6Sf10325JEVKtcA7I/YlEHYgKL0zFWMDnu9OfhCBuW23xNBGZyA+9g/uwzSQFvCEt5g4"
+    "firma":  "A76V4bU+xBvBH5j6ZdP978jTnRgLKoBnT9IQmDsHHcd+k9fDhtQ5QwNAUD6EJ95pMhBulcOj2I077GsBlkW6yCcFE+QmYxFNQkmIOXtlPi5l0NKAMeLdflcdLoGzgj1lQCUTkASEGpVXOKAeJdhpe2e1rMPoC6hYPeoTfLQdJGKALu1SDVYS9ZDclUUaapDcgRIDDqXqFdJ9gERHm56NDFSLgj9NnRiS1qV2C5rCYe6v2kjmprmKYCA4KoVUoRELXE2cdeafTuDov0poqgWwdvM+zoSkYEavWA8YW1NWgaMSEqn6frC9Du+ahSbS+0g6EqF+HQHNIvV/9nJhlp3qXbtOrvy0SMmqlU34LYK+QlE8UEuWQql/a5KANPO6nzJv9HVjdbsMWa5Y4Ekpfx39GXUlkiVkbPfHNVBuAIKzZDnCY32baIWbmVzvKIrhnUQgG9AhppflNHqPzivnQNnpsBZz4BCRIJUr8wMOeiPZQDB1/Lp7o2sUjDB2VaEHUxi8"
 }
