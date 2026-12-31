@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.02",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "Sottotitoli a immagini in altri alfabeti: SXS riconosce ebraico, greco, thailandese, coreano, giapponese, cinese, tamil e telugu, e scrive la lingua da solo. Se resta un dubbio manda all\u0027AI le immagini delle battute, non più lettere lette male.",
+                                       "Quando deve chiederti la lingua di un sottotitolo, SXS lo scrive in evidenza e ti mostra le battute come si vedono nel film. «Guarda questi sottotitoli» apre il film proprio lì, con quella traccia accesa.",
+                                       "Coda di «Donatore + target»: sotto le due colonne, al centro, c\u0027è il riquadro del file finale con tutte le sue caratteristiche."
+                                   ],
+                         "corretto":  [
+                                          "Le lingue sbagliate finite sui sottotitoli a immagini per colpa di quella domanda poco chiara si correggono da sole, una volta, dopo l\u0027aggiornamento.",
+                                          "Per i sottotitoli non viene più proposto l\u0027italiano solo perché il film è in italiano."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.02/AVX-Suite-Windows-5.02.zip",
+                                                           "sha256":  "c8ce36b402093a673535d9e973df687dd7575a318eb454d9578c21c948255170",
+                                                           "byte":  15159155
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.02/AVX-Suite-macOS-5.02.zip",
+                                                         "sha256":  "3b953f80232c1c8d0009e9032faccc42a18acda81ffb3c51d86fdff77771555f",
+                                                         "byte":  17292221
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.02/AVX-Suite-Linux-5.02.zip",
+                                                         "sha256":  "8c1672e11d7d77d296e4319c5a92f4e81183455ae477cee6dd2e9b494280f77b",
+                                                         "byte":  14669457
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.01",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6474,5 +6505,5 @@
                                       ]
                      }
                  ],
-    "firma":  "HtAf1JsVxUQQxoH58tf1TtCf1/AulaaSj+VZ1G/QcZq6tRr5d6HA8fGfrZIxJq09716+7rq8JblLXJhz7FUvynR/YEKszQJ4TQSjZSSO9aMhHqUutRKyTIUOIm6L+OFVc7Lbdh3uQkKd5isM5H9wAgZyCqG+OAhNVq6WmNcpT4HLU0WiFKy1qifJ0dIwLjvfZ0uFKft7bgwTmCYc9mEbJehMCUemdJGsS616hxvyxuVNdSot4AvHapI8PYyXPCEKjPJzCeXHbXJnhlnpaBkicrH8SIQJU5cKdLNck6ccUnMzqzAKBOWZEhzV2j32mmMAMHINQ1oR76k3s7XR5BYyekMrJ5tolpfeUDPU55q+eP0FXIPZ3zIKU4ugCZXeRoPy1uzTiP9TRMFO828Isd8QfXoLIzDNWwATF6v3jIeIvWoo9lGV5vej3NlefP8CwY2N/2R8spu5WiBTW5dqNQfilVfmGtb2nWetJIAx7XtdA6+alvrNPCbQJ3njeZNPp7PD"
+    "firma":  "Ov5WG2DE4bO4FXvBooamgtv2bp1m4BSbluKnNPFG6zSsbi2HRXNBv46rrMQmntH8+02Yd2iqWISLdk4BAUM8vxT1W9sYclc+ekzd+mtcXdCN+tdGoDWfRzDfRf1vf62ntKr06MoQd8KpvVT3GzYFklMIGqVB4j8jFlL7cMl1ZMm549tREwPlUjyL7DYk5wqdT4DJX7Y4mhRu3xz/rh6QI7BfHFrOOo9uav9tL6x0Aq9y7PgOKG9PfbwWmgAgbV4qDeJELTaH7KWj8pa4S+l7Gu5Y3CsxvkkIGx+4QQS8JOil2UCD1IBG8ldP5ukIPlG02axNVy6bx8K58b0MsBHYgXgFSa/UfYjHK91JVCnKl9xezAbImUUgYNdGs3gkwSjQi8phnNGNmOerxsmz5Ru2M3Tl8lwJoiaSbXBLoUlnbw6+dmZ7JBRgkgs3NnGBpT/cHTwKg2s9RBO4pK4QHlvgP3VJOOCtV4WwE9fWJ8YfEhlguUaBJowgQRLoVQvTitJs"
 }
