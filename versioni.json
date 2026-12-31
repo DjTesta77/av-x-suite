@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.13",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "«Lingua nel nome»: se il nome del film e l’etichetta dentro il file dicono due lingue diverse, adesso decide l’ascolto. Se non è sicuro, il nome resta com’è. Se è l’etichetta a essere sbagliata, SXS corregge anche quella («Appunti di viaggio su moda e città» era segnato tedesco e parla inglese).",
+                                          "I nomi cambiati dalla 5.12 si ricontrollano da soli una volta.",
+                                          "Le sigle che non sono lingue di un film, come «Sgn» e «Vor», valgono come lingua non indicata: SXS ascolta e mette quella vera.",
+                                          "I registri degli errori e delle sessioni non spariscono più quando SXS fa tante operazioni brevi di fila."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.13/AVX-Suite-Windows-5.13.zip",
+                                                           "sha256":  "805e45012f5f0c6ef2a84f67e7a435891c9cc95bdab80a75eddd39abe3c740ec",
+                                                           "byte":  15315488
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.13/AVX-Suite-macOS-5.13.zip",
+                                                         "sha256":  "abd724dacb76c993e86f3146cc9ff3e675d8b938f510f179111bd642d8244db5",
+                                                         "byte":  17448554
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.13/AVX-Suite-Linux-5.13.zip",
+                                                         "sha256":  "212aecf6991eb84f3d0e48d98b68428dbccd94f6fc8ed179e656760c721fe0e9",
+                                                         "byte":  14825793
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.12",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6807,5 +6838,5 @@
                                       ]
                      }
                  ],
-    "firma":  "x7bN0mepVMxGa1pMppGZI2bBbCQRCj3ks1+2ncHamY1JL3666AHeneGcOTbyeCUT+VHBDtwADSEHtceoUIYu5Xl3DfZKuXE9J0wZfBFeUyRWyfvfCLQfG740i4TaMqNhJ5eA6uNv+/sZcpHSige4YfqsQS+/K+m/xu1ZnMqy1a2+xNKy8vQFdoptLpE+dcAVMQbE+7dL+7YmOGFCcs108k7sQqImu1Hi7jpHbN1d/2lV0iNohm41NYYOsD+nWBitwmhIL6g4QIyi4eGgHXx2Jq+Oa30/CpYcDotJQ97ZSBbI+WlJquHpyJbC1uKYJxo5vWoa6mFR9a3UnPz9ePYtMQC4eiFcbaTKC9TkMJcXLWyfGXwKoArS2RVeIblvOz1UYL9NGkBTgYmAApJScNzXzkG20mJbmWARhPF9exHcMEs4lXf91DCBJJeJ6gIXbZKvbQMl4GXvNBv028v+6soU5ETU/Xv1qRt5qQx1AWTd2X4DoO3rYpP0nj1iq2pkzwxH"
+    "firma":  "vFr13/GrngpdpHP5MD8hvMB1VuCfk1RmUqJuGTiDX3oV52gvDH0T/bSKN2nb83tpYD8GsKOhvTQhlccMEEAHSMotlh/OgiDRQfkkv0YhtSvTSBK0ijw2dz+si06cx6z86fl/LH+wjEOXUe+YrixlHTa82aKt98yrO4uYdR0DMemnxJYUtIh/A7OdoZEqg++cVYcc1nn69gpQE4HyGXwNAqoZ2Oc1NdDMsPbH4CbHudGlurstJUKhdeGnqI+m0yFxdLKrvscTUrEzPPx45Pn2IwbgVoIsIudIvD5dVlSAhpRy3WLKA1LIsXczZe4KUjqkvLRROCOMG2SvA5L2Gx+ctlU9YVdfMOmfIZVt2v1GQ5WeCGrLWQHwDQ2Nhp91FI+QcZNGZNS6nf7a3PIvgyViYv68yKHaQsL6KJDpdV22eNuBSuf10R9AF5hLxK+9fkgL27YwlLKG1YSsytDX76O6WD88xPPYAyigJUWqAXQfdwLUR/gJ+3My3wCpochNMBmh"
 }
