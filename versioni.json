@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.04",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "Il tuo voto: nella scheda di ogni film e di ogni serie ci sono cinque stelle, da 0 a 5 e anche mezze. In elenco le vedi sotto il titolo; ci sono il filtro «Votati da me» e l\u0027ordine «Per il mio voto».",
+                                       "Preferiti: un cuore sulla locandina e nella scheda. I preferiti stanno nel filtro «Preferiti», e i film anche nella raccolta «Preferiti», che si aggiorna da sola.",
+                                       "Se sposti dei film da una cartella all\u0027altra, tutto quello che SXS sa di loro (ascolto, inizio e fine, lingue, difetti, voti, raccolte, coda) li segue. Di quelli eliminati non resta niente."
+                                   ],
+                         "corretto":  [
+                                          "«Apri nella Libreria» toglie i filtri rimasti accesi e apre direttamente la scheda del film.",
+                                          "«✕ Filtri» ti mette subito nel campo di ricerca, pronto a scrivere. Se una ricerca non trova niente per colpa di un filtro, SXS lo dice e la ripete senza.",
+                                          "Una cartella della Libreria eliminata non viene più scambiata per un disco scollegato: SXS la toglie e continua ad aggiornare l\u0027archivio.",
+                                          "Con un disco scollegato i suoi film non escono più dall\u0027elenco quando SXS si aggiorna da solo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.04/AVX-Suite-Windows-5.04.zip",
+                                                           "sha256":  "051ca59834450a06e84885794bebc02d1a3861301d77f632923de5182e74fad1",
+                                                           "byte":  15197474
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.04/AVX-Suite-macOS-5.04.zip",
+                                                         "sha256":  "dffae77789ceb072dc1d185760935e6fcbaf5b4a4755701f2980eacbc668cda4",
+                                                         "byte":  17330540
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.04/AVX-Suite-Linux-5.04.zip",
+                                                         "sha256":  "3a49312c9f31f4fcecd5cb0a2dc7959584cf07e72891fdbb668c877d43133af5",
+                                                         "byte":  14707776
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.03",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6533,5 +6566,5 @@
                                       ]
                      }
                  ],
-    "firma":  "okn71DSUOcho8Kr/IWf3+0HGGNz9mQhyMn1Y5wbTeBZPiMt3lVf2dtBToHU5Y9/yKkV+tzxySzS1uI8ynNIOFQL9AEhBcYAd+IK7/mdtSx0J7ndn9mkzElfkjLI4E4IHliklM/jdGzCRpgxWqMN/LFaDJtxfuPsTCDKk9w5PtzI20GHBIKNEYAy18e3tcqIBsH9eRUD8A2tbkGBJyOGmbkDndiaWC9PLO3eJCidGHYreClOltmgpHPWlAcTmI4oj7KZR/eyyxqSjvt3nKhA+zlETUv45NvO1fY9qe2eRpCEj1QlsfLJejZ8DvigyUmwGIE8b9LIuhgUAUGWKvjosfSBls8NIMwVpDYj3CyHtTcZHA7jQr2WZoSv0U9+OFQQc0Qg2ohWNOUhjXaGLYcxfryOoOZXzUZQuyLHiyNzDDLFFGltpQVKSzEKlgtHjGe1vCQd8qSVvD5fqeNawVpkvOtGBsG0YpMacK871Uf3wn5OmUdFYJ/rbWZmlT48kejAN"
+    "firma":  "kMzwUfCoPuT7Y4G7KeZHLR1NO2f01zc8J4uQlW3iYl5dfSRDuomlTw36xXbYjOfEXygsFA0W3yJ8d4fkjSJLduiXLY6xdUfk28q3Q80Rv9l/I1aS9QvAte27lGoQvkueRigP6aBZqXgF3O0Kra/VlGXah7TrxP5+LaXlsqfjmN8/5NnsccvIf7cv7dCPFYvSCRmW+RN4XDz5DpZi+mbpgDtNA1ywuROR2Q/KjzQfKqb07iO87bgRnQrQg5RrVv4hpdU14kTMlg/y+RTVWMNrf2Mt6KTHLN9vHAYaOT00tXGbslUlAvA/x3KxHUgPhXjPSbo1JkX4M/VDjjEg4nGBbsobcQgt9XYdFzI7ocyeX7LauBgKAu8LLMXJKYkKEiHdkIcgLJiZ8aVIR2j8dtZkzbjjOJWHYwhckefYQSfft4lJje3ChKElR1zEnpP/Y6b1P7oqIwUCxG2qKMLd61Aud3/aauCAyNGriHKc7iFM9/bjDQCDtlTqW4Ma1849xLXr"
 }
