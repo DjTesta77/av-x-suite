@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.17",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Collega qBittorrent: SXS riconosce il collegamento anche con qBittorrent 5.3. Prima diceva «L’interfaccia web è ancora spenta» anche quando era accesa, perché la versione 5.3 salva quell’impostazione in un altro punto.",
+                                          "Mentre SXS dice i nomi nuovi a qBittorrent vedi a che punto è, film per film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.17/AVX-Suite-Windows-5.17.zip",
+                                                           "sha256":  "1f8c645835c2122db98594dec3aace11a68c69a5d875d538c26c560c472a6dc0",
+                                                           "byte":  15383486
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.17/AVX-Suite-macOS-5.17.zip",
+                                                         "sha256":  "b3a33402d1367f176962ab4edb31b2b4e97f663aa67d05091b79da33aec28e67",
+                                                         "byte":  17516552
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.17/AVX-Suite-Linux-5.17.zip",
+                                                         "sha256":  "84479b8ce8f58496ca801ff8884d54ccf03fac3e371f473a18b596ea28bbf2c8",
+                                                         "byte":  14893788
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.16",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6932,5 +6961,5 @@
                                       ]
                      }
                  ],
-    "firma":  "TvGIoCdIWHAaVS50+O5F5aAqDhLY/uCgh0OCp8lMBaQ7Ycx4G60P9pSC3ncAvhXPlx585IPUsvfqE4LMPjpU734ZjXzbZw/iVtubm80c52DDLZLBZ9pO6t8BrVJDhdXhZv4TPF3NeTdBeu4J1MIugXjp27oJIcahMk7tPKmuu9It1tDWV/Y3A7Tvp0TILq/MKx8hfxVGQIYb53StPiEjPmmYM7zAcriWlkLZdrLNL+x9oWQWBYKDSa1cCbDa47hzHpLilUR3Hg/ElnwlLQYC4guiEHz/381LwTx9pIW4cuwu/vfQTy3FXWfAkeFYwNm0lPMr4f/BKJJpwi3H+pH0lWqpWaaO0uZLSRMFDEFmf7UTfTa+t72tyN037aVmEbiEWbNYKmWzdkShbEilwPB3qTLhPE/w+dleh2YhGAkc9BFVWcp/mYPImSVFz35aMvFOcS/xHbKRtY2RtfsKOZZR4jzSI9i4Ize7RVa9s/bAzCLtmgRmXO18g9pS+oV9gFAy"
+    "firma":  "XwR/qkG6srfWCvzLi86l1El6ZhqdDnosReUnYhXJj0Fx1yoWUrmiZSE9Vg93sevEijTrIzZUHuuquSSSsdPFQfMnYtS6oDmekSgd3KLE4WTlUcCcQe0FrdB8gu1EpRxmmmRzH2oP8iRry6GuLzH9hv+kDGzsefId/YkF5+YyIdm2jgai83JsE2PABxnqbvql8q6nOazkXwLLVEqMjjZPY+oNozBR+1MgZJlDuuHGQUczKsjJeDPndZ1wOzhdHe1zsdlqGUJqzf/b45GoUtCrI5padSQBOZuunaesPYICCl0hIEu031qVFn9QtzkOgZq8YLmbdk3AcGCLAzvmRnN5IMvyoejttO3nLeG0YyGX1ZV5s/GHknG0pgr300kmL5XdtT/z/qkhCWJSYYrH9cmM4t71q41AtsOfdHSLUIryVQYawQ2oiD480OJmt/ms9+wL+nxEv72V/YZGerEB+APm2d3sMuJmSVnwuPqPJslB4k7bggwx08ZWEuwKkiIPvJG5"
 }
