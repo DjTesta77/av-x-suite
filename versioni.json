@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.12",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "I film che nel nome avevano una lingua sbagliata («Il terzo segreto … Eng.avi», che invece parla italiano) prendono quella giusta: SXS la conosce già dall’ascolto. Lo fa da solo nel riordino della Libreria, oppure da «Strumenti», «Correggi la lingua nei nomi». Cambia solo quella parte del nome e si annulla da «Film rinominati»."
+                                   ],
+                         "corretto":  [
+                                          "Gli avvisi in basso a destra non coprono più i pulsanti come «Crea il nuovo MKV», e due avvisi insieme stanno uno sopra l’altro.",
+                                          "«Lingue mancanti» non si apre più da sola solo per rifare le domande delle altre volte: quelle restano in «Non riusciti».",
+                                          "Una finestra chiusa mentre SXS stava rispondendo non finisce più nel registro degli errori."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.12/AVX-Suite-Windows-5.12.zip",
+                                                           "sha256":  "9e0ad960d81ebbc15ce8e9eac753852503dfe5da4a04c0909bc0659a875d40c3",
+                                                           "byte":  15310928
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.12/AVX-Suite-macOS-5.12.zip",
+                                                         "sha256":  "d7568bd68dc4c20f56e3d006c629a6f5aff498cdca0382496af610e501e880cc",
+                                                         "byte":  17443994
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.12/AVX-Suite-Linux-5.12.zip",
+                                                         "sha256":  "94d9036c2431909cc81ee36290ef164e99a28159db71599082ddcb1436fbdb89",
+                                                         "byte":  14821230
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.11",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6778,5 +6808,5 @@
                                       ]
                      }
                  ],
-    "firma":  "J9MNcLkl+Ed1JYtd9B6RXLGCQkyAzze/S6y5k605IDFWZX6OmI4TFmfYFcC8UbMqq98JxbStFJucwnySm/TObdV+VKmQ+R0v3Nt2TvmsL/iNNENThvp3PRIhN7Gz/IZ+BOTW3eip0lIR9sJtmXQLv9ZazdyBJPLCpY8mQWP20tPEsVZu+iUiX7jBPui0tgXJau7GWOuFIwIy1pUA6sSLngTdzoOYlUO/SIjOuKmIxet7fEzh7fkw/Flx/OCn4hsSLjvFPnFDITPz08awkJq+6RfatIR/FRj5cX0eMqQj+NlF5MT5deAX7/TMHWz5LUJzf+IktzrzD4V8dbXDijFGZlGWRgCkCpprxSPM620N7uSyT0xxSPqtqXia1GJllTk2Vj+A0QD67hkGhC+/G3Tyjoz/KLFki4/Z+XwjOWpP1Q/WMIDEuDuIZ2PX+QyZMSx4ub9KUn6nXu2OT20wKQojTKYLoMVt6xe3MnBPzBZDBQ7aqd6R3DDrXtPC7yMS+rc/"
+    "firma":  "H1aKcl+Z+d6NvRwVnvhlLhnieYRYN7jzWNQAQd82Yn1ZBvZqICyQPNhqDNmt4n1GAhYqS7R7mvLnIEqLtxIiMC4/nSbimPfr1nXt51t5Hu16JAihbbIZKPgyykGEC12nWIO5PJPOhhH7P89XoQnQAMMTbIZWDOfWDJjeaAXXILuKA881JGcHlauTLSQ9tfkEuBakmwBWmkuIL4iyTohBaXQeYnElpJVtGiTMAUM5bSggrL8CM/qv8bFbTVGhHxdwlpJXFLY+oY44+hzn9X90H2LHSAb2RDylv4Mv/Eo4VobFqRm1CH6822izkFOYoLADQce5SemldwMWZ1HOLn9rCkt3f7cXEn8tuc0f7Ilz0rEKHz+f7pSIFJonUEjIEvikjKKlM8KlBql0L4vKma4gYx9CKl2ah47zQP6Z90ByMfHovv4fpvTkDn1KKkJBjOFnMpiL1+XHaMIfeqR6llKYoEGbBZsYrCYvm/xDNyVgO90FjICo0eQFeqic+VI4nMHn"
 }
