@@ -2,6 +2,38 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.15",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "Transcodifica con lo stesso schema degli altri moduli: a sinistra la coda sempre presente (Preparazione, In lavorazione, In attesa, Lavorate), a destra il film scelto con le tracce affiancate, in fondo i comandi. Il riquadro «File finale» dice che cosa ci sarà dentro e quanto peserà; per i lavori finiti si vede accanto al film di partenza.",
+                                       "SXS può dire a qBittorrent il nome nuovo dei film che rinomina: la condivisione continua e il contenuto del file non cambia. Si collega una volta sola: Libreria → «Strumenti» → «Film condivisi con qBittorrent» → «Collega qBittorrent…». Appena collegato sistema anche i film rinominati in passato.",
+                                       "Nuovo strumento «Riordina le tracce dei film» in Libreria → «Strumenti»: dà il nome giusto ad audio e sottotitoli, li mette in ordine e toglie la firma di chi ha fatto il file, senza ricodificare. È quello che serve quando hai finito di condividere un film."
+                                   ],
+                         "corretto":  [
+                                          "Quando metti dei sottotitoli dentro un film, prendono il nome giusto anche le tracce che c’erano già: prima restavano senza nome o con quello vecchio. Commenti e varianti di una lingua (Brasile, Canada…) restano indicati.",
+                                          "Le varianti delle lingue hanno un nome corto uguale ovunque: «FULL POR (Brasile)», «FULL FRA (Canada)».",
+                                          "Un film che qBittorrent sta condividendo in questo momento non viene più riscritto: i sottotitoli restano accanto finché non fermi il torrent."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.15/AVX-Suite-Windows-5.15.zip",
+                                                           "sha256":  "cfc72286147231e0aa32b40372ee79e8fbd606abaa9e319038a814c287569798",
+                                                           "byte":  15378110
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.15/AVX-Suite-macOS-5.15.zip",
+                                                         "sha256":  "1df09d2e2a6e33f6567e708b3a93dd21570370fa03f05615f61d5e333bd5865d",
+                                                         "byte":  17511176
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.15/AVX-Suite-Linux-5.15.zip",
+                                                         "sha256":  "b9ce871fe53fbfe5c9f6d8c904dcbb0f3ed3ff729b5477e96916f2bebd40e1c7",
+                                                         "byte":  14888412
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.14",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6869,5 +6901,5 @@
                                       ]
                      }
                  ],
-    "firma":  "cK0Ue2MAoMz9t/Plukzfteg8jtURhNYNAtA1bDrsjCy9FbD2vO4DDX1muluR7gY3Q43wtn0Bpg/S4E3VVdnPc0PcTCBFSHnZlx6mvUhD1LPNx59JKeuWp80lZuoO6Eb3uCDx/87gKBTUIbDFqWEkf3CFfilpH1fU9JEnDW3S+Hr2/HxeOoWjqArjgyMwnOfEdFBnznuJHFsTeO+NPqBNTuXOZ51jpFlgpWOFFFxhYU90s7fEFRvn4oEx+lgF1gacIjlKLH+Nz9PFeuAqhaAmkovhxVG8agQgy6mDTYcRxz4ueBuxZ2lldtpxUscwx06n9SKGGz+YkuiI51eElKV6ye81Wc6vIXUzHdMpglzQV7LfZPqa8Ur5kDaD9UuKrOFCMYl7KkjnYgMn6IoYqmDauebKC0wRpSpWV/B3TWSNbASxU/d1y4U9Jtn40VfAMC4dOB/HXOTFBOl+IArfQ0GmYkMkJhk2Gje7sJomgcCIczr1rLk8mDZm8hvMMFQOOCqH"
+    "firma":  "jRuovNF0KWLTiVtzmTXLFsJrK1xCWGYsmVQuIsOBOqO97BR0HmgS+z9e9VwYDgoajQvAvUjPWfQjSc/pBiZauJgEUpx8ahDoRyYDCLUxsgWS9O0cA3V9viFD7cWuWlanHKVl5PQhD3pOLjgZzHO3Sw9CQrIg361op4GtoE68I472XqyYliRaqnA1UmZfal2b/WARRcAr8/N5xPMmE4Ty87pXyV5iQKa3LOA8m7RcS0tcUh3cNSzenQ4TLlgRWXzE6yyodZklzfwOwwhaC4ndGYAHbXSzCzGujOE5I4MTdSBvtFMi+qJAr9P1yTd8RvvDP3Cp26tIE2/H8KESu8lFf6nxH9G2nBhxNpBo7I0psqfXWOAgFGWQ1JW7QpZqYMO9iKKhGxxP/H+rwO4AJP5q4dXPJmLGYs9VeCKAyfW9J1KCrRDm23Wv+9iDjhA65nYM39UZAxZCGcjwVLMGZdGYBF8dM5RAP/kHxrMrWKw9AaeTVvMUxIBW5lJ/55d6ric9"
 }
