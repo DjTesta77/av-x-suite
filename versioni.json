@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.09",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "«Non riusciti»: ora le voci si tolgono. «Togli» accanto a ognuna, «Togli tutte» per un elenco, «Pulisci tutti gli avvisi» in basso per svuotare tutto. Una voce tolta torna solo se SXS trova un problema diverso. «Rimetti quelli tolti» le fa riapparire.",
+                                       "I sottotitoli non trovati per un film hanno «Cerca di nuovo», che lo riapre in «Verifica sottotitoli e audio»."
+                                   ],
+                         "corretto":  [
+                                          "I lavori chiesti una volta sola non dicono più «SXS ci riprova da solo»: non era vero, e la voce restava lì per sempre."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.09/AVX-Suite-Windows-5.09.zip",
+                                                           "sha256":  "c50fb5361f61c37dccb74d61c89b51fbf8f91bec893c5bb73444f461839702b7",
+                                                           "byte":  15297344
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.09/AVX-Suite-macOS-5.09.zip",
+                                                         "sha256":  "5f3fa04108b73e752ecf9704e004c6ff7e606a3c99de855361d6c871b9893e21",
+                                                         "byte":  17430410
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.09/AVX-Suite-Linux-5.09.zip",
+                                                         "sha256":  "6ee5b379c8bc179b654a73c4430fe3ccc58694b85c0b0f947893091988aeaac4",
+                                                         "byte":  14807646
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.08",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6689,5 +6718,5 @@
                                       ]
                      }
                  ],
-    "firma":  "nai9AiaaY55CWNLVJsgnyIt07orzkVl+Ag79HIyu5RiT4T2pL/qS3bjynrRM/7/OEWi7QYOqsVnRu/dJxXfkgPYBkAQpiKmBbGOe6QUczTgLMOS62naYg7J6oQKwcvKIV7HN51B6pnWVpzPT6LiCSfzG/dCg7it6efPl4tVqstYJPfcb73mey45wNNXGSTJ1ktkbvx6CrhQ52pGzV0iB2ILKZ18i1RsJ5XbYLR43w4qclrYlU0BbkRIIWJ55W2aGKW0pSC5ehhqpZuix+YVrCp/MqSaihj6nXTkzcpfpzaf5E1S1+lcJZy4luMeuFgd1fFWggYGBghdWTFYLicLgZ3jMSTvEzxa9pDRlM2aPBZBEUVx7ZkmcammejoaEYWTloeyOG5TZU1Kzi8Gi6oM+BnyuvlmO13rD0SvR68CKTnz57l+wPMYoU50Dmzkktdb6JmwdXz0D5xqxinrR/RaWPHsxshRlQGxVNb6DHmk0iJY8qpMXZI7xf9yN2L9/+9+C"
+    "firma":  "0zhSHwjpX+g1zHNQLkoY7o7Pkkl8LbSaTl6lJgK5eob/J3rgzOpNgGR1ETfIMMbw8v1zcVkp4yAoQRJM8MMSoWQzE91Ha1XZgD7MMzWuHSEp87KDlirt67Qo5jguPWFnb40moJ8xHYS2fCBtHln/Cy5GNG45SaYNZAN48kxQjs2XWAXC7RSpqs61cmUJkg+9EbVkESwZlwAh+lwfnThi2zh68vOwZ3/4hrcC84pTsdNVC1BDiIYEp5qPV4xbMhZsJXzDGtVC03TEZnh4RLrNLsKdaNXJZv+jMm2TJS7Xp+MshqwCptFeMvlO7SMLjbyygPn9U45FZu/MiuP8WeZmrgpPmLO6igN7M/GZi80BhTOx6kqWtZ8CYbPTH8EH8ivn+pTuQUK2dQrUqGfrUexxK1FOIY08Vir4qrkByzEw2eLHMO9mDmnC7mwgEFfjKKa3OeyaeFH55tvX2qALzS7H8OzyLgKh3L6BVz9b3sEQSV9oXnMr0MErFy+NVWMzYXgW"
 }
