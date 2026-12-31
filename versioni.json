@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.18",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "Quando qBittorrent ricontrolla i film con il nome nuovo, SXS ti mostra quale sta rileggendo, a che punto è, quanti ne mancano e quanto tempo ci vuole. Se nascondi la finestra resta il pulsante in alto; la riapri anche da «Strumenti», «Film condivisi con qBittorrent»."
+                                   ],
+                         "corretto":  [
+                                          "Un film un po’ diverso da quello scaricato resta al suo posto nella Libreria. Prima qBittorrent lo credeva incompleto e lo spostava nella cartella dei download a metà."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.18/AVX-Suite-Windows-5.18.zip",
+                                                           "sha256":  "63bcd2ad5ec18d78d793a70362f0572995c0a0cab504dfc871690892a4f13c95",
+                                                           "byte":  15391550
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.18/AVX-Suite-macOS-5.18.zip",
+                                                         "sha256":  "17a1a224d7f1e437cf10e6a35458804dfd6e080dbe05d91c5594924ca9c3b1a5",
+                                                         "byte":  17524616
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.18/AVX-Suite-Linux-5.18.zip",
+                                                         "sha256":  "681653529f4aaab651353fef64774310ce6d5416e037c22e0d18790615100364",
+                                                         "byte":  14901852
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.17",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6961,5 +6989,5 @@
                                       ]
                      }
                  ],
-    "firma":  "XwR/qkG6srfWCvzLi86l1El6ZhqdDnosReUnYhXJj0Fx1yoWUrmiZSE9Vg93sevEijTrIzZUHuuquSSSsdPFQfMnYtS6oDmekSgd3KLE4WTlUcCcQe0FrdB8gu1EpRxmmmRzH2oP8iRry6GuLzH9hv+kDGzsefId/YkF5+YyIdm2jgai83JsE2PABxnqbvql8q6nOazkXwLLVEqMjjZPY+oNozBR+1MgZJlDuuHGQUczKsjJeDPndZ1wOzhdHe1zsdlqGUJqzf/b45GoUtCrI5padSQBOZuunaesPYICCl0hIEu031qVFn9QtzkOgZq8YLmbdk3AcGCLAzvmRnN5IMvyoejttO3nLeG0YyGX1ZV5s/GHknG0pgr300kmL5XdtT/z/qkhCWJSYYrH9cmM4t71q41AtsOfdHSLUIryVQYawQ2oiD480OJmt/ms9+wL+nxEv72V/YZGerEB+APm2d3sMuJmSVnwuPqPJslB4k7bggwx08ZWEuwKkiIPvJG5"
+    "firma":  "U6SDR3yYDwnuyX7+EgdQYUWGXgM8p6Y5TC+39DBM+OfxqPAgfCXk4hSIS5+eXKMratyTVQbbLMbuFNfK/2+oum/ro0Prq62df6a8YfYUBW6TXIhBM7qVC8m5YxhC2lTd7pAKjIdMbsHnIbjiWM8Z0zIhlNLPRcPoNOoMoOoqMYrSBlhyrjfJ3GLUB12UNch2nGDIbGoouBXWqQdZWl3n45w/VLKNYz9FIAk1YZ0RE7tKdFBgDleWUzpj0Y/6MPWrwfOLxZI4w0GXk4jTwdCK4Nndf0UA2KUWghePv6Qnx5cn8J3t8sNCMpmnvkFk6d+yeiCXqVdqtHxGvwzoxaL8Atq2HnCgx2tY086C4o52QZVgWf6kuUOZ57C4N6b3vgsu1Ri0VOZWQtM+KIuP+vtiRMBsWR3e2E789ygKThX6FNY09rBy3GuvMrpWsell1xnP33Musi7Y758qM55F6yg3B+2oG1YVspVX0WplJH+RT1JS4kkmxpzVw+89tEIIBLGV"
 }
