@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.22",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Motore: quando accanto a un taglio il donatore va avanti qualche secondo di troppo, SXS trova da solo il punto giusto guardando le immagini, e lì tiene l’audio del target. Con questa correzione «Dark City» arriva al file finale senza chiederti niente."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.22/AVX-Suite-Windows-5.22.zip",
+                                                           "sha256":  "f96038f54efec47e1e1e636eaaf6147809df8d43e3221f99e003b37b220e5011",
+                                                           "byte":  15428237
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.22/AVX-Suite-macOS-5.22.zip",
+                                                         "sha256":  "564502214d52f9916a8a118da90feac5ca4afb8b002c1bf81c693a1fee9ffeaa",
+                                                         "byte":  17561303
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.22/AVX-Suite-Linux-5.22.zip",
+                                                         "sha256":  "6a6d35ec2bbb6a4796960765bcdb7e1087efa70b87cedd318fc5d457f7419296",
+                                                         "byte":  14938539
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.21",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -7074,5 +7102,5 @@
                                       ]
                      }
                  ],
-    "firma":  "xCfxx82QwqdjQ149JnNKLvxjpytI6siSSrkRbCSeyiD86Y5VFbzmFQtOtT+2yGIkQTNZrhM9l66uoMxZBlMBBI30wvB7L6P7pIbxilbSxEVrL7V0/jln7O6ju6kie9l5apuCnCBJJjyIrOVwMfsAwddk5EBSfQRLGJYb25vZzdBVjSFYkj21lzQTeBaOV3BNLtI7e9v0LbimCEOnCym0bhdeDrzb06vOORlTWLlMFQFlv9gRIvj2KAaT4AKO1Cj6Hvw/QeAKM23XORWdEviVcXafBLSYGidiVudOBVnBqwHTQeIr6Dor2pleMKHfXpaFi7Key+4UbVbMWN/GZPsl8/06kkzq6wl40UggSc2BBNZzJAWb7wRAQ9tc1JmnhqHzTmnYj7OT5Tdf0CM6z4H25YrusQoXDV7B99Wxiy0ZxQWrS81HGlbDn3iZcNCB7Spq7JID1AXOR6DqoRByUoVaj2lvX13bX9HbvkOJmzpLRtaXwPnGL3ZwfzmE+onoar75"
+    "firma":  "JiMPwY9S8lzRnkGu4p/Zrngd/dw8m2iaOC1rSXBDox5+99lPycbIJHXu2HXC1sk/mIt6L7zNOATpeLD/lnTrVzr1Yt/TdpncEBCKwlpJFjm6UkT8U7NxBnFL6moQZu7dk69kvwnCoJhqTYyzB/zEuLcT9o8nyT+sw2U/hPFxGrqarP4Fphvw31Ow+DtYj7weDt+WYO6JmP2S2i/x1d86Y4BLu8CCiDGZUr/rHRJf9tNeIk/v6l3RBaW6NrBDao33W1/nyuFQj81BhPl1zz5T33p6W1taW3tUDFDKwcnr6d689jhNrFLAcXJ/+UMSdneK+HMpoIYnfrshWZZifsz8Hk6Wgkuj/TQG3VGKBU4wc1bKjgYlmTOxPX02dlwVopS6zndQ2tMzj4zN7uTm+mm8V/UTWFiS4BNEG+BqsibtkYA/OQMUugMMfD27RKnE+6F4gSjCiw/cAJxYxFaPwovOohPHm7/nXdQAZ9mvBwvczJKOd3XQKGEeMm0UiaablTWs"
 }
