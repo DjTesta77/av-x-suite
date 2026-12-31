@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.03",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Anche i sottotitoli a immagini rimasti senza lingua dai giri di prima vengono riletti da soli, una volta, dopo l\u0027aggiornamento."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.03/AVX-Suite-Windows-5.03.zip",
+                                                           "sha256":  "8c2d2d06cc4b24d3677611eb18d3df02b3ce017f77a48b22da586e51fb07b7d0",
+                                                           "byte":  15159587
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.03/AVX-Suite-macOS-5.03.zip",
+                                                         "sha256":  "53c282af0ab709ccfe45a7cc06e12885a7ecf63a2aceedc6c447c82953cb6560",
+                                                         "byte":  17292653
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.03/AVX-Suite-Linux-5.03.zip",
+                                                         "sha256":  "0d03d9aa1b0641474d089f07d9d8912305109167cdac288c3841f25c1d02cbac",
+                                                         "byte":  14669889
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.02",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6505,5 +6533,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Ov5WG2DE4bO4FXvBooamgtv2bp1m4BSbluKnNPFG6zSsbi2HRXNBv46rrMQmntH8+02Yd2iqWISLdk4BAUM8vxT1W9sYclc+ekzd+mtcXdCN+tdGoDWfRzDfRf1vf62ntKr06MoQd8KpvVT3GzYFklMIGqVB4j8jFlL7cMl1ZMm549tREwPlUjyL7DYk5wqdT4DJX7Y4mhRu3xz/rh6QI7BfHFrOOo9uav9tL6x0Aq9y7PgOKG9PfbwWmgAgbV4qDeJELTaH7KWj8pa4S+l7Gu5Y3CsxvkkIGx+4QQS8JOil2UCD1IBG8ldP5ukIPlG02axNVy6bx8K58b0MsBHYgXgFSa/UfYjHK91JVCnKl9xezAbImUUgYNdGs3gkwSjQi8phnNGNmOerxsmz5Ru2M3Tl8lwJoiaSbXBLoUlnbw6+dmZ7JBRgkgs3NnGBpT/cHTwKg2s9RBO4pK4QHlvgP3VJOOCtV4WwE9fWJ8YfEhlguUaBJowgQRLoVQvTitJs"
+    "firma":  "okn71DSUOcho8Kr/IWf3+0HGGNz9mQhyMn1Y5wbTeBZPiMt3lVf2dtBToHU5Y9/yKkV+tzxySzS1uI8ynNIOFQL9AEhBcYAd+IK7/mdtSx0J7ndn9mkzElfkjLI4E4IHliklM/jdGzCRpgxWqMN/LFaDJtxfuPsTCDKk9w5PtzI20GHBIKNEYAy18e3tcqIBsH9eRUD8A2tbkGBJyOGmbkDndiaWC9PLO3eJCidGHYreClOltmgpHPWlAcTmI4oj7KZR/eyyxqSjvt3nKhA+zlETUv45NvO1fY9qe2eRpCEj1QlsfLJejZ8DvigyUmwGIE8b9LIuhgUAUGWKvjosfSBls8NIMwVpDYj3CyHtTcZHA7jQr2WZoSv0U9+OFQQc0Qg2ohWNOUhjXaGLYcxfryOoOZXzUZQuyLHiyNzDDLFFGltpQVKSzEKlgtHjGe1vCQd8qSVvD5fqeNawVpkvOtGBsG0YpMacK871Uf3wn5OmUdFYJ/rbWZmlT48kejAN"
 }
