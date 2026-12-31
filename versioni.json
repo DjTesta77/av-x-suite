@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.11",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Sincronizzazione: quando in una copia è fuori tempo il solo doppiaggio (l’italiano, per esempio) e l’audio originale è a posto, SXS non sposta più tutto l’audio del target. Prima in quel caso raro il file finale usciva con le labbra fuori di due decimi. Trovato con «La morte corre sul fiume» e rifatto: adesso torna.",
+                                          "Sincronizzazione: niente più avviso «fuori tempo di 0,0 secondi» quando le due copie vanno d’accordo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.11/AVX-Suite-Windows-5.11.zip",
+                                                           "sha256":  "031641be5d797df0bca5a63a64b51477935e42ebe8ac720f78041fe34f2b5225",
+                                                           "byte":  15304880
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.11/AVX-Suite-macOS-5.11.zip",
+                                                         "sha256":  "127ea04c6df9e3d4d1988337b5b2cc90a2cc711c3dbf268791ea81a67250be03",
+                                                         "byte":  17437946
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.11/AVX-Suite-Linux-5.11.zip",
+                                                         "sha256":  "a3883f7a29e8d446d88bfdb91e42d5590d12f9cade0b206f54c5ad58bcf39336",
+                                                         "byte":  14815182
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.10",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6750,5 +6779,5 @@
                                       ]
                      }
                  ],
-    "firma":  "jTdOKoZjSzJk+O8sBfn5afGk1UigeQ/z4eFvpCvSOI0LqN6J4nIjoFt08kxq8Fhc3CCohNi3CBO1r3kFX/TXDp129xD6S78wrgUWc4Z8XGvRdh0ANC/EInKzQ5Z+C+wP6xA7t4ldQzs6BmYrVCtO5QxnQvd9ujg4NY2jq7JY4DsCiHZRTR7kkKD2+SygImsxK0kYU6Yys0b8Ctekp2ygtgn1RuXt0avAa+GwMrCBhcFkgSOhfacjAA3en4u/QUlinn8Z5iH3omlcgj4Tti/pnqbG4ZmuFpHNOd0Bc5u6QpwvE+jaFWKor8oaNZkjV4LAq7XonVB4s4ZJlNzEls8E9yq7AVQmAUgrVpOSSKYZwVHisYqeI7QlUZ3vN43fRvhD8jCduluYQj963C84AaV7/hwjFtJ1Djr4etSTszjOsR+ohm1MTJkvHQkzktgk+a8umOuP7krtYK+Q+vOsX2o+5+X+kn1SPKeEa4Kin7rCOymJp7iz+MxYwWrkNZdsiRsL"
+    "firma":  "Tfq15vUckah/1dSaY9g7NHU7ZJBdq7HVrTTPZ/0Iild3xT2HfPQLB/tRoBcQq7IJMudfI8YBTFzm4lsoHcdWa2sZbxodE4nr0ZcJApzZx64yAkBPCCR2RlNanvGBHFJT2Fp+EM9Yz+es5w6BlBWF9VkAEw/6FzgxR/Y0oCZnfvItmEb77+HUOvaJDyA5rB0TiedlAEoJVqSxF03W/2JVkUC0ODYvwzpEYzoi8OrAte8lnnW2dGtSy0zxS99qscJFvvyCRZ9IFlblf61Vv5fubD6pqADLc+qq4gBgBv93X5tkge0YXVyVegbROrWVemF4mwHnwAwJHMAyu5I2EzyI8i5S7njSnqMdHj6h3mu7a5cFyItnnXvDk8GMTztoNbH3Xwr7Dc6uWgrk+5/pQDyjYfr3yhXXZ5DeTowb079YreMhZTMzFaLVkZvhu89KY9RAb+XWnqmJ0TjVITg87RqzdajGx0mc3n7GCBvlxeiq0tozqV1X9Loj4lQ26CQH1N0+"
 }
