@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.05",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "Coda di «Donatore + target»: «▶ Play» per donatore, target e file finale, ▶ per ascoltare una sola traccia audio e ▶ per vedere il film con un sottotitolo acceso.",
+                                       "Coppia lavorata: esito e pulsanti stanno fra le due colonne e il file finale. Nel file finale è in rosso quello che ha dato il donatore e in verde quello che ha dato il target.",
+                                       "La lingua di un sottotitolo si cambia con un clic sulla sua sigla, come per l\u0027audio, e accanto a ogni sottotitolo c\u0027è «predefinito»: è quello che il lettore accende da solo. Nel file MKV cambia solo quel segno, il film non si rifà.",
+                                       "Appena apri SXS con il profilo bloccato la selezione è già su ⚙: Invio, passphrase, Invio per sbloccare, Invio per chiudere."
+                                   ],
+                         "corretto":  [
+                                          "Le spiegazioni che compaiono con il puntatore non si coprono più a vicenda.",
+                                          "Battute dei sottotitoli negli MP4: si contavano anche le pause, quasi il doppio. Per questo SXS poteva prendere un sottotitolo che il target aveva già.",
+                                          "Un sottotitolo vuoto non viene più offerto all\u0027altra copia."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.05/AVX-Suite-Windows-5.05.zip",
+                                                           "sha256":  "c9fe32a071b7fe4d2ad4fbb72912f34abbdd247a2d5ea434b96055cd431e4bb9",
+                                                           "byte":  15222977
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.05/AVX-Suite-macOS-5.05.zip",
+                                                         "sha256":  "c11be58d27e8b15f0d0f770324fbe79abe381ab64daa943ac2dce3bbd2353c70",
+                                                         "byte":  17356043
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.05/AVX-Suite-Linux-5.05.zip",
+                                                         "sha256":  "d228a3a948d910a90038fb288022f8c944091c6ca0e724209c1fa51f0f016c47",
+                                                         "byte":  14733279
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.04",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6565,5 +6598,5 @@
                                       ]
                      }
                  ],
-    "firma":  "yj+D1hOFJNT7u0XiYIqnL6S9FUBhI89rD4BgvKQJcWzPynntkJS5xhDyZ7wxHsTBp9vmY6xPnP4xT2AO6Dt0pzrjvhhAbhsr/PbEIp9/QwYzJhcXaPsAEslNhporIMZtr4221rRL8fXn9CkIN7iQAk4q75LrSF1cb2rpELJ+3H5N1WRqDm1lTpVk74N75qxJS/2toupifXb/3vBTB44ApQBRX/y2T8GGdtNwpaGNgmRKCKxY/1kIK4il0TncNR+M8RHJ7yPbdFHdITdG25JnFWbTtliO9MfvOGHULw4EfMD1FzfVOcFYUMqcbo5eWhF+8BBz7egZ/x6x79daFnMnGm3unaKt/X3BcGXVbXDNnGA2hUvrCULvezp8PIDTUzrVhGQDIxTcvXHBnj6GqPRz9bNzXXngtGA1DklyzYm+cur4Vca3fgVlE4R/6BBuwUuN/7VkTP0OtTAkDZW+C9WZb0zJhohYfFnG3d6EHjLrm37L4VqO0O4xcQJByrwPsHc1"
+    "firma":  "dzPkpIREglL9YG1iWmgZ6iF+yx3TAT6RbcPVe/+IdGca93uu9eG3XGmBQMIxKQjse+p84woVyjdB60ZL+JeN39IMPWnqX/vWCGaxXd68iFUqzWph1SQn2Mjz+y90pPR2DyuerIlRIP3EVWbJ6KTGIOa8LU/SAeHYrN9y/x4Gj1nv+saUxKgWX6uTYRX/c/Pbwd9zK9+PUwjhcJThBkW5VUeTAh84DXX+HeAKC9nmhrwRxYpU1HdNgTGYqdBhBEJT5BinCEppIdpN1lF8BIcvg4CEr3FCTATIBQknrIaxGTRfJNd/059no+CuBsvHKoYYh/fIwazzeSXWr9JaFo2exuQunxclJ9CVIdEJfYMk4F4Rs8sTMuVwkA1cI0DMaYuqrAWdjnLypYrMx1pS9LYkBfGOxpDDwAPflWA1EO9NrmSApZJinlrTq2Is87JnTIHu3T7nGmhE9nME8iKujxeKx6GqgsXfXXNB0uXggQySV0byeHE/G6yxtUW7ediDXwKd"
 }
