@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.16",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Associazione dei nuovi arrivi: quando SXS aspetta una tua scelta, la finestra dell’avanzamento si fa da parte. Prima copriva la domanda, e sembrava che il lavoro si fosse bloccato.",
+                                          "Associazione più veloce: mentre un film si rinomina, SXS cerca già su TMDb i quattro che vengono dopo.",
+                                          "I sottotitoli vuoti, come la traccia «empty (null)» di «Frankenweenie», non chiedono più che lingua sono. E quando hai scritto la lingua di un sottotitolo, sparisce anche l’avviso giallo che ti diceva di sceglierla.",
+                                          "Non compare più l’errore «La raccolta è stata modificata» mentre SXS ascolta tanti film insieme."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.16/AVX-Suite-Windows-5.16.zip",
+                                                           "sha256":  "ec2066c6c800ed05fd1139eb4c84d796b54ff3832ae884b7bf6346b764488fa9",
+                                                           "byte":  15380750
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.16/AVX-Suite-macOS-5.16.zip",
+                                                         "sha256":  "7b1789ad6744208f72d2da3dd0ef430941b2d497ab81d877d0bf9ab038de8b2d",
+                                                         "byte":  17513816
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.16/AVX-Suite-Linux-5.16.zip",
+                                                         "sha256":  "dd9996688251f0e98d60db581d4f63a436dd38228a74e35c6a6800a3041a6fa4",
+                                                         "byte":  14891052
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.15",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6901,5 +6932,5 @@
                                       ]
                      }
                  ],
-    "firma":  "jRuovNF0KWLTiVtzmTXLFsJrK1xCWGYsmVQuIsOBOqO97BR0HmgS+z9e9VwYDgoajQvAvUjPWfQjSc/pBiZauJgEUpx8ahDoRyYDCLUxsgWS9O0cA3V9viFD7cWuWlanHKVl5PQhD3pOLjgZzHO3Sw9CQrIg361op4GtoE68I472XqyYliRaqnA1UmZfal2b/WARRcAr8/N5xPMmE4Ty87pXyV5iQKa3LOA8m7RcS0tcUh3cNSzenQ4TLlgRWXzE6yyodZklzfwOwwhaC4ndGYAHbXSzCzGujOE5I4MTdSBvtFMi+qJAr9P1yTd8RvvDP3Cp26tIE2/H8KESu8lFf6nxH9G2nBhxNpBo7I0psqfXWOAgFGWQ1JW7QpZqYMO9iKKhGxxP/H+rwO4AJP5q4dXPJmLGYs9VeCKAyfW9J1KCrRDm23Wv+9iDjhA65nYM39UZAxZCGcjwVLMGZdGYBF8dM5RAP/kHxrMrWKw9AaeTVvMUxIBW5lJ/55d6ric9"
+    "firma":  "TvGIoCdIWHAaVS50+O5F5aAqDhLY/uCgh0OCp8lMBaQ7Ycx4G60P9pSC3ncAvhXPlx585IPUsvfqE4LMPjpU734ZjXzbZw/iVtubm80c52DDLZLBZ9pO6t8BrVJDhdXhZv4TPF3NeTdBeu4J1MIugXjp27oJIcahMk7tPKmuu9It1tDWV/Y3A7Tvp0TILq/MKx8hfxVGQIYb53StPiEjPmmYM7zAcriWlkLZdrLNL+x9oWQWBYKDSa1cCbDa47hzHpLilUR3Hg/ElnwlLQYC4guiEHz/381LwTx9pIW4cuwu/vfQTy3FXWfAkeFYwNm0lPMr4f/BKJJpwi3H+pH0lWqpWaaO0uZLSRMFDEFmf7UTfTa+t72tyN037aVmEbiEWbNYKmWzdkShbEilwPB3qTLhPE/w+dleh2YhGAkc9BFVWcp/mYPImSVFz35aMvFOcS/xHbKRtY2RtfsKOZZR4jzSI9i4Ize7RVa9s/bAzCLtmgRmXO18g9pS+oV9gFAy"
 }
