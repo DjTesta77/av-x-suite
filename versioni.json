@@ -2,6 +2,38 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.14",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "SXS legge l’elenco di qBittorrent di questo computer: i film che stai condividendo non vengono più rinominati né modificati da nessun lavoro automatico, qualunque nome abbiano.",
+                                       "Se qBittorrent non trova più dei film perché SXS ne aveva cambiato il nome, SXS te lo dice e con un clic rimette quello di prima. Lo ritrovi in Libreria → «Strumenti» → «Film condivisi con qBittorrent».",
+                                       "Sottotitoli forzati automatici: quando nell’audio italiano mancano delle scene e SXS ci lascia la lingua originale, il film finito ha anche un FORCED ITA con le battute di quelle scene, prese dai sottotitoli italiani completi. Se non ci sono, SXS le trascrive e le traduce."
+                                   ],
+                         "corretto":  [
+                                          "Il riordino della Libreria non cambia più i titoli da solo: ti dice quanti film hanno ancora il titolo straniero, e li cambi tu da «Strumenti» → «Controlla i titoli italiani».",
+                                          "«Lingua nel nome» cambia soltanto la lingua: prima a volte ritoccava anche il titolo («2+5∶ Missione Hydra» era diventato «2+5 - Missione Hydra»).",
+                                          "In «Nuovi arrivi» i film dell’elenco di qBittorrent arrivano senza segno, così non li rinomini per sbaglio."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.14/AVX-Suite-Windows-5.14.zip",
+                                                           "sha256":  "b90ce5a237fe79dd46537480b607e592e48264879377b980660ba3bce1e608f8",
+                                                           "byte":  15334991
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.14/AVX-Suite-macOS-5.14.zip",
+                                                         "sha256":  "c7f0e5468cc6db0dcc1fa4c0921e93b5aad58d9095b368a353fbf1300467c530",
+                                                         "byte":  17468057
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.14/AVX-Suite-Linux-5.14.zip",
+                                                         "sha256":  "3551d7d12859819bb44f625a976b357b2edc650408b783c714c7bf544d820a04",
+                                                         "byte":  14845293
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.13",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6838,5 +6870,5 @@
                                       ]
                      }
                  ],
-    "firma":  "vFr13/GrngpdpHP5MD8hvMB1VuCfk1RmUqJuGTiDX3oV52gvDH0T/bSKN2nb83tpYD8GsKOhvTQhlccMEEAHSMotlh/OgiDRQfkkv0YhtSvTSBK0ijw2dz+si06cx6z86fl/LH+wjEOXUe+YrixlHTa82aKt98yrO4uYdR0DMemnxJYUtIh/A7OdoZEqg++cVYcc1nn69gpQE4HyGXwNAqoZ2Oc1NdDMsPbH4CbHudGlurstJUKhdeGnqI+m0yFxdLKrvscTUrEzPPx45Pn2IwbgVoIsIudIvD5dVlSAhpRy3WLKA1LIsXczZe4KUjqkvLRROCOMG2SvA5L2Gx+ctlU9YVdfMOmfIZVt2v1GQ5WeCGrLWQHwDQ2Nhp91FI+QcZNGZNS6nf7a3PIvgyViYv68yKHaQsL6KJDpdV22eNuBSuf10R9AF5hLxK+9fkgL27YwlLKG1YSsytDX76O6WD88xPPYAyigJUWqAXQfdwLUR/gJ+3My3wCpochNMBmh"
+    "firma":  "hzXsrsQ95l/ODohOKpDDWJk479OYodtBlfqkhFMISTsLoA3Qu0HKCzdiyf+FwpfJU10KqIhXewIT0+3o8X9opbN4vG5wIk6KNz0X4/z1PCTzXJyD7jt4EnMhEzBVnKr/Q/qRw7vmvEX0sIGm6mndhFm921bDCwagvkqz8kz5yzGsqpUchVB/kOI9HI+4gmINyvG9Cz87qFgJuG00M8LyvKqYoV3bi69FHMGRhLAZ+jIkcFarEghuriIqcQsdJk2lJyN70Y/fASRtqv8KAepsXmEl/6I/3WgnlxhSeen7TIZcSRImmOhUpqRdPW/pDIaVw+ommHJOAFEBk73zrTRO4CH/NRerOayHSxBtjoz12TDcX60GEOlD0h3uGgxYRrX+Q1hS/Fm9IlkyVwWQQhU77QGGHwP9Uiu3/mIwse3RsVyXX3GpNMJuPK4jwH2gSdvc11IL+lnEj+9QqpDYJ14SEr8Tpw+YXA2XL5nRheP/99rTyjJMuDyww3i1oOfNfWJs"
 }
