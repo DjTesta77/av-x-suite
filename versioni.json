@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.07",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "«Verifica sottotitoli e audio» ha un ordine nuovo. A sinistra c\u0027è la coda dei film: ne aggiungi quanti vuoi e passi dall\u0027uno all\u0027altro con un clic, e ognuno ritrova i suoi file e i suoi esiti. A destra: caratteristiche su due righe, audio e sottotitoli affiancati, un riquadro per i sottotitoli e uno per il labiale. I comandi che creano i file stanno nella barra in fondo.",
+                                       "«File singoli» è sistemato allo stesso modo: coda sempre a sinistra, audio e sottotitoli affiancati, «Aggiungi alla coda» nella barra in fondo accanto a «Esporta MKV pulito».",
+                                       "Negli esiti della verifica il giudizio ha il suo colore: verde a tempo, giallo da correggere, rosso se non corrisponde al film."
+                                   ],
+                         "corretto":  [
+                                          "Ricerca dei sottotitoli in «Verifica»: si provavano solo i primi tre risultati di ogni lingua, quasi sempre di OpenSubtitles. Finiti i suoi download di oggi SXS si fermava. Ora passa da solo a SubDL, SubSource e YIFY.",
+                                          "Tolti i pulsanti doppi: «Rivedi il testo con SubPolyLab» faceva la stessa cosa di «Apri in SubPolyLab», e «Solo ricerca online» la stessa di «Cerca in rete e verifica»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.07/AVX-Suite-Windows-5.07.zip",
+                                                           "sha256":  "ced45f142e1ab66596921f68327665a693be0762124b8a7f3a23cde2a913c960",
+                                                           "byte":  15274592
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.07/AVX-Suite-macOS-5.07.zip",
+                                                         "sha256":  "13d8eb058e8b61005198ce85539b66fe656aa5e5cff056f2a0d739c2faf1563e",
+                                                         "byte":  17407658
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.07/AVX-Suite-Linux-5.07.zip",
+                                                         "sha256":  "7c961b63a1a5528094767f3ccba6cc1d9f617f10ff7ca7b351b1791fc22f19d5",
+                                                         "byte":  14784894
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.06",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6628,5 +6659,5 @@
                                       ]
                      }
                  ],
-    "firma":  "0H8MdsGJLEWOD08HD/8FPXjpDkWvpaaXj5gvOutosHy0xZD89CoaWmCMVyIvJWCU3PZQlFh1N7mSTV7neVkaQX6LqNESxig++ZXXQwSzT6uSVHLLZcGNV2lVrAuJVeTrklrOL6ozUriMyuQZb9/VlN50Y32f1YfgCJC2FY8YJPiCH7xcE0O6o7X1FlD2jcex+wUYQHAhX8RkERwJGsnuT9DKJt05egWOORRZu15lzeeKV4RIIsmT4wxv0fGUFNtj6W9iyAcMlEKxHPG+ZPxmp+OW96s7/0CqRo25leEUMYT3nEAWcjsmB6J+mQ4JL1qbVfdSc62HRR0dLdm+1lrT5meIP4bh7mn4tJkKeLKZAHpooERAJuUwSvnLdwqibIvOq55JOmWtbmlst6+TDIBfEaNAAQjeuUkrWhDzTtBjbg1M/eJl2Zf2ctBPWigYMbLiSKP4a4JsCWDKxMUHijyqB1gUzS/WSNHhq7yd6/CQ7T9gQib0SMrH06eTS//LRW/D"
+    "firma":  "EDYe6uYR/lDczziKSYRMbX/+X4AgHatXO1OwoFlmBhax9EZPCCHmHnl0ENXGRcKOnlzY4Ae4MviDIGB50iMpr0elwEv7PDFC5LoAv/pEuzgdbg8N0AUA9og02sTCePWaNw7u9+oSamhId3lsE8VSj81Lzt7NeizXkmpply8tv+QnTz8Nnw5sB3MqnHU7eHp+BE99jibrSpaQx1mHbDtus9C62bVedsji72Of/ydTfb2AstcIjsq3y3n0mtwO/CwH0GJ26rGHNexgNEkmJPaf3pUsXOuKCb4D7hsUMRJvg85sAZjLcTx/g/KKjSJRGZkYDG1M/eVcxmGl2JgNU8gLQHvKysAe96l+TtIO1/VwnJT4O6KYHlR4KwgqHj3y3Lm90kwRNivgNy49dKXwJ8pcxC+uyU8XZP99W2ipOh54J9dK8xfn9jfIyPUnvDhio4C7O7+sYsJwFAuYpKAS0Iz/fTM0cwY56ALJlRu+ohCC/VjpzfDBtuJFy7bS9+H9CvO6"
 }
