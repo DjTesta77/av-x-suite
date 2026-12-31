@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.19",
+                         "data":  "2026-12-31",
+                         "nuovo":  [
+                                       "I film su cui hai lavorato sono protetti da qBittorrent. Se un film è cambiato dopo il download, SXS ferma il suo torrent e ne esclude i file: qBittorrent non può più crederlo incompleto né riscriverlo, nemmeno se riavvii il torrent. In qBittorrent li riconosci dall’etichetta «Modificato con SXS», in SXS li trovi in «Avvisi». Serve il collegamento con qBittorrent."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.19/AVX-Suite-Windows-5.19.zip",
+                                                           "sha256":  "af32253baadce183ac4eabc94a72f3fe495bc549c1f0ff94e093c69ef67ef325",
+                                                           "byte":  15398558
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.19/AVX-Suite-macOS-5.19.zip",
+                                                         "sha256":  "b8fbc2b8c848b0e3256bd318d2c9b45fc5a5505925f5c3cc5ff738079a6efc4a",
+                                                         "byte":  17531624
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.19/AVX-Suite-Linux-5.19.zip",
+                                                         "sha256":  "4abcbaadb75ba1e1211bcaf9fc4ec415112b81d67989478e943b26260eec38b1",
+                                                         "byte":  14908860
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.18",
                          "data":  "2026-12-31",
                          "nuovo":  [
@@ -6989,5 +7017,5 @@
                                       ]
                      }
                  ],
-    "firma":  "U6SDR3yYDwnuyX7+EgdQYUWGXgM8p6Y5TC+39DBM+OfxqPAgfCXk4hSIS5+eXKMratyTVQbbLMbuFNfK/2+oum/ro0Prq62df6a8YfYUBW6TXIhBM7qVC8m5YxhC2lTd7pAKjIdMbsHnIbjiWM8Z0zIhlNLPRcPoNOoMoOoqMYrSBlhyrjfJ3GLUB12UNch2nGDIbGoouBXWqQdZWl3n45w/VLKNYz9FIAk1YZ0RE7tKdFBgDleWUzpj0Y/6MPWrwfOLxZI4w0GXk4jTwdCK4Nndf0UA2KUWghePv6Qnx5cn8J3t8sNCMpmnvkFk6d+yeiCXqVdqtHxGvwzoxaL8Atq2HnCgx2tY086C4o52QZVgWf6kuUOZ57C4N6b3vgsu1Ri0VOZWQtM+KIuP+vtiRMBsWR3e2E789ygKThX6FNY09rBy3GuvMrpWsell1xnP33Musi7Y758qM55F6yg3B+2oG1YVspVX0WplJH+RT1JS4kkmxpzVw+89tEIIBLGV"
+    "firma":  "jc3K2DgNZTZQ17rBoYBk5xn9xczfFyF2If91iCOKVbR9iE7E/5tUVaRy5nil0vxuY+l4+D7jRNcsoQY1g1fpZT8o7P0bsF/yRb5wCvmvdYt7ZfIpVlqRtXw96YZN6qiDN8WBkDnM7joXAy0qDQ7JK7sdSnjPn/s3Uv/qg1J9t7AuI2xFpEQIfZmeA33sz1hfOeGTTxbaJGdExG3ZPdI+EJOfo/ouA8qM1jvtx8SSzOqT4yMYBfNbEdWVAngHMBw/y/Zpz/i8xQAQlKSlm0mqEE58EsAy2wttPMFcixS0nmq1P+0TV04jILjIX6Ybq8mBZddPizlfX5MBNlnCG27tejCN9oU7ymvwtwJvQyyY3332vIi1qANUWRqPTcCQ1ZfVAdN3NhUrH/eqHC4g8BJGlw4DmFZwB2dRTGaomk4vuGG/aF8Rosv9acLtinIw6Sf10325JEVKtcA7I/YlEHYgKL0zFWMDnu9OfhCBuW23xNBGZyA+9g/uwzSQFvCEt5g4"
 }
