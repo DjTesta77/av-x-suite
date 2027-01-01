@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.43",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Transcodifica: pulsante «Elimina il file nuovo». Un clic e il file appena fatto va nel Cestino; l’originale non viene toccato e il titolo resta lì, pronto da riaccodare con altre scelte."
+                                   ],
+                         "corretto":  [
+                                          "Transcodifica: un film già fatto, riaccodato dopo aver cambiato l’obiettivo (per esempio «Punto ideale · file più leggero»), veniva rifatto con l’obiettivo di prima. Ora prende quello scelto adesso."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.43/AVX-Suite-Windows-5.43.zip",
+                                                           "sha256":  "a9938249795b045d6f70721b02ef695d76bb554a3a8c75d02489df0c8687df03",
+                                                           "byte":  16038161
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.43/AVX-Suite-macOS-5.43.zip",
+                                                         "sha256":  "6cfa8214bcf32ea101c606b2748c03837a54cfe31cfca4c60171e35819b184c8",
+                                                         "byte":  18171227
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.43/AVX-Suite-Linux-5.43.zip",
+                                                         "sha256":  "c2c1b912381ae08e0aad6b9f18d05f385a1d4edf12ec3a7cbaeafe2bb5deb0d3",
+                                                         "byte":  15548463
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.42",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7698,5 +7726,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Vz7xU6D/MFWYhEjW4vuesZdVMkg7IfoOw/1RCHEs/6h1sdWvfWclBA9FWxFBHulFhbfAKjZK3x+v8LJJdrsMe246/awIbo4v+OqMbb6ieyQhgH61xUD03c6Y86SWa02HpH1mOs4+pcHocVkk9XJNw1otUspK14Bbc8IipeotZh9L09wdU3MnIHtel7EMw4KKRULnjOAPf8QEEmHaufR7NWwhEFu3kEvWqKY+zeUNu554M+Y2OkrKqhLx+9VEhQLjJr29BHY207qN2Qn7FJ+U0bg5ViiQBokJ9j/wVfFND/zH1N6ISWmywbC5s5H2uxE9SXTdLmYs88qwa8a33Fh/mTxNfcwZiFMCX2ftyQA4P5b++PNKTp83ggcyG+lidlIqQdXMv4xo/udg1r2mCqHf3rdM26g2NFLs1xLDgbFS6VjxuFehaSQEsPe8rj2ZjBL1zhMypsR4BZX20nNqOpUC6qZo6ik56yLxCrTshO6EB98utHyEEkkxxVfq81v5SvCV"
+    "firma":  "n4JA9/roWa30u8G0c32lzZO7BLUMYnRWQYHY03I0AovniXnXwMUGi99WALt6hPqU/YobhP+uSXzkkJNj7x7Py9UXzo2/VTfuFdDZ0blypSu7McFRJHaMeX/Rp/H0ZUkfPgke1swEbCbb9QfMNW/iW9cE5y7KmdubTVjrVNPMZXADBlu+JJDqKxtIKIlN9p8EW23SOCj/hNY/EeT7nzydb80B+2kWx5UIm0IdwTtYjW79nPaV3z8U2FWTPMBDbgCIB/gSWWktYiCxMrzWc21eOxRDNyS1idN+VjjGItd1vw01pMDk6mIWxmEVy7FaFDQ2Ell15f80UrwOaUnFqXI74qPP2yr5zBUN6KTP/ILwBhmtslU5vW2AziPVHxVzbP1kyVKyYdZWWS2Duyrey1huwsLH0bkHxdYOLBLrm4UJoFmHZRSaC0hqLgkGnV9AbrS6bEItuZY0wx8wBUH9hLl0L/INlHEQu9m1iM68l+yu75b/26OSS7hTaRllhUp6GOXz"
 }
