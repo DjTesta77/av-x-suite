@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.38",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Alla fine di «Scarica i sottotitoli mancanti» c\u0027è il conto di ogni fonte: per quanti film ha trovato qualcosa, quanti sottotitoli ha dato e perché ha rifiutato gli altri."
+                                   ],
+                         "corretto":  [
+                                          "Un download rifiutato da OpenSubtitles perché mancano nome utente e password non passa più in silenzio: viene detto, e si prosegue con le altre fonti."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.38/AVX-Suite-Windows-5.38.zip",
+                                                           "sha256":  "13b3d7f6f6861ebbac9ef89bad26189edb58d34f1fc00711b6641fcd612f7ad1",
+                                                           "byte":  15543707
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.38/AVX-Suite-macOS-5.38.zip",
+                                                         "sha256":  "109388d720878d8b46f671db8fc0e0f1272befe31111fe0cd3bdf75796cf2fad",
+                                                         "byte":  17676773
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.38/AVX-Suite-Linux-5.38.zip",
+                                                         "sha256":  "7a9c12ff3e60a22e8b78184960932f655b742f527ab2e1736bd66cc3e542e6b2",
+                                                         "byte":  15054009
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.37",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7556,5 +7584,5 @@
                                       ]
                      }
                  ],
-    "firma":  "KcFDlqCJRAAD5Ibp/kFxbyxzND8gakCYa+fmhYNkkJb52vGKcbnOB1dgKmXKoiPH/QHLCNVTvXLKnA1SwwPfp10D5W4jXt5BCgGDX3fkQOWXL5oJpWzAQXyqDYQR169CSsGqEBUQFgs+oRbJFKXL4Kv2/cEMQzWMUXUvoA+6BUV2jHdQXoUGJwD9P6AJcFWSLUNyOJ4EA5tMkh8l59NMt7aebS0rPa99a2OUM5+cV9WIdDjO9ssA+X6uDoGHAJP+IOYhnXlQF3g1w5Hq7VnehWia3UgtvVsEO+mXhGdf1YGeXVdm6frh5IRsGpwY8/Wr6VNMmlzr0u0C3MS9J8qjnsmtFOxFi4Ouv8W/u+HSB2xAsxpHaAUUoQkkKRs8iWm0ss9/tMz5++COkurU3pZ2HQYFoAryY6Vqt5uG868b2ag35OwrplxT3mo6MM+JtSXLfvBVXARJGheiyQZg+RF6tL2CvyW1QQmst2oBIphufKqFfNOaQXQ3SRW25RwjK8R7"
+    "firma":  "hajqXeV+M2rVNR847JrrYhpRUolOA/AiJsWjjFvtZqihjTShukxotPGwLvLdnZ6d8TdNK8MVVr5aFydFLrpp+0sbB6RsiZK/ISKVyO4jVE0zUY26efFMLwN9SJw/koJy1gZL9xh/1o7eCYjauOg5ws35h4ATGLUtraCHou69A8rpd5JOmYWsh3YkvR/txR6gHA719e0V1fLHj6mzFYJw8sIy8X3XyX8DPXK5LiHWCtThE2VXv8FatuaaZdX3MzVkISLIT3I8R//fG2vgrHFT1YlZ+4ko7Yo98RXf3hV6bJ0KSIBIkb6WAaG/R+RWqSe0PFm/O2JAwRfauinRzflAwf1UzD4qhvXkVFARsfU3z4bzwdjSR39d7KU9g4NWAY115vmvWnWvpyzsd7flWYQrywJFF4NiDLHQrIR9lPDMEvtyzH4eANoFAAnm1kM81OI00wBpPSkdDgIfqZBrPOHrKBJJ3uv6DO4aFrrF5OobZ5KvoCg93p4/7A7YEm7QIwHJ"
 }
