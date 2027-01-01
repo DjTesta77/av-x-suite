@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.51",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Sottotitoli mancanti: SubSource cerca prima con il codice IMDb del film, quindi lo trova anche quando lì ha un altro titolo."
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli in rete: quando un film ne aveva molti in inglese, quelli italiani potevano restare fuori. Ora ogni lingua ha il suo spazio, su tutte le fonti.",
+                                          "I film dati per «introvabili» o «da riprovare» con le ricerche di prima si ricercano da soli, una volta.",
+                                          "Sottotitoli mancanti: i film non trovati non finiscono più sotto «Già a posto», ma in «Da riprovare» o «Nessun sottotitolo adatto», e si legge su quali fonti SXS ha cercato.",
+                                          "Avvisi: il conto delle fonti si legge per intero."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.51/AVX-Suite-Windows-5.51.zip",
+                                                           "sha256":  "edf672d17ba51014cbb59be0bfa3b8ede6279ae344f9c0d144ad96cb276e013d",
+                                                           "byte":  16128527
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.51/AVX-Suite-macOS-5.51.zip",
+                                                         "sha256":  "b7d3f4e8828a37d775890edb2aa3029938ccc053eaf52b7db037d5fdd3b380da",
+                                                         "byte":  18261593
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.51/AVX-Suite-Linux-5.51.zip",
+                                                         "sha256":  "318cf0068ab3f1aacc24581febabe38d52df4b2636b152ee522b3b888a8e1677",
+                                                         "byte":  15638829
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.50",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7933,5 +7964,5 @@
                                       ]
                      }
                  ],
-    "firma":  "LQgMrhcNvz/Ezv+6Q19oONcy3Js/JsczCSA1brQoUlBQCVC74FJOPMMCgCaIUq16KTP95pcweWmWBDkIZ07mf5sGiXjMud7bhdaME07B0WOYdrPMXGsSe3C5OBYay12zTEYaJai5033tOdMYqGiHDd87BQyCzPtUf9jaQnFAdnuzTyC6s8USfFl+t4gdE+te4WAYlOXMGgGZ21VZqbzbZk/ZU8Z8NgW1gjhGYPJfRA3vw3skbF5eCmGwttwGd7oxWxBW7qOtBD8FufhTXa71Qam78vINIj7FdnC5yuSLk9shqC6tkqk1XNWZllvDOAPCXYQFeJJ+w5o6ohSQWNncAYAgoUGV8V+kj18yoxgbkpv+dqp3KMtMilJGogUEWwUruVSe4MiEldE4sYskkejs3FbLyXyuca9rNeDlwle2QIxJOsTz6vNlFkTKLWa83GJRY+50LSKyuQ1XLfJAeAl7vKnlc6xR08uuY2n+c19sbkHty9N4LoGjpzdWL0i2F6ZA"
+    "firma":  "IYfUmxFE0E3uByAbk9bQFjdnumi0/yG+F4meApOWC3/JKaqasOHyjHnn+kGUKFFzjmt6CXbnypNeDpZDd0ff4r3DPzXzfS+2jPsqNNYnDIvo9smRSVyB0Rqi3bRPnHh3Uo6xJXLlXuZ4cHr0qBT64TOjLCWvRpuBCRfB4tJUDEWjHgiL0CttNDRnNGYnFrjOXQg6MSascPJeal6qyhe6Hn6tOZ/IF8XHA3kSQug5FtCkTv5Lqk7ngvbpxZ99IL1xUhedy9oFF7w+4eO4Vs6tNP0l3bBxGIvMWO8LAUl9z5xguuryMl9UdILe6l4n53FuvCxJNJ2mvNzSuijL0pfw6R3CMQBE6p/g4lzX7y1STangpNSGsCOImeYkwn3BJe1DM5W0rHT6NDn3rSAciwvG2rZ8Bzx9Zi895lo/sR8YrM0zBURbT/y4sMqeo1rjKQV2QZbhULrJ40+AEwc8QYDMQXWu4YoWeZMUJ31m6dhW3Sw80zZUJ6UnzYQLJWj+QbQq"
 }
