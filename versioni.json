@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.42",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«TV e iPad» (in Libreria, a sinistra): la Libreria di SXS si vede e si guarda da iPad, telefono, TV e altri computer di casa, con locandine, voti, ricerca e filtri (tipo, genere, anni, voto, qualità, paese, ordine). Senza Plex, Kodi o altri programmi: sul dispositivo basta il browser.",
+                                       "Ogni dispositivo chiede l’accesso e mostra un codice di quattro cifre: entra solo dopo che lo approvi tu in SXS. Si toglie con un clic, e da fuori casa non si entra.",
+                                       "Mentre guardi: scelta dell’audio e dei sottotitoli, avanti e indietro, schermo intero, «Riprendi da…», serie divise per stagioni. I film che il dispositivo non sa leggere (per esempio AV1) vengono convertiti al volo dal computer; «Più leggera» aiuta quando il Wi-Fi è debole."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.42/AVX-Suite-Windows-5.42.zip",
+                                                           "sha256":  "2d7b29c19cef6807b0229e868f2676f5e462adbd5c06d09ed08af453e62c357b",
+                                                           "byte":  16035857
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.42/AVX-Suite-macOS-5.42.zip",
+                                                         "sha256":  "d87d9bff76319cbbecf3b6835ce3a74e9543948bfe3ff27ef52ff7a6b1287ba7",
+                                                         "byte":  18168923
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.42/AVX-Suite-Linux-5.42.zip",
+                                                         "sha256":  "3886764c39341a57810c9578ab59da426009347e0123cd558c7c7bf2765e1e43",
+                                                         "byte":  15546159
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.41",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7668,5 +7698,5 @@
                                       ]
                      }
                  ],
-    "firma":  "p0laGQOXHGrEfEBA7Jonx/GKBiBnlX/AvCRcr64panLTNS5bncHj5WBocxEncSFylPNtWD80aES4OJaaDL0KSBm7RRhDPe+DAaH9Ud8pfa7xI5mzk9/5Qc1M2+N3+ZEVssbn78twKDZuiX1vikGd+hHN78tRQdND689x0t8kKE0fEKe/4yxdhkG///SklbT/08q4NJhpa8uDgHfr5r6C8hhNnN7WPPSN23gkn9i+o0gLC6BDf7xeelcFW9lzNaLpmpB2W/8KqI3r2Q7xBNUUDaj2FIhW8TcSP/4pKxs8zwZOSxiFJEpN6j3utfZMW/ky4vauiZt1aXXMruGNw4x+hdzdLtRBujjo3rkYGNlzMCo0COKvgmpMsycjA5YH8RQiJEau9DpReGQjKPWzR65Eq4O7EuzaKY4m50iQcVy8iCU0HFohO1lMsaFgtgZjSTzZMLEcfU36GfDyDG51ffcwxq1+id343oBVG+hI6SLpEnwhf7MFxCAPBfKOKmTwPvkF"
+    "firma":  "Vz7xU6D/MFWYhEjW4vuesZdVMkg7IfoOw/1RCHEs/6h1sdWvfWclBA9FWxFBHulFhbfAKjZK3x+v8LJJdrsMe246/awIbo4v+OqMbb6ieyQhgH61xUD03c6Y86SWa02HpH1mOs4+pcHocVkk9XJNw1otUspK14Bbc8IipeotZh9L09wdU3MnIHtel7EMw4KKRULnjOAPf8QEEmHaufR7NWwhEFu3kEvWqKY+zeUNu554M+Y2OkrKqhLx+9VEhQLjJr29BHY207qN2Qn7FJ+U0bg5ViiQBokJ9j/wVfFND/zH1N6ISWmywbC5s5H2uxE9SXTdLmYs88qwa8a33Fh/mTxNfcwZiFMCX2ftyQA4P5b++PNKTp83ggcyG+lidlIqQdXMv4xo/udg1r2mCqHf3rdM26g2NFLs1xLDgbFS6VjxuFehaSQEsPe8rj2ZjBL1zhMypsR4BZX20nNqOpUC6qZo6ik56yLxCrTshO6EB98utHyEEkkxxVfq81v5SvCV"
 }
