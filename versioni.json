@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.23",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli mancanti: se i primi due sottotitoli trovati non corrispondono alla voce del film, SXS ne prova altri tre prima di arrendersi. I film per cui non aveva trovato niente li riguarda una volta con la regola nuova.",
+                                          "Sottotitoli mancanti: se una fonte era in pausa, il film si riprova la volta dopo invece di aspettare un mese.",
+                                          "Film divisi in parti: il consiglio «Transcodifica» è lo stesso per tutte le parti. Prima «La meglio gioventù» lo aveva solo per la prima.",
+                                          "Motore: un tratto breve in cui le due edizioni hanno scene diverse non chiede più niente a te («Loro 1»)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.23/AVX-Suite-Windows-5.23.zip",
+                                                           "sha256":  "14f49cd14f1166bf3cf673928ed94a68ea748da98b5928d386986b70cf4239ce",
+                                                           "byte":  15432317
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.23/AVX-Suite-macOS-5.23.zip",
+                                                         "sha256":  "e18296104757654c2723515cae86b08d620661f2cb45e84fef82686cc0069828",
+                                                         "byte":  17565383
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.23/AVX-Suite-Linux-5.23.zip",
+                                                         "sha256":  "cf1e74fbde67e78e895240a570033e687cb6d5b44f4ca07f50299d42b1fd491c",
+                                                         "byte":  14942619
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.22",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7102,5 +7133,5 @@
                                       ]
                      }
                  ],
-    "firma":  "JiMPwY9S8lzRnkGu4p/Zrngd/dw8m2iaOC1rSXBDox5+99lPycbIJHXu2HXC1sk/mIt6L7zNOATpeLD/lnTrVzr1Yt/TdpncEBCKwlpJFjm6UkT8U7NxBnFL6moQZu7dk69kvwnCoJhqTYyzB/zEuLcT9o8nyT+sw2U/hPFxGrqarP4Fphvw31Ow+DtYj7weDt+WYO6JmP2S2i/x1d86Y4BLu8CCiDGZUr/rHRJf9tNeIk/v6l3RBaW6NrBDao33W1/nyuFQj81BhPl1zz5T33p6W1taW3tUDFDKwcnr6d689jhNrFLAcXJ/+UMSdneK+HMpoIYnfrshWZZifsz8Hk6Wgkuj/TQG3VGKBU4wc1bKjgYlmTOxPX02dlwVopS6zndQ2tMzj4zN7uTm+mm8V/UTWFiS4BNEG+BqsibtkYA/OQMUugMMfD27RKnE+6F4gSjCiw/cAJxYxFaPwovOohPHm7/nXdQAZ9mvBwvczJKOd3XQKGEeMm0UiaablTWs"
+    "firma":  "CQzI8UyAYUsROqhwaCJHXjIyPHG/0CCYq0ni3xabuDoO/zQQAac+l39rwjgtZaXnwa+6WaJ61fO3OQoAcH98unYpAG9Iy77WJAtlEXgtT30qFQ410vSXXL+NnzmnmFEPEti2W0nCTLfgfa1dmknbweKiPlKfS87zotEXrpjaFTch4h/NxgfF0NU4m9p1VpIGvbIAjwslan7YkEE96xNGFzJMclkThIqSYNwLSo1JHhsseoRjO/B+QtTa2edaOfrySuEj+IxtbgwKknTtv7vpumiCpk5N/boTgVim6kGyNMyE66gW23fkO27Aynaze9HJlG+H6HH288Q8jZybGHxwAj8Jt7UbQPzCGZXrIJP8D5QJpgM4BrE9Jii53Ie/ZVEkR+PN069edGJdZnOUHAxmIVoYsLv5xUZTgV/hVLQ5Oi5R18ROY0CGuiyoIwNrUR877Rer9UWOdFlFHxH+bsZw5pB4ytJ6d/IuBRZQQQJOLJtr88TpCKvD77q2tJWUkgjM"
 }
