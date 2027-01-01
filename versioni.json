@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.52",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«Tieni solo il file nuovo» c’è anche in «File singoli»: dopo «Pulisci il video» e dopo la ricodifica di un file audio, sia nella schermata finale sia in ogni lavoro finito della coda. Con più lavori finiti c’è un pulsante solo per tutti.",
+                                       "Lo stesso pulsante compare quando i sottotitoli di SubPolyLab entrano nel film."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.52/AVX-Suite-Windows-5.52.zip",
+                                                           "sha256":  "9bddda6274d7780f66732e150dc550dc8ec37e43f219ee2a588313e0f262684d",
+                                                           "byte":  16132847
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.52/AVX-Suite-macOS-5.52.zip",
+                                                         "sha256":  "5c41d91f3780c664ebe3b50c27efa4fbb93bfa6141bf64e10a1f6f430c768bb9",
+                                                         "byte":  18265913
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.52/AVX-Suite-Linux-5.52.zip",
+                                                         "sha256":  "3ed9967db5e82ef594d062326a08374dd47c8548c426afbc73b09ae422fb13a4",
+                                                         "byte":  15643149
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.51",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7963,5 +7992,5 @@
                                       ]
                      }
                  ],
-    "firma":  "F3coyp1wv1AGhR+8oHmGI1f/TRVSukA5M9w+BPtIwdqqF41Ig0EXzfvnqvQMYcoI/s+I6p11BsVRQPdiR+XQAEWXJ8iZ1z6FM4qFbIqn2Vn4lA5rs6k/bBvg8wyi/1oF9+Ru2zl80ReSVIH06+a82LB7DED9GKqd3Rs+UvJaqYFevhSuJoqJ62cGfPNZq/4ITprmy8Gzs3AmZQX/zFZUYuYLcMd7qWoj9inh++dw5Wfv0x7c8TZC+swiVItFL+AUH1z42iZ2Pv6/MKXZc+laWy5/Dn6D7o8C75jRkT8Wk2snQth3R4Rb9q/j6jAlgiLcTF5G7A/Dqzfas25tRV6MGy+wjwJ0w8KQaT+tMNQULyQSQyzmrLt4yYYMvKQKm+x8+eqpyk4JkIn/77j3Zsodaj0HO8wCSeakK9r5Vz17ShLmgdRvZzDLJx11v7NjQOTOq2r43Y167fnF+nt84lNI5nKNK6FJpLNrwYbtI/JbQcWujeN1PiYyMC8FLVOgL6jN"
+    "firma":  "ddWKv0BveFz+duxv2S06V+aI/FI7ZZrliwLoGfmFVrwpaKYQin5Dvm+lhQFxWF7VyIxqTJCZ/j+28IZ7vjkpnL8VFQIPenCvBbo8slauip4qcXjFV5ImCuY4+Prc9EMjp7UPDCVeupRwsgWxEDijuz25xybjl1VN12ZsWTvWoS9CfADVNKI8tXAM/Kv9/Yqe6Z6HxIFCsBqtcCbWf55QgL/jEAAY4cXj2sVg2JUgNcucLxL3UlSAXlHsm+p1EzCwWlDnkuYnvyeP/FND4CNlsloD+HXfO09NEBUaGT+Jp1HO87DnvonTJ+jF+/r2WK7IH0Iu0V11FLaJQcZOo3ej57mHtbt+NQ9FIXD+Y3Lb8gvv9ObDtySpI+IfrItIfsVkITYrB9Bi693J6s7KFlThpFAZUqbDIOM3q5OhIuvb8/Hk48X6fjhP/nBLX26KqDz0HlVvMCSmGF149W9leMLEU7GzfM1VZx/baOkLuRTJ9KLGQnW3rmjc61YsMNg8iFhA"
 }
