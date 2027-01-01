@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.32",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Chi apre la Libreria con film senza scheda trova subito quanti sono e il pulsante «Riconosci i titoli»."
+                                   ],
+                         "corretto":  [
+                                          "Mux fra due montaggi con le scene in un ordine diverso («Avere vent’anni»): si poteva perdere quasi tutto l’audio del donatore. Ora resta, e se di un donatore si riesce a usare meno di due quinti SXS avvisa prima di fare il file.",
+                                          "Pochi secondi incerti non fermano il lavoro nemmeno quando il donatore porta una lingua nuova.",
+                                          "Mac e Linux: «▶ Play», «Mostra nella cartella» e gli altri comandi che aprono un file funzionano anche quando il nome o la cartella contengono spazi."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.32/AVX-Suite-Windows-5.32.zip",
+                                                           "sha256":  "125561347f2621e7948a81bf5bde5298fe5593f4fd884b846ec841feec684bbf",
+                                                           "byte":  15532235
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.32/AVX-Suite-macOS-5.32.zip",
+                                                         "sha256":  "a59be5bb19f2cc6d6f43251e9ab26651f4e5a5da13bd4fceb2dfb541fe281af6",
+                                                         "byte":  17665301
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.32/AVX-Suite-Linux-5.32.zip",
+                                                         "sha256":  "dd2799c563024bd07864bc46c2ae5732439bf49e02e1a8b6a8fc8a9b01d37bf4",
+                                                         "byte":  15042537
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.31",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7383,5 +7413,5 @@
                                       ]
                      }
                  ],
-    "firma":  "qqHITjvFluvsl4SbFoOcNoNfrnnx2nl/wa/xBoG+if8j2VDc0WK6jTh7hdEdtHKJaxzG64KTtoeYtOLvfury8sqBVa0Lp3iP4ZOmQFVHdVGSsAhYlsB6DDyaIMeQSCXUIgzzlcHYV9x/PoUNHDJHTAYDizOUOfSi329GoJ3xbrUs8icdKCJbnTpROFdaY33TgOh53j7/TCFjFPT9C+txFbymfwtHa57JkL+G6ysT3iuMD8nO+Ar5U69YITjTh6y6nGB621oTU24mmij2luK5d2U52SCohkE2sJVKtG7EMjpXmgw5DMybgw7nkoFmfBDRNH7Eh5/Yt64xlYAmCFOa2tLl5ANHtgYXj7Jsw94/Ldi/1ujTxH7X0qEJwrnI/wh//T8d/1ESYG2NnnINRm09j+D/IyL6QZMCEm6mQ6MyYfmIgPRf8Bwyx0GuUOwBCwYFXTUvtsFgaM/3l6hKmFnXI3MhrgKnsvhuPHTKSTdorYsn8qqnK8eLH+GzKdkYcbUj"
+    "firma":  "DMKqVoStMapriNUDyO+sPZcbMlFJtf1xf0QIVAenYz+6V/YTJEwFf3rpXiD3J5+pUn/uVfmqB8U8zRWFzrrAwC9ObL1xz5WB3pN8FhOqHYR1SxaQSL+Zwy8WBoR13lTBuP2X5w+n5V+RmUZQCShn+AfVA00eAszbLNqFi4SEOiQtI545NW66unh28ZGWI1RrzowXN1hSG1Z5IiqoVtLk86UjwgASj+Y3Pyp71tNpTTvZhEtursvx4xqKXU6c/w4vqncacSrviTCwiniHkNXJB/Ftvc8pmGGML5IH2Sp7e5osaIKSLuehAd+zEWXwXKXxuMhSPEcP1owq7pUeUfOS+M5umwiN4b8k1Qvq/w4w6QjcSVCsK6PkIZvyaw6dzTzovsh1iQpN7az8GLsH1cJ1KdufUMXCi+4BOoARi0lpB6i1gSt7q2gSZZLCiUBl5lh6ZjSI3IApHzOfV+JtV6ZKqlWbLLrDSrYJa28co8ONEUXaNbip+q2Mua3NHW9XLs6q"
 }
