@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.26",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "qBittorrent: i film su cui lavori si escludono all’istante, senza nessuna rilettura. Il torrent si ferma e non punta più al tuo film, quindi non può scriverci sopra nemmeno se lo riavvii o lo ricontrolli. Succede appena premi «Tieni solo il file nuovo».",
+                                          "qBittorrent: i film solo rinominati riprendono la condivisione senza essere riletti. Se un controllo serve davvero, resta un pulsante in basso e non apre più una finestra davanti.",
+                                          "«Apri per la revisione» è immediata: usa l’analisi già fatta dalla coda. Prima la rifaceva da capo e dovevi aspettare minuti.",
+                                          "Guardare una coppia già lavorata non chiede più se far sparire quella sullo schermo.",
+                                          "«Revisione dei tagli»: l’attesa prima che cominci il donatore si chiama «Inizio» e non conta più come un taglio da controllare.",
+                                          "Motore: al posto di «SyncX Ultra 2.0» c’è scritto «SyncX Ultra»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.26/AVX-Suite-Windows-5.26.zip",
+                                                           "sha256":  "6968ec9e137ae170ff9bccb7d52d21ac2363431d62aa64d51f66ce7da615b391",
+                                                           "byte":  15454109
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.26/AVX-Suite-macOS-5.26.zip",
+                                                         "sha256":  "118e48149f0c11c9d97cf7fb4e71daedf1a70ba1ee4b8688c53219f8e1c4c1f1",
+                                                         "byte":  17587175
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.26/AVX-Suite-Linux-5.26.zip",
+                                                         "sha256":  "31e8bf66f9e6e5f14444e605790268626446cb16bb924b08595fae342fae1dbd",
+                                                         "byte":  14964411
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.25",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7192,5 +7225,5 @@
                                       ]
                      }
                  ],
-    "firma":  "pgPr7QQEOj4aHuz2TRqyceSuJ5gOIKiqG5OpOodQtdlWMLYKLxM8VlhdMKmQKgJgZ0Gg18FTcjgyB4Bf5vT30c26IijOoflgHoK4PH/7DAbKIKQyLBhPXZcuydnaBGLV5TfYI2VPmZqhktmpgLHYf/nopWlT4Jp/mHBIbtiVMdjXZN4m27uPCZUQs18IU5qbMW5KQt/jGLGOpOJkU8ny0A0s20wls7dS5pgZdGCEtzaKY+mngmStb8k5bCF9fK+HZZwwy7kVl4pyQ5xkDQBPzZwVJFX94UpVHcIX1VwpqeCR1yXi/ADkJqjvgqZhNXVY69YLudRtuRYZdi2aOx2rDXSOu0DiN+2T2RiQb2TK1OGBvSs1vZyzVh6YgCPnF6zmtFqKIoFqNP09zzCiUWtK6gvkEdE27cLf1b/wVqeUXpDmeiYCnvEaYSbEuJgtriBlP/pqaXQDZItr5VKnOioz0mFY1z+PSXYVesvd1tiHDj5jrDL6WqXKiZyu4HNSm/BC"
+    "firma":  "bRWBTpEBgMkCbbfQ8lzv2A1EcoxtJJBpewFoZgFhJpKMm0nNQXkyb65YWTsS5znN1V9TQ+d3lBg2tRLTL8IvJGSPGfvhSChFYPy3VdifFMyzeBbHLVqUfM2qbiyTwpOiMT6MQ7NHASBUlMMSwtKPvfd5gBFgxWaiei8fGeDd2247thDiklSe4PPeupc5nAIwJrZ+Gx5IU1Cytsj7dAsIQWmpwqNtgRJAQi7osayCkvuRrsEouzEIHqTobP+3M9rMYLnbkL8EFza0B//r0ofisPl8DY0c5eLolIB+ZoITFqt3/ZGXyzsKeijPiFltvvXuArmWMVBm1jY0TwlYHMku9PPVWvit3Aj6pYvZZ5dnr+mDq5XTsjm0e6AzzvmPMB/2NRHNlURy0d9zNAcO2BBuW9F0rQeTW8ki0GROoZi6YqP60PNqxduy+kLMB7Tyd1rSzyLhC29fiCE48brYeUhqfeQyooCMfzOTf+JGykmtemys1PgXpiUouCXgcw2uM6gK"
 }
