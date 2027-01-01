@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.57",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Aggiornamenti: mentre SXS aspetta la fine dei lavori dice sempre che cosa sta aspettando, anche quando è una lettura e non un mux."
+                                   ],
+                         "corretto":  [
+                                          "La finestra degli aggiornamenti non lampeggia più: durante l’aggiornamento si rifaceva da capo ogni secondo. Adesso cambiano solo percentuale e tempo, e l’elenco delle novità resta dove lo stavi leggendo.",
+                                          "In tutte le finestre che si ridisegnano i pulsanti vanno al loro posto subito, senza saltare."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.57/AVX-Suite-Windows-5.57.zip",
+                                                           "sha256":  "08c6873e4b56faa3bdb84d2718c0a85938bea9dcb1ff9344e1d331ee2a20eccb",
+                                                           "byte":  16201949
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.57/AVX-Suite-macOS-5.57.zip",
+                                                         "sha256":  "896b01f9c9e77dd63701b555dbcacb4f135b6f91b6f724aefbb601d2c7ceb2fe",
+                                                         "byte":  18335015
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.57/AVX-Suite-Linux-5.57.zip",
+                                                         "sha256":  "c4c67a132700ae9e144849f9c6575b2fef32947b23527aee5033d538268b9754",
+                                                         "byte":  15712251
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.56",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8114,5 +8143,5 @@
                                       ]
                      }
                  ],
-    "firma":  "BD7pYU8sLyozxvxY4mD2tSaa4u5gWP1/KMjjLiyrTxFqhSoC7vwiuRPRCxjWvCiNlV8yywSavj9FD0Mg8waXImOE1XkKez83y+kmcxfT9NTfK0xw1aTk4tscOqjniN6AYXeoaQbZZ9d/HQ28IPVC3FRRUqmRVtcXnK+iwes43zh5AxkgHm7aTzm3ZEy3LwrHH758YTqT1pz2vKn9pNcLM/g+/6/K6FRR5q5gNw1u4ELR9vc4S9M/wsXdhYJTWPBgIFeXG6JiT9qwpu0vE5wY6PEz7L74+pjqe45pTIcncnHiun8ZoNgavEkG1ub7bs5wqBQ/9T0aYbHCDDOc9DDAV+meMNyCr1VIsRtcxzHgMtiKIfJjTl9B1BaE8got3ZV//vPqAk23XyrADGyP/J5V4c3IADq2AJ/+jVJqsG9P2qtXiLRRQD8pPDqC28t4cbuGauF+mbH2EhsMtW8rrsIM3xL2I6FGq4XFVWywHGVzQHfVMpy/sO8zu1cOBOkJpV5A"
+    "firma":  "vXiFfLO6KKkW5l2CI07IPJkGwWUEGtLFnYIxmH4K5jxVLPp4S1s7iYpyfENL25FEJsiYuxwxXlraKO1xqRnkGp97pG7GQUc70EXyI+/z60dXpNlXqft+j0uz8j4SX9W7BpMGtjPLCKSP6ELJumcPNGLZmxjzShBqyfTEeIrMAKZNRbv5bFoGkpJCpEkcBOHNDJMSKydiIK3JAPR/P/u7jDrWu5KtygO19CzLkO5pKVaNcUT04kjAG4zPFKQprns0+JcZopWa/OtdMNHJs4F2EoAYyJtiRUIIMDJJ8gO7Hglv73H+2lK0ZyfCu0dfh1aCfhqWenhdQV0FSr9iwPjzmfCXTTkkAxP3ovfvvzxTyg3kWLJfnrVvlZCCGzt9RTqX5EPi/lJkq/SDIw5n38DvNHNwp7PKPtlM5RsqHW7zCpH8Osj95Wo59DMs7k1jOifPfmkNEoy+VroLklHV3SzKdFv98FeGMf+N3doKJe/ikGlqoYah0PJ7PYUnaY1ayoLB"
 }
