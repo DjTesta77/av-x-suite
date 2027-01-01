@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.25",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Dopo «Tieni solo il file nuovo» la coppia sparisce anche dai riquadri Donatore e Target. Prima, se lo premevi dalla coda, restava lì («Patton») e si poteva rifare un mux inutile, e SXS chiedeva «La coppia sullo schermo non è ancora in coda».",
+                                          "Lo stesso vale se il donatore o il target va nel Cestino da un\u0027altra schermata, per esempio da Duplicati."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.25/AVX-Suite-Windows-5.25.zip",
+                                                           "sha256":  "7c218db90ce91088caad56699be8ad67b73d8a144cd5a021180ec9fe238edb7c",
+                                                           "byte":  15447005
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.25/AVX-Suite-macOS-5.25.zip",
+                                                         "sha256":  "afd9eb3fe737d123467e9ea8d193789f4be44b95551a37054868cd569763ceee",
+                                                         "byte":  17580071
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.25/AVX-Suite-Linux-5.25.zip",
+                                                         "sha256":  "bfda11ddf34158af0c699d4cea09c4206678736535e21b75b522cfc956c61e5e",
+                                                         "byte":  14957307
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.24",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7163,5 +7192,5 @@
                                       ]
                      }
                  ],
-    "firma":  "zWqhz7HiZLE/KwFZhRzcOlAS54OracvTjLOTvg0FPCj9nUs3x7xnE0H9i+h3xeCgqb+ngWEkqmQyr1j82M5DpAjaI8kyIhmkPUOZjwFSZQPVYrnOkSBixlgUZaCmqbiOzyEr2iXCtRGQONs+x/milWxZPwjT8RH2QcsaQc0IGGyX1/IDmUOjaH3k8N0UEYfIYmn4pcr/JnF0qbyPXXe87mlmIETeeESBzfF5OJH7IRF/SBOJVidZ30YD4C/MlBuAE7rQWOu/GiKGa0SDckMB6RzHQyTYd5uLQWqF5IDb5w4izKyLJq8d5SWBTUnZJqdly2kOwHigj1lc6SkMX2GDRBAqhHhrCSiSCvz9YmJhCGA1rMpduaIRM/nrQfJxMus4oGOot5mBfzCNOHzba2Uqd0qwyyEGUPV93Hj0oESn5wbwwNUahLhp3UNncOzEIqd57JjPzrB11iCwi54nQEQBEK20QMtYK8bRt0TMf2w6QTj+s4BK98V03koMSuEFZbzz"
+    "firma":  "pgPr7QQEOj4aHuz2TRqyceSuJ5gOIKiqG5OpOodQtdlWMLYKLxM8VlhdMKmQKgJgZ0Gg18FTcjgyB4Bf5vT30c26IijOoflgHoK4PH/7DAbKIKQyLBhPXZcuydnaBGLV5TfYI2VPmZqhktmpgLHYf/nopWlT4Jp/mHBIbtiVMdjXZN4m27uPCZUQs18IU5qbMW5KQt/jGLGOpOJkU8ny0A0s20wls7dS5pgZdGCEtzaKY+mngmStb8k5bCF9fK+HZZwwy7kVl4pyQ5xkDQBPzZwVJFX94UpVHcIX1VwpqeCR1yXi/ADkJqjvgqZhNXVY69YLudRtuRYZdi2aOx2rDXSOu0DiN+2T2RiQb2TK1OGBvSs1vZyzVh6YgCPnF6zmtFqKIoFqNP09zzCiUWtK6gvkEdE27cLf1b/wVqeUXpDmeiYCnvEaYSbEuJgtriBlP/pqaXQDZItr5VKnOioz0mFY1z+PSXYVesvd1tiHDj5jrDL6WqXKiZyu4HNSm/BC"
 }
