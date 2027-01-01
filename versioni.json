@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.44",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«TV e iPad» → «Mostra alle TV»: SyncX Studio compare fra le sorgenti della TV (DLNA). Si sfoglia col telecomando, senza browser: Film (dalla A alla Z, per genere, per anni, voto più alto), Serie TV per stagioni, Ultimi aggiunti, A caso. Il film arriva com’è, con l’audio 5.1 e l’HDR. La TV vede i titoli solo dopo che l’hai approvata.",
+                                       "Scaricare sul dispositivo: nella scheda del film «⬇ Scarica» salva un MP4 che iPad, iPhone e telefoni aprono da soli, per guardarlo anche senza rete; «File originale» salva il file com’è. Anche per le puntate.",
+                                       "Audio 5.1 anche da iPad, telefono e browser: non viene più ridotto a stereo.",
+                                       "Pulsante «▶ A caso» nella Libreria sui dispositivi: fa partire un titolo a caso fra quelli filtrati.",
+                                       "Dall’iPad il film si può passare alla TV con AirPlay."
+                                   ],
+                         "corretto":  [
+                                          "Transcodifica: «Elimina il file nuovo» toglie anche la lavorazione dalla coda.",
+                                          "Un film HDR che va convertito per un dispositivo non esce più slavato."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.44/AVX-Suite-Windows-5.44.zip",
+                                                           "sha256":  "5dbbcc87bacdc8d273e5807b40d1b5855e91137e55c698872463457ff0c8637a",
+                                                           "byte":  16068128
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.44/AVX-Suite-macOS-5.44.zip",
+                                                         "sha256":  "81e13cc80a5b825db77f7dc4c8e7968df7c06a41948c7fd4c343786f1c13118a",
+                                                         "byte":  18201194
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.44/AVX-Suite-Linux-5.44.zip",
+                                                         "sha256":  "92eca5e87c22b476f23a8667f82938c7a0dbb9805aff5fad9280afe5a4be9a39",
+                                                         "byte":  15578430
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.43",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7726,5 +7759,5 @@
                                       ]
                      }
                  ],
-    "firma":  "n4JA9/roWa30u8G0c32lzZO7BLUMYnRWQYHY03I0AovniXnXwMUGi99WALt6hPqU/YobhP+uSXzkkJNj7x7Py9UXzo2/VTfuFdDZ0blypSu7McFRJHaMeX/Rp/H0ZUkfPgke1swEbCbb9QfMNW/iW9cE5y7KmdubTVjrVNPMZXADBlu+JJDqKxtIKIlN9p8EW23SOCj/hNY/EeT7nzydb80B+2kWx5UIm0IdwTtYjW79nPaV3z8U2FWTPMBDbgCIB/gSWWktYiCxMrzWc21eOxRDNyS1idN+VjjGItd1vw01pMDk6mIWxmEVy7FaFDQ2Ell15f80UrwOaUnFqXI74qPP2yr5zBUN6KTP/ILwBhmtslU5vW2AziPVHxVzbP1kyVKyYdZWWS2Duyrey1huwsLH0bkHxdYOLBLrm4UJoFmHZRSaC0hqLgkGnV9AbrS6bEItuZY0wx8wBUH9hLl0L/INlHEQu9m1iM68l+yu75b/26OSS7hTaRllhUp6GOXz"
+    "firma":  "QGUJVoBS8g2Jm1VEEhtorId5rqCwIXujkTZFGtxybyQr7/4q02J58wCbfREArypt5jWlr7AB/MG9QqLMNqXfJWiQgd/qOvdD2WrqhndXKPgrXGeyqf0PGCgoNAFKYkdJUSno60TTzk/mWVjyw2PClTmzId1faGbrBG/vdBtmu96pBzSX9n+BmUeiGRiKpUjzg+DFULRaAK9RebkUlgaxptAwlZtNNFB/qyxOECgFsqSJPD/5h+BhYuWIKnMfrmriQ5Wtmk1/f+M6d3RyNVXPte8xzgIniuRMwSR3MVIwntwSIDK5PmAjfuikqcK7zPrehRj5T7b3J9iKZNfgYm+cqHpROO/beFJwZ5MsOdTe7fsbEZ3nhkYHkYCIrlBytXBUfYhKKDkJ4NqnhdBS0KugIWmic4XYnZg0NJ9DjzEry4RUUbq2ykB5nmiVZ8PGRSX4lsVZtY+kTvNj+yzPGmiMA0xeH4x68dK/tbbGqO2FeIY/I1K2jULEIdrcm9KJ/glm"
 }
