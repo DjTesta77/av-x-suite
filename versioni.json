@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.49",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Kodi: i film e le serie di SXS entrano nelle sue sezioni Film e Serie TV, con le schede e le locandine della tua Libreria. Nova Video Player: lo stesso, catalogando la cartella di SXS.",
+                                       "VLC: «Film» e «Serie TV» di SXS si possono mettere fra i preferiti, in cima a «Sfoglia».",
+                                       "I passi per ogni app sono in «TV e iPad», in fondo alla finestra."
+                                   ],
+                         "corretto":  [
+                                          "TV: una lettera con troppi film si apre per le prime due lettere, invece di ripetere la stessa."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.49/AVX-Suite-Windows-5.49.zip",
+                                                           "sha256":  "74c94a0990f269c3843fa3e28c777027ef59876a9c3685413df18821a240489d",
+                                                           "byte":  16119695
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.49/AVX-Suite-macOS-5.49.zip",
+                                                         "sha256":  "de078d09a7905051bfd7fc40c7e8dfc38f28ca88f1c632bd86ee23638a30cc5d",
+                                                         "byte":  18252761
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.49/AVX-Suite-Linux-5.49.zip",
+                                                         "sha256":  "023f2a4001d6665cbc250928fa810b74c193a3a3d4140a9db24cb53363d3e2fd",
+                                                         "byte":  15629997
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.48",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7875,5 +7905,5 @@
                                       ]
                      }
                  ],
-    "firma":  "EEEyM6LwZhzPcNmSCKegaEc5HtjnqNsRrT2M1ijZOXxl82LeL98irLnaVOKGZ4Rwv/H5Rmi5YETovDcut3d4dxiyPYNsxCdvvRuOgUqNQCxkMSlJAbPakC47+JPIlvHxO5N2wGJKdXaQ0IKAaTYUgPJJrf9kPv7KWthi+RQXXawSqmOS9vDNlFuVTNHVboARWlRQj93Iaq4smYUjR8j3kF4pJoYWs5E6kxwaNXSkNCKZXrtcia3bY2C7miVLCosWlmspHLxZqsDxsM++hdgArUJt0Y0kYt8BWITjSdPFtKaWHdpHwZlK4LcnFyEa+jrM42mV/pjR8//H40piF1fDdA0mmjXfvYfZBnlIHAlMFjye7yHsB6NpfQEO6te2Ku5QgU33DIXvoi8dh8QlrvlVTeF2CAqzs+VLDBczwNKN3d0nmdYS3quihR7r4MPYQcDjN0Qd+BjSxkyT2r52lNL6qN7RNfxpJLpcqXCH2RV9W9w3Mkzl+Sx/rJpT8SuLWEfX"
+    "firma":  "nU3X5PmWYmJC6cCkU+b7gcKBy4pPioOk7B1upmnVRORGEoz57hvppUYQN6PyssYvK1TCHkii+Y8z5FIeAPfFmR+MVs1YEjrLi5VS+90Z+t7sjnMcFOo9f+Q7s3CCV1TAnZyAkKdj8LAi4zABMLFzQF25QxCqL7ClxVoBpYWxLnrFchZkeCsNoBD5/8MmWRqwI+NgheU4kQ4vKnNiSjvJhsW4tMU+W/CrNRNbgeDmAANSEu2megskp/gaiHbL2fcBqZ2etVHiXOImxZOEDkMLRMkloJbNsxifqdbzzyY/8GruDREUZVWt06YBc3FeuHUn3ebiWGU9mSrDXzckoUyER6vhntezA9kbRNBnNN7lrYIAWnrUJ7RmHoniDvJvtNaDl0sb37SYztw2v5OOQKlxBrgGSirwKDt/gv/8xq1bl5tzu7tUgxa4BbBlWAk7T3mJiDxKhGBM48qh6RCnEOvaS5kJEckse71mYRXOHudgz/Zh3dTG/uYn0Fnc8fAlMzOW"
 }
