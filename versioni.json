@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.41",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "I tempi di ogni passaggio lungo del mux restano scritti anche quando il lavoro riesce: si può sempre vedere dove è andato il tempo."
+                                   ],
+                         "corretto":  [
+                                          "Mux con pezzi dell’audio del target (come «Tutto In Una Notte», 32 GB): per sapere dove finiva l’audio il film veniva ancora letto tutto, circa quattro minuti. Ora è un secondo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.41/AVX-Suite-Windows-5.41.zip",
+                                                           "sha256":  "0bb9fb68ee251bfb9ac2f9ba7005cadb30fba19ac84128c4815114b6d18dd341",
+                                                           "byte":  15547499
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.41/AVX-Suite-macOS-5.41.zip",
+                                                         "sha256":  "56f6c3d312c51d3ad6dac85a016f86f420f90dfbe5c57ba85954e0c061ff3fd2",
+                                                         "byte":  17680565
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.41/AVX-Suite-Linux-5.41.zip",
+                                                         "sha256":  "967a998c63528ec9c4ab0bc8749eebd47e68f09d5f89550490835633cdc45d3d",
+                                                         "byte":  15057801
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.40",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7640,5 +7668,5 @@
                                       ]
                      }
                  ],
-    "firma":  "rfCtMfKfYy37Y0kTUSqnIGiTcLDrCHxF4B4Q7hKiAj6mzno4/wjoWWiZsb476U2I5w6mLYbwglS1TZzqnhjMgPPDzxJMuO1iKvcdVQzSZua4Qdoy2J4+/Uvx71QBM3Xv/Izs83nr5r/0+brEaHD/3mG5IU/d2KJCTNf7AJ+ylE3ynvBSFn2rSw73eyFk+kUJCtuk+cv0gq07Mp5VEgyexT1zGTwG7gqmbIOnNJdu4edroUr6Jnd/iOZyasi+9xjqKOmnif02PCisuPRrUVhI0r6VvHJ6h3uz97PN+O8FAPZIdAgEk41V87Of8+4e/2/t8eIrOVdktyXH0VQLlk19dX97+vba7uPPTWDZP+9JCaWOlNocQUHJkAf1+pr1vvCngbMO6Vk65iPEO0SpaIDi/mRWuOlQWb/1WPCGwzb7hc6A8BuiG8QTzLXW2ou9RPvPfwWNpWxboadCzc1N8XxCcV+qcYTkcRxBeQqLlb05wbHa/EWENIMQpIFaIxab3t5S"
+    "firma":  "p0laGQOXHGrEfEBA7Jonx/GKBiBnlX/AvCRcr64panLTNS5bncHj5WBocxEncSFylPNtWD80aES4OJaaDL0KSBm7RRhDPe+DAaH9Ud8pfa7xI5mzk9/5Qc1M2+N3+ZEVssbn78twKDZuiX1vikGd+hHN78tRQdND689x0t8kKE0fEKe/4yxdhkG///SklbT/08q4NJhpa8uDgHfr5r6C8hhNnN7WPPSN23gkn9i+o0gLC6BDf7xeelcFW9lzNaLpmpB2W/8KqI3r2Q7xBNUUDaj2FIhW8TcSP/4pKxs8zwZOSxiFJEpN6j3utfZMW/ky4vauiZt1aXXMruGNw4x+hdzdLtRBujjo3rkYGNlzMCo0COKvgmpMsycjA5YH8RQiJEau9DpReGQjKPWzR65Eq4O7EuzaKY4m50iQcVy8iCU0HFohO1lMsaFgtgZjSTzZMLEcfU36GfDyDG51ffcwxq1+id343oBVG+hI6SLpEnwhf7MFxCAPBfKOKmTwPvkF"
 }
