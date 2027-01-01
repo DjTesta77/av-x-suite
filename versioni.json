@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.34",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Avvisi: «Film protetti da qBittorrent» è un avviso solo al giorno, che si aggiorna, invece di uno ogni dieci minuti."
+                                   ],
+                         "corretto":  [
+                                          "«Sottotitoli dentro i film»: due lavori sullo stesso film si aspettano, e un film già sistemato dall’altro non risulta più fra i non riusciti.",
+                                          "AVI con i sottotitoli dentro («La capra»): entrano anche loro nel file nuovo, senza passare da «File singoli».",
+                                          "Sottotitoli che finiscono poco dopo il film: se le voci dicono che sono a tempo entrano, invece di restare fuori solo per la durata."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.34/AVX-Suite-Windows-5.34.zip",
+                                                           "sha256":  "245bf0371bfe642ef7457b938cb551fe6ec4e5632535ff51feecbd7f6fd18a96",
+                                                           "byte":  15538283
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.34/AVX-Suite-macOS-5.34.zip",
+                                                         "sha256":  "f927a9e1dbb6d180045b031ccec02303a42d88fc944e03eed3fe8062c80c9f2f",
+                                                         "byte":  17671349
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.34/AVX-Suite-Linux-5.34.zip",
+                                                         "sha256":  "0ba56aaa126d4e3ab55235b5eeee90e8a05bdbc3eb58b58783ce9282296b4210",
+                                                         "byte":  15048585
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.33",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7440,5 +7470,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Xc7JAA6jESpe3FvQvDel8rznKBMuFejP24MAv6Ymmbh3hvd3ipSrm+SMJ52aRzGa6PxBnrUDRpk8VYHkFyVGvdw6RHstxD2+3aAxsFF4hR8hEJeht6kGVRBFiI8lFcDdaf3gaV+iKsn0P6TRiSBWQuEUNGP0+3Z0TX65bKmb8riMqm9HNRf2zdCPWcwxi76WFNBfs7Ftc7HEUqhV5ERYvkYvsF3r3oaaDkclaVHI3Uj1wkRQLVR3/0Tp2pLf+RN1TtoMYbDovPoAT2ABRLUYmWwjyUnukp/XDuVVrxRu9I7LDESjP7Oui+3ic9bnb1fW2CVrHooE924jFBfNOtsDXoAN33m9FQTRojT1qLtWTNr926kXmdQsALjPSkVMIzkazrQh+j8e46dXeEObvoiuP1qTS/QDhlW2AQ2q1WedjiAq1cuJZVKl6EtQc1Vi0fpl9rNin0xh9Z0g+51MXfD0zMYkgUqIbcOxFqnUoq38Vynx1KtfuPQO+TkANTvG9HVu"
+    "firma":  "gnLGnBUuEgz/oj8XZS7jplawtpOeZdgulDi/lNaMvCZ1PGpkrIjvtATtF2EgXDv8NLjc7Zxb5ophzmZ6BaUjQEpIjLP2K6X9lwKaAVsI8obyuiDCGG0+KvjXc9swR8Z2zXimkkRWi8l6uNm6j1DvKzc80eeHN3mt4GOJFYbU4PhefsKXk/4lKNTWaPTtu38OfCimhqEQIljOnXeZiuYaidgXrcz1Y/ByD+LCgD6R/MQDA/QLWFOHBragElB+GxV9gcdqz58Mw+uCMtpyxAEE7mUWhYvN3Wid1oNmnCL51erH1sMiEXwqs0b1mgVWx58Fy5Oo00DTXVVns8di/J5nIO831P8I8Jp1IW4VGcARxFpyRnUXeJvdvyz9ykqTxt74drFjGmhL+GxLc+qhUnehgcZP89Rm1deJ6+EneHcxq9l3ufAcpWOgrX/Ulu08jfTHbHFpA14jDqCnoylR70gVdX2WMi+CuSDXIVV6vY9MDb2CDd49BOJ7LiX2A3H9r8uR"
 }
