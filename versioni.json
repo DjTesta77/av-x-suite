@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.37",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "«Scarica i sottotitoli mancanti» non si ferma più quando una sola fonte ha finito le richieste di oggi: continua con le altre, e si ferma solo se sono ferme tutte, dicendo quali.",
+                                          "I download finiti di OpenSubtitles ora si riconoscono: prima SXS riprovava a ogni film senza dirlo.",
+                                          "Un film a cui è stata trovata una lingua sola non si ricerca più da capo a ogni avvio."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.37/AVX-Suite-Windows-5.37.zip",
+                                                           "sha256":  "9d5080e816e251c03f10746183edc3f825f63518b517a19253bb20d50aac5dcf",
+                                                           "byte":  15542027
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.37/AVX-Suite-macOS-5.37.zip",
+                                                         "sha256":  "7888c54850febf0b382c7603c41666468659e9a5ebff7ddbd50325bb5f6b4dd8",
+                                                         "byte":  17675093
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.37/AVX-Suite-Linux-5.37.zip",
+                                                         "sha256":  "3d2f3d0f9210586f25f61e4b7978d89ba3726a8d1f19837cd62d09c6d07d3a1b",
+                                                         "byte":  15052329
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.36",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7526,5 +7556,5 @@
                                       ]
                      }
                  ],
-    "firma":  "nqjWWQQgV1vfdZqXVLiu8i6gL84w4x1Bm3ppeExtEajHTxJFKEKT2ErH3CwOyjRi73xGg5W3Dz1ciBuAgjm5exdijAa7cWK1BQYf9WWJO7MSCJ+jhzsxTmyzht34mqesNpwgwnCkJnsJl6PxIHE/QC1eo5wIMf7y6f1WrG4FOY47Tg1XmZ2CY5R1yorh6rZt8Q7iek/yYVLWIxr5dHJjCVbAOmWv9plNZ5iHH8yqyfl4o4XoU8EgE84IAzocQUu+eA/us+UXn19laSiwXstWiOu0kopIBGudYYBfdNrlNrGEVoGRz/XEsoNG4vxnRCK+FYglxkQTUk3HwrdYYWDjXEy47Kl9nTbMSMIVoLLd51pURJoI/iTfP4GFAXyY3JYbSs3+1pAo/b8DgHIwadd6HekkI2Gk7V0BAAUj4Cxy2JgbvLr1OkIpar8To2nHw5qpilMjsk2uNABglRolq8+MD7db+oJK0qQrbGLY9KgIJRxOd1CEct+kBlWuPzqrBEpQ"
+    "firma":  "KcFDlqCJRAAD5Ibp/kFxbyxzND8gakCYa+fmhYNkkJb52vGKcbnOB1dgKmXKoiPH/QHLCNVTvXLKnA1SwwPfp10D5W4jXt5BCgGDX3fkQOWXL5oJpWzAQXyqDYQR169CSsGqEBUQFgs+oRbJFKXL4Kv2/cEMQzWMUXUvoA+6BUV2jHdQXoUGJwD9P6AJcFWSLUNyOJ4EA5tMkh8l59NMt7aebS0rPa99a2OUM5+cV9WIdDjO9ssA+X6uDoGHAJP+IOYhnXlQF3g1w5Hq7VnehWia3UgtvVsEO+mXhGdf1YGeXVdm6frh5IRsGpwY8/Wr6VNMmlzr0u0C3MS9J8qjnsmtFOxFi4Ouv8W/u+HSB2xAsxpHaAUUoQkkKRs8iWm0ss9/tMz5++COkurU3pZ2HQYFoAryY6Vqt5uG868b2ag35OwrplxT3mo6MM+JtSXLfvBVXARJGheiyQZg+RF6tL2CvyW1QQmst2oBIphufKqFfNOaQXQ3SRW25RwjK8R7"
 }
