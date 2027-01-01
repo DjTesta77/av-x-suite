@@ -2,6 +2,38 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.28",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Transcodifica: non si apre più sopra il resto, è un modulo della finestra principale come «Donatore + target», «File singoli» e «Verifica». Cambiare modulo non ferma la coda.",
+                                       "Transcodifica: a sinistra il film di partenza con tutte le caratteristiche, a destra il file finale, sotto il riepilogo con qualità, tempi e avvisi. Vale per i film da preparare, in attesa, in corso e già lavorati."
+                                   ],
+                         "corretto":  [
+                                          "Riordino della Libreria: «Lingua nel nome» non rilegge più tutti i film a ogni avvio (da uno a quattro minuti persi), guarda solo quelli nuovi o cambiati.",
+                                          "Riordino della Libreria: la prima ricerca della lingua originale, lunga perché chiede ogni film a TMDb, lavora in sottofondo con il suo avanzamento e non tiene più fermo il resto.",
+                                          "Mux: le tracce PCM (audio non compresso) non fanno più fermare il file finale con «pacchetti inattesi».",
+                                          "Transcodifica: con la grana molto forte il file veniva troppo grande. Ora conta quanta grana resta davvero e non la percentuale: «5 tombe per un medium» passa da 13,6 GB a circa 8, con la grana ancora ben visibile. I film con la grana leggera o normale non cambiano."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.28/AVX-Suite-Windows-5.28.zip",
+                                                           "sha256":  "4670b06811576c0f25697e3317e619a8a45caf67f72cb39ad3d46bb10c5230f8",
+                                                           "byte":  15472748
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.28/AVX-Suite-macOS-5.28.zip",
+                                                         "sha256":  "0765deda695cb900c836cbc10e930baf91b7c0964f352d3582b66a90c1ea4454",
+                                                         "byte":  17605814
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.28/AVX-Suite-Linux-5.28.zip",
+                                                         "sha256":  "db5c6b7da6c6be8ec42e17d83a4bee6b33d71667868bea8765d1b5dff3b49ce2",
+                                                         "byte":  14983050
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.27",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7257,5 +7289,5 @@
                                       ]
                      }
                  ],
-    "firma":  "cB0K/4kd2y/diPP6dBfr5IJeD+NrKRGoodC75mJQBaTpPAtbeQPLatkJMFXBFBMfl1+QG18awYoM92agyd+mjnUU0ocpDds3nA6YmpxxM7N2wmCMOQNgLwtXxZlCuqLVKm3HqAMxeSN5ztJ5SsjY3H2RViKJ3JbQsm7NEGNjUgGEftGx72fGFvsGE286hsN0qaO9wX8hgx40lywFnHWVI2VA3ucJXtmI4iTHzhnJX+u0PYemvv7L9L5eJvAjZrdtwzCfINzz1tXvNaSQKu6kkhHsy8lZfWkldqOOhTRyqv8GkxSOPwXd2ROV34qvNwJQUyB3SJsuZnknsj9V41D19AbUVlf9b4wwvXMEFuSDoYzT/tGyEKxmhME5bliFRPHxh5xDPxraXVUN5fDV8ryEzfC5T0kSPnWWDfm5ci/fSZqeQXq9lWF8wcKTBNNSTwt4Q8JeCPSlvbBDNToLpndAWBy6Ww+eIXyBn6gKtMVmngvh6+x5uHbnwXr+qI4sVvzE"
+    "firma":  "GkjtpU6XRBMIDmUVMqbQvU36t0VGeNYK7qZChyYv4odRtbh6gJuh4i6Mz220WCEtNDU3/jk6zXHN3j6cxOMWdUgFk3NI8VVDgzUimYcc7Ocg5O0XpF+TgFSRkqbrGtIsIPqzobFwKpNy0LAHMXU/PxgnCRbqW4Ktfojh4gj2irN/o3yFw17WvSBLM6XbJiwsxyQq0Yy2fBABy3pd9aPKOwiHU7KQbceE5Ric+WdITpD+O28q4yN9ShVYG8Y7sf6CSLdHNHWPdf3Z3I7bwDWGXBoXapxL76hHlddARPEAzLkqvJaqhsdOzpsLsBeT6Z6mxpeW1xCiBb7yCcIJarEJ/bnkGNEvnJ7nbnjADy8S9wREsiosn2oWZiJyW09GIJmYTiquz3Kx7kLrhDsDXlVoyX+iZAcHy4Xy31vaG5R1Y09yKGDo8bvAqQ10P+IoIIU56tUukxHwxtHIrokPq5fVKK03vvsYdHT5h2/Mdo4LR/3oo55c+sP5zlOk9W6AwmY8"
 }
