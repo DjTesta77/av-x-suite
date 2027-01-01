@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.31",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«Scopri che versione è» (prima «Indaga sulle versioni») ora si vede bene e di solito risponde in meno di un minuto: cerca su Wikipedia, Wikidata e TMDb quali versioni esistono e quanto durano, chiede all’AI e riconosce ogni copia dalla durata. Le scene si confrontano solo se non basta.",
+                                       "Accanto all’edizione di ogni copia compare il nome della versione riconosciuta e che cosa cambia.",
+                                       "Libreria con film ancora senza scheda: lo dice, e «Riconosci i titoli» li cerca."
+                                   ],
+                         "corretto":  [
+                                          "«Trova la lingua originale» prende il segno verde anche quando TMDb ha tolto la scheda di un film.",
+                                          "Mux: i pochi punti in cui le due copie non si possono confrontare non fermano più il lavoro. Lì resta l’audio del target.",
+                                          "I film a 24 fotogrammi esatti non passano più per 23,976.",
+                                          "Nella scheda del film, con versioni diverse, donatore e target partono già nel verso giusto."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.31/AVX-Suite-Windows-5.31.zip",
+                                                           "sha256":  "5e96c6ba9c689492365d1e78a2fcd5edf8f92123318871ba9d9b7904b8107329",
+                                                           "byte":  15529739
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.31/AVX-Suite-macOS-5.31.zip",
+                                                         "sha256":  "fc022942e16551d1ab43a6140abde322158585356a3bbcfcefbb8eb6c8387881",
+                                                         "byte":  17662805
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.31/AVX-Suite-Linux-5.31.zip",
+                                                         "sha256":  "5947fb40d812ef9851af7e345c70f8ddf614147b1bbbe490f74e4f0fa980f2b3",
+                                                         "byte":  15040041
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.30",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7350,5 +7383,5 @@
                                       ]
                      }
                  ],
-    "firma":  "wALsxLkL3qxva1Emg6yV+bfNnv+Ty+2RQg97oxEEw4Wtwz2RQ2dSeXX2d/tiBQAll4O97nDkPIq2HTmaWiGqDkyxCVrYz6e4WyGXpjtGfvc+QZpnwJeluqnfEtUOkltM102C7FvFRsGTiXSzooYNXSt41Azq+9PWFt75V4Bole3PtC/aGnm79fIvRKF/C3YwrlbG4IevjlyjmxjbIdzu7IROlaZSZS5CmzzMH0tk+O6Ei8OUuDdaKHyQaiwwnVuXcuqqXmVyNRYgeYDt4Sov+a0pgLQfXVcBdQzyC3fUlGBP6NQjIppIr1eSV6LAWeic0xciQcFMUw4B9l5OoJd+CnFk2hWBnhd24joebE/vwKeygruuqjSPM6h0+o+9SADN/bC1G0i8kcvRVTxUsj8bbGSgJFYV7QlCWrABPlsc14G5XzyUOcsz2KxIRdVhnZPRb1AqHjbC+PK0gEpJ5Lvrn/G34cLyA3J4ECs5c64tnHfUNcJbnITQ7g+9KkuDI6aW"
+    "firma":  "qqHITjvFluvsl4SbFoOcNoNfrnnx2nl/wa/xBoG+if8j2VDc0WK6jTh7hdEdtHKJaxzG64KTtoeYtOLvfury8sqBVa0Lp3iP4ZOmQFVHdVGSsAhYlsB6DDyaIMeQSCXUIgzzlcHYV9x/PoUNHDJHTAYDizOUOfSi329GoJ3xbrUs8icdKCJbnTpROFdaY33TgOh53j7/TCFjFPT9C+txFbymfwtHa57JkL+G6ysT3iuMD8nO+Ar5U69YITjTh6y6nGB621oTU24mmij2luK5d2U52SCohkE2sJVKtG7EMjpXmgw5DMybgw7nkoFmfBDRNH7Eh5/Yt64xlYAmCFOa2tLl5ANHtgYXj7Jsw94/Ldi/1ujTxH7X0qEJwrnI/wh//T8d/1ESYG2NnnINRm09j+D/IyL6QZMCEm6mQ6MyYfmIgPRf8Bwyx0GuUOwBCwYFXTUvtsFgaM/3l6hKmFnXI3MhrgKnsvhuPHTKSTdorYsn8qqnK8eLH+GzKdkYcbUj"
 }
