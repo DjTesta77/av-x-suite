@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.29",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«Blu-ray e DVD» è l’ultimo pulsante della fila, dopo «Verifica sottotitoli e audio»."
+                                   ],
+                         "corretto":  [
+                                          "Transcodifica: niente più lampeggio durante il lavoro. La scheda si rifaceva ogni due secondi, ora si aggiornano solo percentuale, fase e orologio.",
+                                          "Transcodifica: le informazioni complete del film di partenza e del file finale compaiono in pochi secondi. Prima si aspettava la lettura completa del file nuovo, anche qualche minuto. L’analisi del video del file finale parte da sola quando la coda è ferma.",
+                                          "Mux: il file finale non si ferma più quando nel punto da riempire il target non ha audio (errore arrivato con la 5.27)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.29/AVX-Suite-Windows-5.29.zip",
+                                                           "sha256":  "94e35c5c6c9d99f6c07f01a9d7ac05b12dde69a1cf285db3d0ff621ab37f7984",
+                                                           "byte":  15478316
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.29/AVX-Suite-macOS-5.29.zip",
+                                                         "sha256":  "94ac7ab2b99da6750c966fad321c93b61358926aa9b28be98c5efae8e84dbeb8",
+                                                         "byte":  17611382
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.29/AVX-Suite-Linux-5.29.zip",
+                                                         "sha256":  "4558bb9803f3dce81b2178fed42dde16fce0c9718617ff08ae61063429e06152",
+                                                         "byte":  14988618
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.28",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7289,5 +7319,5 @@
                                       ]
                      }
                  ],
-    "firma":  "GkjtpU6XRBMIDmUVMqbQvU36t0VGeNYK7qZChyYv4odRtbh6gJuh4i6Mz220WCEtNDU3/jk6zXHN3j6cxOMWdUgFk3NI8VVDgzUimYcc7Ocg5O0XpF+TgFSRkqbrGtIsIPqzobFwKpNy0LAHMXU/PxgnCRbqW4Ktfojh4gj2irN/o3yFw17WvSBLM6XbJiwsxyQq0Yy2fBABy3pd9aPKOwiHU7KQbceE5Ric+WdITpD+O28q4yN9ShVYG8Y7sf6CSLdHNHWPdf3Z3I7bwDWGXBoXapxL76hHlddARPEAzLkqvJaqhsdOzpsLsBeT6Z6mxpeW1xCiBb7yCcIJarEJ/bnkGNEvnJ7nbnjADy8S9wREsiosn2oWZiJyW09GIJmYTiquz3Kx7kLrhDsDXlVoyX+iZAcHy4Xy31vaG5R1Y09yKGDo8bvAqQ10P+IoIIU56tUukxHwxtHIrokPq5fVKK03vvsYdHT5h2/Mdo4LR/3oo55c+sP5zlOk9W6AwmY8"
+    "firma":  "WbAgHasJcazgvKl07tdyyi78Q9VclGSnJxAzPJWkEJuKAZcis0TuYLPhxwPtnPN+NL/TdjYrXGQlsf302U32hqqh2rv3oHYv7fkiH9tHpNmirJnafT0iyEBd2sxD7eH/iCT/e5pnPqq0xP6sa/YJyL13TfX7xvTjSvtS60R/drIuGU3iAqrikPBcNVnrHlsnfDOZTjL6LFXUoKlFRYXd3oTir+W6BBfHxDLL8ekYqub0qsC4YeUJa0tAzrSQI9i/zW+59jYBXsISsxC0z7gJwxSYa797QVpWxGlOZ21TaG2tfNoI0i4v1K+JaIetTbMTFACugIc72KYmcQIfgg2b/cZRDCrYa9pBK3AvTQkrjjQJ8jKTP+196zhGF2sPVAAO9HF9A2YP/eUp5mCAKQ40YZTgDCk6D3uOyYi4b6OB0jsMNF6elmh0Oqs6a8eItCe1TCGUp3Wos24bWIS9XCuhyX0TW/8W353OM9dM1Qkg1NFUXah1mqzxaICgPP4KO3YY"
 }
