@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.54",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "La Libreria sa subito dei film lavorati: nome, dimensione, tracce e scheda nuovi entrano nell’elenco da soli, senza rileggere le cartelle. Vale per mux, coda, File singoli, Verifica, Transcodifica, dischi, sottotitoli messi dentro, rinomine e file eliminati.",
+                                       "La scheda del film (NFO) prende le tracce vere del file appena creato: un film a cui è stato aggiunto l’italiano non risulta più senza italiano.",
+                                       "L’analisi del video già fatta passa al file nuovo: non si rifà."
+                                   ],
+                         "corretto":  [
+                                          "«Tieni solo il file nuovo»: in tutti i moduli SXS poi ripulisce da solo e torna pronto, senza dover premere «Nuovo lavoro»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.54/AVX-Suite-Windows-5.54.zip",
+                                                           "sha256":  "629409041c25de41620fb2f14878a37d06f582e78b6e0805131e11e7cb9f7d94",
+                                                           "byte":  16158542
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.54/AVX-Suite-macOS-5.54.zip",
+                                                         "sha256":  "f293c5d6cbeed799edd74e3f4a053d9b31218cbb45eb27978a086802736f1d6e",
+                                                         "byte":  18291608
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.54/AVX-Suite-Linux-5.54.zip",
+                                                         "sha256":  "e2aa805028fe834fe8641353d56b71e28e9a770845ce109f9a614c78620d5e76",
+                                                         "byte":  15668844
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.53",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -8020,5 +8050,5 @@
                                       ]
                      }
                  ],
-    "firma":  "W3E0ymkgQNSjmNV5bns1z34YZrcOe3QpMXabhbeoNmvrj9aIppHbE3webJYAYAYnQGNt5/CaDTRcdhmxTw3ujiOLn87UJz9MVyBkIjgOPSMg7FAisvhc91pM+OtUKr98zYWJgklNFhTPqEa+Q2wvNOmlpvxX6lbbDtXeBykBK0I8sw7UplXQxKlStNFsKHZOFOiiQIzYrxrCcc0VjYSkEDRn8xxzh0uetHaEBauzzQcCLxM1oveSnW2QMYF1Xl8CaFcfR0CoCy5dgooVwjBdgEuT+tCAJlz/hv2B43mdY/A3X+d3L1xQqw313wlCqwgGP1tpWwFg0W9m8BmfD7WKaKHOlMvN1NTfiOr8izqwvvUCRTDFykFSU2MF48JU0Tm7I5wpOpq7wXJ+WS8q1v+r8gegSv6N2WrR59vMmYj7kMFy/99ATKbQ4K3FoQQ52Cw8ZBXS3nZ0SrVTEgMw0mrJBK4dQH461gxg0UQcWaR9uX5V+6p/qgw5ksyCMzXc99SM"
+    "firma":  "aTyoE5OdKCJAwxNAqPiVKes+zPzJfheIu1twj0gRcLIrjYYyFSdjW5xzNaClajGSnuSb442b+k5LcYcEDc5wDT+byUYsSVNhiSJBePg5kReVLX9Gce6+uwqlRZgdIKLNA5FKjnpyVNCKlgr18+WHgfeZvRpoh/1A2aBzMzEcYx+whGBTrEle93WWetOIMXQI5cdWK8JbzvAWgYY/I+Guf2o6SicrCUiVgH3x0YZIQUrTT46oj0DggVkznMXIC08U1qez8nzutpQ/+MjDAEXJTvdbWir5P7fNPwAQMWO3UA+xj84njvaUlB7G1PP0vofyq0fe5Pn7rNBzltrQIB2gBBInclvY3VnH3+IAamC8wW/Nxu6eq4kilmO2JhVmZPUPmtph5CImXd6xUaSDH5rSEOCvlzgvGt5Q2+PutOUsvAkUAsGlmUSWR76THOxCRlCZT+a2h0liAhZj4Bh0FMCR+dtvDBUJ4fXtbnGR/e425gdyH6HK4ojrtwj6RPj6wYwj"
 }
