@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.24",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Bollino «ORIGINALE» accanto alla traccia audio nella lingua originale del film: in Libreria, Duplicati, Donatore + target, File singoli, Verifica e Transcodifica. SXS tiene sempre quella traccia, con il segno già messo. Un clic sul bollino corregge la lingua, e la scelta fatta da te non cambia più.",
+                                       "Strumenti, «Trova la lingua originale»: la chiede a TMDb per tutti i film e la ricorda. Lo fa anche il riordino da solo. I film di cui TMDb non la dice vanno in «Non riusciti», dove la scegli tu.",
+                                       "Scheda del film: riga «Lingua originale», con «Cambia»."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.24/AVX-Suite-Windows-5.24.zip",
+                                                           "sha256":  "6fea1a217185302642aade5ca7de5754249b57234330d91829c847fa9682b838",
+                                                           "byte":  15445181
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.24/AVX-Suite-macOS-5.24.zip",
+                                                         "sha256":  "e2e7054c223dedcc8e013ff8bac844b2c2729ed95be6f4ef1fcf7394a5df7c81",
+                                                         "byte":  17578247
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.24/AVX-Suite-Linux-5.24.zip",
+                                                         "sha256":  "5e4e66c5861c8fdb79521f6405d8397aa6cb92774b0baa1e180435190e793c49",
+                                                         "byte":  14955483
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.23",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7133,5 +7163,5 @@
                                       ]
                      }
                  ],
-    "firma":  "CQzI8UyAYUsROqhwaCJHXjIyPHG/0CCYq0ni3xabuDoO/zQQAac+l39rwjgtZaXnwa+6WaJ61fO3OQoAcH98unYpAG9Iy77WJAtlEXgtT30qFQ410vSXXL+NnzmnmFEPEti2W0nCTLfgfa1dmknbweKiPlKfS87zotEXrpjaFTch4h/NxgfF0NU4m9p1VpIGvbIAjwslan7YkEE96xNGFzJMclkThIqSYNwLSo1JHhsseoRjO/B+QtTa2edaOfrySuEj+IxtbgwKknTtv7vpumiCpk5N/boTgVim6kGyNMyE66gW23fkO27Aynaze9HJlG+H6HH288Q8jZybGHxwAj8Jt7UbQPzCGZXrIJP8D5QJpgM4BrE9Jii53Ie/ZVEkR+PN069edGJdZnOUHAxmIVoYsLv5xUZTgV/hVLQ5Oi5R18ROY0CGuiyoIwNrUR877Rer9UWOdFlFHxH+bsZw5pB4ytJ6d/IuBRZQQQJOLJtr88TpCKvD77q2tJWUkgjM"
+    "firma":  "zWqhz7HiZLE/KwFZhRzcOlAS54OracvTjLOTvg0FPCj9nUs3x7xnE0H9i+h3xeCgqb+ngWEkqmQyr1j82M5DpAjaI8kyIhmkPUOZjwFSZQPVYrnOkSBixlgUZaCmqbiOzyEr2iXCtRGQONs+x/milWxZPwjT8RH2QcsaQc0IGGyX1/IDmUOjaH3k8N0UEYfIYmn4pcr/JnF0qbyPXXe87mlmIETeeESBzfF5OJH7IRF/SBOJVidZ30YD4C/MlBuAE7rQWOu/GiKGa0SDckMB6RzHQyTYd5uLQWqF5IDb5w4izKyLJq8d5SWBTUnZJqdly2kOwHigj1lc6SkMX2GDRBAqhHhrCSiSCvz9YmJhCGA1rMpduaIRM/nrQfJxMus4oGOot5mBfzCNOHzba2Uqd0qwyyEGUPV93Hj0oESn5wbwwNUahLhp3UNncOzEIqd57JjPzrB11iCwi54nQEQBEK20QMtYK8bRt0TMf2w6QTj+s4BK98V03koMSuEFZbzz"
 }
