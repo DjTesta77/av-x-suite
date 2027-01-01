@@ -2,6 +2,39 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.55",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Transcodifica: «Note tecniche». SXS guarda il film in 24 punti e dice che cos’è: animazione o film dal vivo, bianco e nero, quanta grana, quanto è scuro, se ha le righe da televisione. Da lì sceglie la codifica e scrive perché.",
+                                       "Codifica per film puliti (AV1 NVEnc): quando la grana non si vede, a parità di peso restano più contorni. Con la grana si usa quella di sempre, che la conserva. Si cambia da «Video e qualità», voce «Codifica».",
+                                       "Animazioni: un punto ideale tutto loro, un po’ più alto, perché i contorni dei disegni non si ammorbidiscano.",
+                                       "DVD e registrazioni TV interlacciati: le righe si tolgono prima della codifica, riaccoppiando le mezze immagini senza perdere dettaglio. Prima restavano nel file nuovo.",
+                                       "«Riduci leggermente» scelto su un film senza grana: SXS avverte che toglierebbe solo dettaglio. La tua scelta resta quella che conta.",
+                                       "Film in Dolby Vision: le note avvertono che con l’AV1 della scheda video il file nuovo resta in HDR10 (succedeva già, ma SXS non lo diceva)."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.55/AVX-Suite-Windows-5.55.zip",
+                                                           "sha256":  "977cca39d9ae993e3b75fa6ceaaa3c9ebd166d44d4b2665b4a13e83740cb6f41",
+                                                           "byte":  16186238
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.55/AVX-Suite-macOS-5.55.zip",
+                                                         "sha256":  "92deea8853884ec74560f20055bfda12ebae7fdd3145862e964019d8ae51f0a0",
+                                                         "byte":  18319304
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.55/AVX-Suite-Linux-5.55.zip",
+                                                         "sha256":  "56102c171f3ad3df2d0ab4128dba4e354c152118bd5cca01078c00f3a43e916d",
+                                                         "byte":  15696540
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.54",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -8050,5 +8083,5 @@
                                       ]
                      }
                  ],
-    "firma":  "aTyoE5OdKCJAwxNAqPiVKes+zPzJfheIu1twj0gRcLIrjYYyFSdjW5xzNaClajGSnuSb442b+k5LcYcEDc5wDT+byUYsSVNhiSJBePg5kReVLX9Gce6+uwqlRZgdIKLNA5FKjnpyVNCKlgr18+WHgfeZvRpoh/1A2aBzMzEcYx+whGBTrEle93WWetOIMXQI5cdWK8JbzvAWgYY/I+Guf2o6SicrCUiVgH3x0YZIQUrTT46oj0DggVkznMXIC08U1qez8nzutpQ/+MjDAEXJTvdbWir5P7fNPwAQMWO3UA+xj84njvaUlB7G1PP0vofyq0fe5Pn7rNBzltrQIB2gBBInclvY3VnH3+IAamC8wW/Nxu6eq4kilmO2JhVmZPUPmtph5CImXd6xUaSDH5rSEOCvlzgvGt5Q2+PutOUsvAkUAsGlmUSWR76THOxCRlCZT+a2h0liAhZj4Bh0FMCR+dtvDBUJ4fXtbnGR/e425gdyH6HK4ojrtwj6RPj6wYwj"
+    "firma":  "ZlxwGJDZAYlGWHQdNPDGtNDReJ+bGq01ruEiNA/9LS32upF8Fv3YMmNalra6AY9d8yTyU3D64e9yzPGq74ob9RaS/BQ/f9c/WH2VCZUBug3ldwMqRHOUcI1k2AiN9XmR8ycYRXB0sfVxcXfdCY+fnQc7VvQpjqS7+5vVgJIHK2Ua4mSrafTLnGx1p28yiP827jV90kUGu+uXuks6CQADBPWBTlRrEeT5OqoC0MrB/tCGQiNdSLiSnG3RBepP/gUaRt1Y8DwhBUrMhWeD8dj57WissiOe1yBLKkCf8TBIa4wJyffhhrD6uZ8rgsvke4tksxmuWWhPvhFssfJZvYtmtzenxsObmEPxtiBDFTAy5uvCDh1xvGV7Gs+K/webvXmxRK3Ua1gE8Tvc0VuqeA8T6P/DZMUlz/PijF+7D8H7Zps/PS8lyfot5vvjSaBUMZ7XcqHQ+f9L8XdA3hDRLMKn73JQAPUYbOZKTTRBSCW38o0jUyisw8MywnOLO2bIrES8"
 }
