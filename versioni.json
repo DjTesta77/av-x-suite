@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.30",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Raccolte «Black Movies» e «Hip-Hop» in Libreria, «Raccolte», «Generi». Si aggiornano da sole.",
+                                       "Generi con un nome solo: Action sta in Azione, Anime in Animazione, Comedy in Commedia, Drama in Dramma e così via, anche se la scheda è in un’altra lingua. Le voci doppie o con pochi titoli spariscono dal filtro.",
+                                       "«Erotico» si riconosce da solo, dalle parole chiave di TMDb, dal divieto ai minori e dalla cartella in cui tieni il film («Erotici», «Adult»).",
+                                       "«Strumenti», «Scrivi i generi nelle schede»: mette gli stessi generi anche nei file NFO, per tinyMediaManager, Plex, Kodi e Jellyfin. Parte solo quando lo premi."
+                                   ],
+                         "corretto":  [
+                                          "Mux: i capitoli «ordinati» del donatore non fermano più il file finale."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.30/AVX-Suite-Windows-5.30.zip",
+                                                           "sha256":  "1ea5050f701caed1db58c803701ea48bea067cdec22c7934f8fa74f7f115dc2b",
+                                                           "byte":  15508988
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.30/AVX-Suite-macOS-5.30.zip",
+                                                         "sha256":  "ae46f81e562dc6286f4797e1602285f96c522b328fd935560b0b8cbb4e106810",
+                                                         "byte":  17642054
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.30/AVX-Suite-Linux-5.30.zip",
+                                                         "sha256":  "a8a011a1eefdc5c463fa47c473571112eac4646ec006145a8d22485ca5b17e58",
+                                                         "byte":  15019290
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.29",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7319,5 +7350,5 @@
                                       ]
                      }
                  ],
-    "firma":  "WbAgHasJcazgvKl07tdyyi78Q9VclGSnJxAzPJWkEJuKAZcis0TuYLPhxwPtnPN+NL/TdjYrXGQlsf302U32hqqh2rv3oHYv7fkiH9tHpNmirJnafT0iyEBd2sxD7eH/iCT/e5pnPqq0xP6sa/YJyL13TfX7xvTjSvtS60R/drIuGU3iAqrikPBcNVnrHlsnfDOZTjL6LFXUoKlFRYXd3oTir+W6BBfHxDLL8ekYqub0qsC4YeUJa0tAzrSQI9i/zW+59jYBXsISsxC0z7gJwxSYa797QVpWxGlOZ21TaG2tfNoI0i4v1K+JaIetTbMTFACugIc72KYmcQIfgg2b/cZRDCrYa9pBK3AvTQkrjjQJ8jKTP+196zhGF2sPVAAO9HF9A2YP/eUp5mCAKQ40YZTgDCk6D3uOyYi4b6OB0jsMNF6elmh0Oqs6a8eItCe1TCGUp3Wos24bWIS9XCuhyX0TW/8W353OM9dM1Qkg1NFUXah1mqzxaICgPP4KO3YY"
+    "firma":  "wALsxLkL3qxva1Emg6yV+bfNnv+Ty+2RQg97oxEEw4Wtwz2RQ2dSeXX2d/tiBQAll4O97nDkPIq2HTmaWiGqDkyxCVrYz6e4WyGXpjtGfvc+QZpnwJeluqnfEtUOkltM102C7FvFRsGTiXSzooYNXSt41Azq+9PWFt75V4Bole3PtC/aGnm79fIvRKF/C3YwrlbG4IevjlyjmxjbIdzu7IROlaZSZS5CmzzMH0tk+O6Ei8OUuDdaKHyQaiwwnVuXcuqqXmVyNRYgeYDt4Sov+a0pgLQfXVcBdQzyC3fUlGBP6NQjIppIr1eSV6LAWeic0xciQcFMUw4B9l5OoJd+CnFk2hWBnhd24joebE/vwKeygruuqjSPM6h0+o+9SADN/bC1G0i8kcvRVTxUsj8bbGSgJFYV7QlCWrABPlsc14G5XzyUOcsz2KxIRdVhnZPRb1AqHjbC+PK0gEpJ5Lvrn/G34cLyA3J4ECs5c64tnHfUNcJbnITQ7g+9KkuDI6aW"
 }
