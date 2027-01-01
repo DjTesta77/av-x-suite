@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.36",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Libreria, «Strumenti»: i segni ci sono già alla prima apertura, senza aspettare il riordino."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.36/AVX-Suite-Windows-5.36.zip",
+                                                           "sha256":  "61ed9565ec55284afb6c6fc251928d4ea3c15a5101ed6b636c0ac9594f22dd54",
+                                                           "byte":  15539099
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.36/AVX-Suite-macOS-5.36.zip",
+                                                         "sha256":  "e3fdbe75798083d4b44828e0eb1fc722fd9e833e66fce55f63767aae072e17a6",
+                                                         "byte":  17672165
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.36/AVX-Suite-Linux-5.36.zip",
+                                                         "sha256":  "107e87714f2288e3d0bbefefcac023c9388401b3f49730a9b08a892733191cdf",
+                                                         "byte":  15049401
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.35",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7498,5 +7526,5 @@
                                       ]
                      }
                  ],
-    "firma":  "1f3z7lH6eLgmTwGN9TunusSk4W8/Ore/jNZxZEd3R0adszB+jwwLQMNg4uot+JsSkx56/a0YXlG/6T15wJJTr4mqk895FDtZ7g1ul2Wv/463LJYxDqW421HHisRXjix8pB0dYzFSnY+oR0gi4KawWfCcOY+mcnoV3KOmLm8dr9BzPiJpgtClUZs6+xeBp8fa/oGXIQHa71Xc7WGb6Tt1eR8Ic83Q0YYQmite+YKEWSiCn3LYu2KPdmvs36s/CO+1hPa1E7BlgvXQ/Ie/ESkUDXWBaim1Ff/2GbQXMnIq/4L/KmIyDIRbN3jXFGC9uZ1Y+AtnXevlV2BZMzlh8f7iL/OWckPa5CPxTkL758bBBfO8GHus0EE0WzQ4mG0rWxDJtWMgK0gIJBgDyIm72zRJEqw3GBEvNH35tyE0H7VvPq9DwAVHXP4vXDHqWMcyG5Z75/EQ+eP+f57MVHY7HH9MyyQq/UaBUGMEPtPuz27wPRsApIQ6hzss6udsAKAAna69"
+    "firma":  "nqjWWQQgV1vfdZqXVLiu8i6gL84w4x1Bm3ppeExtEajHTxJFKEKT2ErH3CwOyjRi73xGg5W3Dz1ciBuAgjm5exdijAa7cWK1BQYf9WWJO7MSCJ+jhzsxTmyzht34mqesNpwgwnCkJnsJl6PxIHE/QC1eo5wIMf7y6f1WrG4FOY47Tg1XmZ2CY5R1yorh6rZt8Q7iek/yYVLWIxr5dHJjCVbAOmWv9plNZ5iHH8yqyfl4o4XoU8EgE84IAzocQUu+eA/us+UXn19laSiwXstWiOu0kopIBGudYYBfdNrlNrGEVoGRz/XEsoNG4vxnRCK+FYglxkQTUk3HwrdYYWDjXEy47Kl9nTbMSMIVoLLd51pURJoI/iTfP4GFAXyY3JYbSs3+1pAo/b8DgHIwadd6HekkI2Gk7V0BAAUj4Cxy2JgbvLr1OkIpar8To2nHw5qpilMjsk2uNABglRolq8+MD7db+oJK0qQrbGLY9KgIJRxOd1CEct+kBlWuPzqrBEpQ"
 }
