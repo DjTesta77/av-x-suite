@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.53",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "In basso, in tutti i moduli e in tutte le finestre: i pulsanti stanno al centro e le informazioni a destra.",
+                                       "Donatore + target: le opzioni stanno su una riga loro, sopra i pulsanti."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.53/AVX-Suite-Windows-5.53.zip",
+                                                           "sha256":  "d69ba9fb0aaa1003f65c0faac4c138fcd5d3101de401e8b589886286e6c55baf",
+                                                           "byte":  16136111
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.53/AVX-Suite-macOS-5.53.zip",
+                                                         "sha256":  "5acc4697c4e230a225e99a1ecb87b9d2b1fa8e3bb7e275f229307ef2c4cb4666",
+                                                         "byte":  18269177
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.53/AVX-Suite-Linux-5.53.zip",
+                                                         "sha256":  "0176b547a0f31bd0c29b126091495c21a5ea5b1328c8cac3fcbf5023d7b11733",
+                                                         "byte":  15646413
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.52",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7992,5 +8021,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ddWKv0BveFz+duxv2S06V+aI/FI7ZZrliwLoGfmFVrwpaKYQin5Dvm+lhQFxWF7VyIxqTJCZ/j+28IZ7vjkpnL8VFQIPenCvBbo8slauip4qcXjFV5ImCuY4+Prc9EMjp7UPDCVeupRwsgWxEDijuz25xybjl1VN12ZsWTvWoS9CfADVNKI8tXAM/Kv9/Yqe6Z6HxIFCsBqtcCbWf55QgL/jEAAY4cXj2sVg2JUgNcucLxL3UlSAXlHsm+p1EzCwWlDnkuYnvyeP/FND4CNlsloD+HXfO09NEBUaGT+Jp1HO87DnvonTJ+jF+/r2WK7IH0Iu0V11FLaJQcZOo3ej57mHtbt+NQ9FIXD+Y3Lb8gvv9ObDtySpI+IfrItIfsVkITYrB9Bi693J6s7KFlThpFAZUqbDIOM3q5OhIuvb8/Hk48X6fjhP/nBLX26KqDz0HlVvMCSmGF149W9leMLEU7GzfM1VZx/baOkLuRTJ9KLGQnW3rmjc61YsMNg8iFhA"
+    "firma":  "T3k0XFz3xoDWDMa+CLngNEQl0SUReFNtJdyAII2Spzln6L0N3TCCvcQGxzgCx3RLUcwjOciTyGE3eu9UYQ84UOuJxZx6aV69PjwHtzGlViCMLF+x6Ol6G+RZSkP5k6T5Vtho48A5M85m6b5ex0cugJnjNRBPnOSF7M8PbJqFyFhdEb7kAXoPIgZthVwOHiZddTbkPt5Bs41fR4UdIg9QmNnVSl9+AAwpN3LWG07b1cFwXupjjyFpZgoowPfAB6KCUCw7cDrwUOtqwQA9AJ2WJ+NSKiJtH4VnbqlP1arcp5imdx4cVo8aoEBWT1Solitsoju7Vz0usxOLdlErm2G07QhO/EvxspIqQ7Mu76CM/mn1M+PZCWrg6UQXnPcfaUjkjs8sZTdzp5fSHGZzl85aKAsyxh3y0TsCyD+EolAltT1SuS4XK1WKvr1wIoCsMfdFO8qMc265soj0WnH6c+EKw3ms2kWw71lqTiDi1g3dluPSZ0XxYQGGc8DV6xkInljS"
 }
