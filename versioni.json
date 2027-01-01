@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.46",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "TV e box (VLC sul TIM Box): gli elenchi lunghi, come un genere con centinaia di film, restavano in caricamento. Ora un elenco con più di 250 film si apre per lettera, con «▶ A caso» in cima, e ogni schermata arriva subito."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.46/AVX-Suite-Windows-5.46.zip",
+                                                           "sha256":  "ef5d459d20b2b6b2b6302643e3432c0a4fc341465de8ca1b6f4cb0159c30462d",
+                                                           "byte":  16075472
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.46/AVX-Suite-macOS-5.46.zip",
+                                                         "sha256":  "cd686e1eb358c7fa4ebacdf3814c855fab7b15155ab82becab891a7211f8eef7",
+                                                         "byte":  18208538
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.46/AVX-Suite-Linux-5.46.zip",
+                                                         "sha256":  "dd2d75d7aff46f2f1b51f6b499f10f9e118e29042778f8bdf67890c8d6f91a05",
+                                                         "byte":  15585774
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.45",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7791,5 +7819,5 @@
                                       ]
                      }
                  ],
-    "firma":  "KWTDUHeUzkPYEZWfhyYcuXsLjG21D0w7CUwDn3hEyVsiwDfwjlencwe+xahR+PzKrvjxf7nhA2iBYIFmoEH31qtnZCM0pPvQzdIxr9SeYj2OBRUdc/Aqfkq12IwWgNtgUKECEiIYPATLJQ5yJhYMZcx+16Mihv/cB1SuB7ZLTZWQiU2pn/jV0KbPMafK2JWKgwjfr+CSGjJzdm+bXVQVEt4MLG+quIRnZCxD0eLrctANpAaR6UDVg4wN18V9HgdtdaX8zFs1NJydPkGi/upJqjUOeqiwNGDu26aef3R9tA8Pwk9ddivlVlH7DJnG3qOMSqL6MN7VeK/gn8Hca5zw811X6QB6Rc4WPOeyl5cpAJ7kcwGgHPu3rS54sQdODcyxmIJgoQHIsjDVQHyOvZh+eblASyAizj5oJf/cvCUDCPQsCC2TaWUQWc0BgbPy037wmpTBcdAJgDxfg52lOA7Bes+dH8wuJZALIjjxYoSU5lNtVrGaz+McsDytjqiBurGj"
+    "firma":  "WBxmlwE2RNODEMZAiId7IcF+Z+/l25R9ahQLzY68Jgb9LnBEtdQ5dAojtKJ3BjxvkoaHVw31p1FoFSXQ6aWHRx8aAyO/5YQpA61FucUdgEq47zwMaP1jHQ2fQcOc3q/H6RoBkOsK6eEmq0gQ1y3O6TCTY8eNzb8PYFvGKBwY6y1MA12nnmO9OSpuW2QxAM85PXrJDM3Af5kv0WF9ry8EQLX9MBgEg7d9GXw40dle8T3GlqHNYZIG+sigbqqbNpD7R2ujmLdBQik+BH96+8iCSCfnO676MRmL2QsbmYjD9QYbFWWsz15ZUjk5dTrUvyLzuWHgSg+b5i7gHLxBq35ANs1yKUNw7D6jZ4zQgBHWlmac1f+SuEwhhW+qp3i9tsUYbUOdijkjIOwKCqZd23cMuadxZd25396pTfLePlJvfsaneu+dNJfNGgcyntIkkY2F+FWdo+pT8GWlDYuxji9VJzGdJFlitpeaRAFI3G9JqdusyQgYWzExggcrYtu252b1"
 }
