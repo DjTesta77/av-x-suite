@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.47",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«Trasmetti» nella pagina per iPad e telefoni: manda il film direttamente dal computer a una TV o a un box con Chromecast (per esempio il TIM Vision Box). L’iPad fa solo da telecomando: play, pausa, avanti e indietro, volume, ferma. Passando da VLC sull’iPad, invece, il film veniva rifatto al volo: scattava e l’audio andava fuori tempo."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.47/AVX-Suite-Windows-5.47.zip",
+                                                           "sha256":  "cb8bbc67ff5337b90d248479e62887b5ebe674d034692d9d5d509a445ed73dc7",
+                                                           "byte":  16101872
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.47/AVX-Suite-macOS-5.47.zip",
+                                                         "sha256":  "c777f5c290c1ce00828874c3742023bea168213c2aef14eb755da1902002fc99",
+                                                         "byte":  18234938
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.47/AVX-Suite-Linux-5.47.zip",
+                                                         "sha256":  "57646f187e91a05d2f165fb6dfc0e5eedd72e4df4f24aedefae2935ca983dc23",
+                                                         "byte":  15612174
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.46",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7819,5 +7847,5 @@
                                       ]
                      }
                  ],
-    "firma":  "WBxmlwE2RNODEMZAiId7IcF+Z+/l25R9ahQLzY68Jgb9LnBEtdQ5dAojtKJ3BjxvkoaHVw31p1FoFSXQ6aWHRx8aAyO/5YQpA61FucUdgEq47zwMaP1jHQ2fQcOc3q/H6RoBkOsK6eEmq0gQ1y3O6TCTY8eNzb8PYFvGKBwY6y1MA12nnmO9OSpuW2QxAM85PXrJDM3Af5kv0WF9ry8EQLX9MBgEg7d9GXw40dle8T3GlqHNYZIG+sigbqqbNpD7R2ujmLdBQik+BH96+8iCSCfnO676MRmL2QsbmYjD9QYbFWWsz15ZUjk5dTrUvyLzuWHgSg+b5i7gHLxBq35ANs1yKUNw7D6jZ4zQgBHWlmac1f+SuEwhhW+qp3i9tsUYbUOdijkjIOwKCqZd23cMuadxZd25396pTfLePlJvfsaneu+dNJfNGgcyntIkkY2F+FWdo+pT8GWlDYuxji9VJzGdJFlitpeaRAFI3G9JqdusyQgYWzExggcrYtu252b1"
+    "firma":  "Jiow5FguHJ3ngaod/QD5lkqY0/auJUAwZCBOaH1Jc14qHuPP6s+PEmhQn3c67p8DPgur2Focnh46e6r67Bs/3kSKCT2URPg4BRRBXRB179x9iGXGa87gphvTDH6caBV/GBRNBSK2x9tzKRLvGkm2R7gNlIAo6b8oeqe9Eo84FY/Qg2KZE0eP/YuDvYWcYku+dZZ+TAHCbxvedOKd8NedMagiu/30rat8pH5uWI1gGplBQmiaHCTQP0HrNXQbzPBVZ+cA7Osh4/LQR3rbH/jxG/LqtCxz/ch94CtxbPk8/2HZka9K4RDRBb10e/qK7oivNCCv+s/mEu/jZ+GdLRcsErNY62+XT//EZmKBirv7mQjHt9Hx0M9rMpzhPlJtCfYWIlnlrolyPL3eJ3yFIpVL9s2fT18eebFBBeSK+OfY+IIMDyBtG9Zs7hsFzb+7HmzYuyESL9lFdktDd6P41l/Z1ytaH71wWVxTRI/oXScivInCUNlxE/ncyKL9uPyYzNn8"
 }
