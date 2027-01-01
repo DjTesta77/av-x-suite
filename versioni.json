@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.39",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "«Aggiornamenti»: mentre aspetta la fine di un lavoro, la finestra dice quale film sta aspettando. Prima sembrava bloccata."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.39/AVX-Suite-Windows-5.39.zip",
+                                                           "sha256":  "319d049c2991dc9df0db36152e443e5b92963f35940ad505065c51f46d8f1b40",
+                                                           "byte":  15544811
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.39/AVX-Suite-macOS-5.39.zip",
+                                                         "sha256":  "c1da7849beb66479fb7326adcd807c043378453a0112f4156bc9d4dd5f8bc75e",
+                                                         "byte":  17677877
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.39/AVX-Suite-Linux-5.39.zip",
+                                                         "sha256":  "8bf62bec058f159d4b52bd58eb0a5f8c98c7166bbca8fbc51bc9e56e9f9f6265",
+                                                         "byte":  15055113
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.38",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7584,5 +7612,5 @@
                                       ]
                      }
                  ],
-    "firma":  "hajqXeV+M2rVNR847JrrYhpRUolOA/AiJsWjjFvtZqihjTShukxotPGwLvLdnZ6d8TdNK8MVVr5aFydFLrpp+0sbB6RsiZK/ISKVyO4jVE0zUY26efFMLwN9SJw/koJy1gZL9xh/1o7eCYjauOg5ws35h4ATGLUtraCHou69A8rpd5JOmYWsh3YkvR/txR6gHA719e0V1fLHj6mzFYJw8sIy8X3XyX8DPXK5LiHWCtThE2VXv8FatuaaZdX3MzVkISLIT3I8R//fG2vgrHFT1YlZ+4ko7Yo98RXf3hV6bJ0KSIBIkb6WAaG/R+RWqSe0PFm/O2JAwRfauinRzflAwf1UzD4qhvXkVFARsfU3z4bzwdjSR39d7KU9g4NWAY115vmvWnWvpyzsd7flWYQrywJFF4NiDLHQrIR9lPDMEvtyzH4eANoFAAnm1kM81OI00wBpPSkdDgIfqZBrPOHrKBJJ3uv6DO4aFrrF5OobZ5KvoCg93p4/7A7YEm7QIwHJ"
+    "firma":  "Ly7uG7lIyfEfzEyVS3kvdsmvu1FZhpHAsaaQpLSsujyv5Tgngz3P4WuwrlxZnNbNDU9LZnU2rbxXEvVga59p1eFZ2/Zx9p3Fx+1Gn+zNNZD/8RIM4qs5nVh+2l9R6n+aoOUZfb6yoFbkThYNpRJBEbOmrtiAse2pCrq29VqHWHVcOtx8m06w3Mi/ljPkd9/teXd2wEY1OwqXwUHdzPlEcz5J/zxpScfSDyFEvLpE8uqd0Jqz8iR/VKlOHGwFIhPYRNfRtBUclc3aR1xo6V12v5DAFq4cjkJtGJr/XdI5wCLftxUrOLZV6lHvRTFPFT1DWcoTb7DJhGydIJCWrf9HhGleDEXQnboeAyLrdcQBzpRwZAlwHGKbkfPPFdas3amH3nzjvorjOnLv3MJ3TxO/SMQqawZDxtp+Jun6nDVvrHS08nrUwnPNCSGFDuLYUAFOEaOb9wqUUcDf6WRuwEVaXSTNeWnazj4R+R7qWJLbpRaf/tM5IoPXCVwlNHyWWMP0"
 }
