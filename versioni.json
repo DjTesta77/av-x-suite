@@ -2,6 +2,38 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.45",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "TV: in cima a ogni elenco c’è «▶ A caso», che fa partire un film (o una puntata) a caso di quell’elenco.",
+                                       "TV: più modi di scegliere i film: per voto (a fasce), per regista, per attore, per paese, per qualità, per durata; i decenni si aprono anche anno per anno.",
+                                       "TV: le serie e le stagioni hanno la loro immagine."
+                                   ],
+                         "corretto":  [
+                                          "TV: le locandine non vengono più tagliate: si vedono intere.",
+                                          "TV: fra le sorgenti il nome è «SXS».",
+                                          "Un titolo senza locandina nell’archivio la prende dal file accanto al film, se c’è (anche nella Libreria su iPad e telefono)."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.45/AVX-Suite-Windows-5.45.zip",
+                                                           "sha256":  "021423962482acedce0f7f122274ad280edb75028489e3d2267037620feecd12",
+                                                           "byte":  16073984
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.45/AVX-Suite-macOS-5.45.zip",
+                                                         "sha256":  "32bdb8877f6efcbb79cc511c96ea9b9ce65b91a62609d6f6293912e185fae956",
+                                                         "byte":  18207050
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.45/AVX-Suite-Linux-5.45.zip",
+                                                         "sha256":  "55129bc88d7cc835c1d11410cb407762db7503ef11fec149caf82a5926e3d2f7",
+                                                         "byte":  15584286
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.44",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7759,5 +7791,5 @@
                                       ]
                      }
                  ],
-    "firma":  "QGUJVoBS8g2Jm1VEEhtorId5rqCwIXujkTZFGtxybyQr7/4q02J58wCbfREArypt5jWlr7AB/MG9QqLMNqXfJWiQgd/qOvdD2WrqhndXKPgrXGeyqf0PGCgoNAFKYkdJUSno60TTzk/mWVjyw2PClTmzId1faGbrBG/vdBtmu96pBzSX9n+BmUeiGRiKpUjzg+DFULRaAK9RebkUlgaxptAwlZtNNFB/qyxOECgFsqSJPD/5h+BhYuWIKnMfrmriQ5Wtmk1/f+M6d3RyNVXPte8xzgIniuRMwSR3MVIwntwSIDK5PmAjfuikqcK7zPrehRj5T7b3J9iKZNfgYm+cqHpROO/beFJwZ5MsOdTe7fsbEZ3nhkYHkYCIrlBytXBUfYhKKDkJ4NqnhdBS0KugIWmic4XYnZg0NJ9DjzEry4RUUbq2ykB5nmiVZ8PGRSX4lsVZtY+kTvNj+yzPGmiMA0xeH4x68dK/tbbGqO2FeIY/I1K2jULEIdrcm9KJ/glm"
+    "firma":  "KWTDUHeUzkPYEZWfhyYcuXsLjG21D0w7CUwDn3hEyVsiwDfwjlencwe+xahR+PzKrvjxf7nhA2iBYIFmoEH31qtnZCM0pPvQzdIxr9SeYj2OBRUdc/Aqfkq12IwWgNtgUKECEiIYPATLJQ5yJhYMZcx+16Mihv/cB1SuB7ZLTZWQiU2pn/jV0KbPMafK2JWKgwjfr+CSGjJzdm+bXVQVEt4MLG+quIRnZCxD0eLrctANpAaR6UDVg4wN18V9HgdtdaX8zFs1NJydPkGi/upJqjUOeqiwNGDu26aef3R9tA8Pwk9ddivlVlH7DJnG3qOMSqL6MN7VeK/gn8Hca5zw811X6QB6Rc4WPOeyl5cpAJ7kcwGgHPu3rS54sQdODcyxmIJgoQHIsjDVQHyOvZh+eblASyAizj5oJf/cvCUDCPQsCC2TaWUQWc0BgbPy037wmpTBcdAJgDxfg52lOA7Bes+dH8wuJZALIjjxYoSU5lNtVrGaz+McsDytjqiBurGj"
 }
