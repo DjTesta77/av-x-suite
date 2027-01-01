@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.33",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Mux: un film con il primo capitolo che comincia un attimo prima dello zero («Bird») non ferma più il file finale."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.33/AVX-Suite-Windows-5.33.zip",
+                                                           "sha256":  "4febcd4346944aabf4d563905cf7045579e81e7ee782d67daedbdc30bf2af775",
+                                                           "byte":  15532859
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.33/AVX-Suite-macOS-5.33.zip",
+                                                         "sha256":  "207740d08008030b7651dfcf42e72897cc7604980578e11e70847a1fe605f539",
+                                                         "byte":  17665925
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.33/AVX-Suite-Linux-5.33.zip",
+                                                         "sha256":  "a27f0d8899809121b6a3201201025d6a47da7b83006bb6947a65d0aafab99992",
+                                                         "byte":  15043161
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.32",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7413,5 +7441,5 @@
                                       ]
                      }
                  ],
-    "firma":  "DMKqVoStMapriNUDyO+sPZcbMlFJtf1xf0QIVAenYz+6V/YTJEwFf3rpXiD3J5+pUn/uVfmqB8U8zRWFzrrAwC9ObL1xz5WB3pN8FhOqHYR1SxaQSL+Zwy8WBoR13lTBuP2X5w+n5V+RmUZQCShn+AfVA00eAszbLNqFi4SEOiQtI545NW66unh28ZGWI1RrzowXN1hSG1Z5IiqoVtLk86UjwgASj+Y3Pyp71tNpTTvZhEtursvx4xqKXU6c/w4vqncacSrviTCwiniHkNXJB/Ftvc8pmGGML5IH2Sp7e5osaIKSLuehAd+zEWXwXKXxuMhSPEcP1owq7pUeUfOS+M5umwiN4b8k1Qvq/w4w6QjcSVCsK6PkIZvyaw6dzTzovsh1iQpN7az8GLsH1cJ1KdufUMXCi+4BOoARi0lpB6i1gSt7q2gSZZLCiUBl5lh6ZjSI3IApHzOfV+JtV6ZKqlWbLLrDSrYJa28co8ONEUXaNbip+q2Mua3NHW9XLs6q"
+    "firma":  "n+qNlTBEuQyvHvwQNJzPhy+082LYtN7K1obftmEh2ABcH8RE4M1m5M3kmiTh0aZaHKHjub3U7HIJYvTEb9SVuDYikXL9ZPQseAdhuiloem28fSAj6QXbvXB76y001iKBL0uIVQsrWxi8D0lsq7TZRBH33QkPhp26CtiCeCnne+HY5inD/I5NposJlM7IVUDfEjGw6oAoVoNw1HXueYm08UbC80Ly66+/gdTXuOl0cqrKHd/G0pLjM8jdXx9JXPz4R1wS2dLdOwpR6VDRs9oAOoQxx5Os+ZCXn7n5SPv0/KaFWxPtvjX2VMlHxA+5PUcVyta5lOlweSx9/O2HqS/+AAUuEJk6T0dL8b2KuX8rpHiFbKOT4LsLU9C8gTXYhLgF8wRdFbfUZ/g7Rr2KvIyKnD+SNMQkqnVun+Y3sP3CND7Omym7l2w4/HRSguSjoqpfA2k4W1yBFIJ62bt9UyqanKb6qtmmebtwKXoDc1BCNrE6EcnHGOUMODMq40RtKq28"
 }
