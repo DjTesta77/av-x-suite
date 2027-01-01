@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.35",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "Libreria, «Strumenti»: il segno accanto a ogni strumento segue l’ultima volta che l’hai usato. Prima restava «da riprovare» fino al riordino completo successivo, come in «Trova la lingua originale»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.35/AVX-Suite-Windows-5.35.zip",
+                                                           "sha256":  "ea9b6a8a865b01d907a322489b8938f7118fd1c2502305c3a0bdae34da5c264c",
+                                                           "byte":  15539003
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.35/AVX-Suite-macOS-5.35.zip",
+                                                         "sha256":  "4f632c886333d831702b86c7a9e0b6c09891e5fb6335e50ec4cd7d9fd1d81771",
+                                                         "byte":  17672069
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.35/AVX-Suite-Linux-5.35.zip",
+                                                         "sha256":  "82d9dc4a587b4b4ea85107d226775cc5b90b79066d999932d3935e9ba7cd8349",
+                                                         "byte":  15049305
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.34",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7470,5 +7498,5 @@
                                       ]
                      }
                  ],
-    "firma":  "gnLGnBUuEgz/oj8XZS7jplawtpOeZdgulDi/lNaMvCZ1PGpkrIjvtATtF2EgXDv8NLjc7Zxb5ophzmZ6BaUjQEpIjLP2K6X9lwKaAVsI8obyuiDCGG0+KvjXc9swR8Z2zXimkkRWi8l6uNm6j1DvKzc80eeHN3mt4GOJFYbU4PhefsKXk/4lKNTWaPTtu38OfCimhqEQIljOnXeZiuYaidgXrcz1Y/ByD+LCgD6R/MQDA/QLWFOHBragElB+GxV9gcdqz58Mw+uCMtpyxAEE7mUWhYvN3Wid1oNmnCL51erH1sMiEXwqs0b1mgVWx58Fy5Oo00DTXVVns8di/J5nIO831P8I8Jp1IW4VGcARxFpyRnUXeJvdvyz9ykqTxt74drFjGmhL+GxLc+qhUnehgcZP89Rm1deJ6+EneHcxq9l3ufAcpWOgrX/Ulu08jfTHbHFpA14jDqCnoylR70gVdX2WMi+CuSDXIVV6vY9MDb2CDd49BOJ7LiX2A3H9r8uR"
+    "firma":  "1f3z7lH6eLgmTwGN9TunusSk4W8/Ore/jNZxZEd3R0adszB+jwwLQMNg4uot+JsSkx56/a0YXlG/6T15wJJTr4mqk895FDtZ7g1ul2Wv/463LJYxDqW421HHisRXjix8pB0dYzFSnY+oR0gi4KawWfCcOY+mcnoV3KOmLm8dr9BzPiJpgtClUZs6+xeBp8fa/oGXIQHa71Xc7WGb6Tt1eR8Ic83Q0YYQmite+YKEWSiCn3LYu2KPdmvs36s/CO+1hPa1E7BlgvXQ/Ie/ESkUDXWBaim1Ff/2GbQXMnIq/4L/KmIyDIRbN3jXFGC9uZ1Y+AtnXevlV2BZMzlh8f7iL/OWckPa5CPxTkL758bBBfO8GHus0EE0WzQ4mG0rWxDJtWMgK0gIJBgDyIm72zRJEqw3GBEvNH35tyE0H7VvPq9DwAVHXP4vXDHqWMcyG5Z75/EQ+eP+f57MVHY7HH9MyyQq/UaBUGMEPtPuz27wPRsApIQ6hzss6udsAKAAna69"
 }
