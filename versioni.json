@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.50",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+
+                                   ],
+                         "corretto":  [
+                                          "In tutte le finestre i pulsanti stanno in fondo: niente più fascia vuota sotto, anche quando la finestra viene allargata.",
+                                          "Aggiornamenti: caselle e pulsanti su una riga sola, e l’elenco delle versioni usa tutto lo spazio."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.50/AVX-Suite-Windows-5.50.zip",
+                                                           "sha256":  "57822e0ee6c9abc590305eaaf8fce03f6a7748e507ade16040704551759fdbf8",
+                                                           "byte":  16123919
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.50/AVX-Suite-macOS-5.50.zip",
+                                                         "sha256":  "f073db37e34da9042bda7287745b848cd37b56efd40b021f41b83694e67fb7c7",
+                                                         "byte":  18256985
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.50/AVX-Suite-Linux-5.50.zip",
+                                                         "sha256":  "20265f9445a0444b4259cabea5ff79086f9ed95ebc60fefc31ec4d7ed8594d7c",
+                                                         "byte":  15634221
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.49",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7904,5 +7933,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ph3//zjpjAvurY0VQTk9h3h6noA5NL+kfMBh4HcAROx41a4KVVmc5FD+a31vYSMeYyc0WtC6z5aQct0EiAaH2dbwRpSYF2dik833rA/hm5LQEuZPapRfFR3PFUi0MmibhccNWXlxcqasqmAYP4cpxLhBnrsD8Jfup8CHyG1XLGg2HFiTAXgexeZ20h5V3W25+Nl9rQ1VwEbwzIt0n6SwTSCrtGxEJBkyZB2L6/WAKKm/CBIA7n904SZrxViCt/OGILA9zjIKRqQuj99+aAfwVPx44nIpm4fnw/O5aAH7YlBFk+qziDXmSRzkCe8PzOBOzkd7GsuVSyQCxgUpqMKZyEInj8Biy33ynsPnTZNBpTqJBRalov7xynnxOOlKafdel3H8kTWRci3VxxCCYvPNRHMN+gCVLD2O8IY3Z/fHvu5qzazZRmakDexZOHlyzjXAVzB7ivlL8MTw/o/tbrL8xf9k3oyiTYLvH5DYQ0uGcEKQl7S0MsbKFEccFiVzI45v"
+    "firma":  "LQgMrhcNvz/Ezv+6Q19oONcy3Js/JsczCSA1brQoUlBQCVC74FJOPMMCgCaIUq16KTP95pcweWmWBDkIZ07mf5sGiXjMud7bhdaME07B0WOYdrPMXGsSe3C5OBYay12zTEYaJai5033tOdMYqGiHDd87BQyCzPtUf9jaQnFAdnuzTyC6s8USfFl+t4gdE+te4WAYlOXMGgGZ21VZqbzbZk/ZU8Z8NgW1gjhGYPJfRA3vw3skbF5eCmGwttwGd7oxWxBW7qOtBD8FufhTXa71Qam78vINIj7FdnC5yuSLk9shqC6tkqk1XNWZllvDOAPCXYQFeJJ+w5o6ohSQWNncAYAgoUGV8V+kj18yoxgbkpv+dqp3KMtMilJGogUEWwUruVSe4MiEldE4sYskkejs3FbLyXyuca9rNeDlwle2QIxJOsTz6vNlFkTKLWa83GJRY+50LSKyuQ1XLfJAeAl7vKnlc6xR08uuY2n+c19sbkHty9N4LoGjpzdWL0i2F6ZA"
 }
