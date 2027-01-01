@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.48",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "«TV e iPad»: in fondo alla finestra c’è la guida per ogni dispositivo (iPad e iPhone, smart TV, box Android come il TIM Vision Box, telefoni Android), con le app consigliate, i passi uno per uno e cosa controllare se qualcosa non va."
+                                   ],
+                         "corretto":  [
+                                          "«TV e iPad»: le istruzioni dicono «SXS», come si legge ora sulla TV."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.48/AVX-Suite-Windows-5.48.zip",
+                                                           "sha256":  "467180ac7df2770786370d1451279dd89fa90c0c0b2da9c7a6496e8fabeb0467",
+                                                           "byte":  16107215
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.48/AVX-Suite-macOS-5.48.zip",
+                                                         "sha256":  "a0c9fd9120838136209d507e848d26768b034a69d9b70eb8931078e99c4a5c6f",
+                                                         "byte":  18240281
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.48/AVX-Suite-Linux-5.48.zip",
+                                                         "sha256":  "e38924f92d1149e39d4814ddf00c691d540a9f5745d27a030e4d9a8d9560c172",
+                                                         "byte":  15617517
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.47",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7847,5 +7875,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Jiow5FguHJ3ngaod/QD5lkqY0/auJUAwZCBOaH1Jc14qHuPP6s+PEmhQn3c67p8DPgur2Focnh46e6r67Bs/3kSKCT2URPg4BRRBXRB179x9iGXGa87gphvTDH6caBV/GBRNBSK2x9tzKRLvGkm2R7gNlIAo6b8oeqe9Eo84FY/Qg2KZE0eP/YuDvYWcYku+dZZ+TAHCbxvedOKd8NedMagiu/30rat8pH5uWI1gGplBQmiaHCTQP0HrNXQbzPBVZ+cA7Osh4/LQR3rbH/jxG/LqtCxz/ch94CtxbPk8/2HZka9K4RDRBb10e/qK7oivNCCv+s/mEu/jZ+GdLRcsErNY62+XT//EZmKBirv7mQjHt9Hx0M9rMpzhPlJtCfYWIlnlrolyPL3eJ3yFIpVL9s2fT18eebFBBeSK+OfY+IIMDyBtG9Zs7hsFzb+7HmzYuyESL9lFdktDd6P41l/Z1ytaH71wWVxTRI/oXScivInCUNlxE/ncyKL9uPyYzNn8"
+    "firma":  "EEEyM6LwZhzPcNmSCKegaEc5HtjnqNsRrT2M1ijZOXxl82LeL98irLnaVOKGZ4Rwv/H5Rmi5YETovDcut3d4dxiyPYNsxCdvvRuOgUqNQCxkMSlJAbPakC47+JPIlvHxO5N2wGJKdXaQ0IKAaTYUgPJJrf9kPv7KWthi+RQXXawSqmOS9vDNlFuVTNHVboARWlRQj93Iaq4smYUjR8j3kF4pJoYWs5E6kxwaNXSkNCKZXrtcia3bY2C7miVLCosWlmspHLxZqsDxsM++hdgArUJt0Y0kYt8BWITjSdPFtKaWHdpHwZlK4LcnFyEa+jrM42mV/pjR8//H40piF1fDdA0mmjXfvYfZBnlIHAlMFjye7yHsB6NpfQEO6te2Ku5QgU33DIXvoi8dh8QlrvlVTeF2CAqzs+VLDBczwNKN3d0nmdYS3quihR7r4MPYQcDjN0Qd+BjSxkyT2r52lNL6qN7RNfxpJLpcqXCH2RV9W9w3Mkzl+Sx/rJpT8SuLWEfX"
 }
