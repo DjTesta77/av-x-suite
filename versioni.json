@@ -2,6 +2,37 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.56",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Donatore + target: i sottotitoli che hai già si aggiungono al target. Trascinali sul target, anche più di uno insieme, oppure premi «Aggiungi sottotitolo…» in basso, accanto a «+ Altre lingue». Vanno bene SRT, ASS, SSA, VTT, SUP e IDX con il suo SUB, in qualsiasi lingua.",
+                                       "SXS riconosce lingua e tipo (FULL, FORCED, SDH) e li puoi cambiare nella riga del sottotitolo. Se i tempi vanno oltre la fine del film, ti avverte.",
+                                       "Funziona anche senza donatore: basta il target, e il pulsante diventa «Aggiungi sottotitoli al target». Vale anche per le coppie in coda."
+                                   ],
+                         "corretto":  [
+                                          "Un sottotitolo lasciato sul target finiva nel donatore.",
+                                          "I sottotitoli scaricati in lingue meno comuni (coreano, polacco, turco e altre) tengono la loro lingua nel file finale."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.56/AVX-Suite-Windows-5.56.zip",
+                                                           "sha256":  "7cf0eaeb9628f4fe5514f2f9f06527c1a01b07e8764207b30990f920254db315",
+                                                           "byte":  16198622
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.56/AVX-Suite-macOS-5.56.zip",
+                                                         "sha256":  "55e019c6b8a8ec017bcc85ea86eb238c2d8f5cb0135a3dab3986fedcd07e099e",
+                                                         "byte":  18331688
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.56/AVX-Suite-Linux-5.56.zip",
+                                                         "sha256":  "a6cc454ecedb3abe1ccbc37051620bc7ed35f0420e6adfe629fe57825cda5c7d",
+                                                         "byte":  15708924
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.55",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -8083,5 +8114,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ZlxwGJDZAYlGWHQdNPDGtNDReJ+bGq01ruEiNA/9LS32upF8Fv3YMmNalra6AY9d8yTyU3D64e9yzPGq74ob9RaS/BQ/f9c/WH2VCZUBug3ldwMqRHOUcI1k2AiN9XmR8ycYRXB0sfVxcXfdCY+fnQc7VvQpjqS7+5vVgJIHK2Ua4mSrafTLnGx1p28yiP827jV90kUGu+uXuks6CQADBPWBTlRrEeT5OqoC0MrB/tCGQiNdSLiSnG3RBepP/gUaRt1Y8DwhBUrMhWeD8dj57WissiOe1yBLKkCf8TBIa4wJyffhhrD6uZ8rgsvke4tksxmuWWhPvhFssfJZvYtmtzenxsObmEPxtiBDFTAy5uvCDh1xvGV7Gs+K/webvXmxRK3Ua1gE8Tvc0VuqeA8T6P/DZMUlz/PijF+7D8H7Zps/PS8lyfot5vvjSaBUMZ7XcqHQ+f9L8XdA3hDRLMKn73JQAPUYbOZKTTRBSCW38o0jUyisw8MywnOLO2bIrES8"
+    "firma":  "BD7pYU8sLyozxvxY4mD2tSaa4u5gWP1/KMjjLiyrTxFqhSoC7vwiuRPRCxjWvCiNlV8yywSavj9FD0Mg8waXImOE1XkKez83y+kmcxfT9NTfK0xw1aTk4tscOqjniN6AYXeoaQbZZ9d/HQ28IPVC3FRRUqmRVtcXnK+iwes43zh5AxkgHm7aTzm3ZEy3LwrHH758YTqT1pz2vKn9pNcLM/g+/6/K6FRR5q5gNw1u4ELR9vc4S9M/wsXdhYJTWPBgIFeXG6JiT9qwpu0vE5wY6PEz7L74+pjqe45pTIcncnHiun8ZoNgavEkG1ub7bs5wqBQ/9T0aYbHCDDOc9DDAV+meMNyCr1VIsRtcxzHgMtiKIfJjTl9B1BaE8got3ZV//vPqAk23XyrADGyP/J5V4c3IADq2AJ/+jVJqsG9P2qtXiLRRQD8pPDqC28t4cbuGauF+mbH2EhsMtW8rrsIM3xL2I6FGq4XFVWywHGVzQHfVMpy/sO8zu1cOBOkJpV5A"
 }
