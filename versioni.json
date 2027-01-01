@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.40",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       "Il conto delle fonti alla fine di «Scarica i sottotitoli mancanti» dice anche per quanti film ogni fonte ha l’italiano: si vede sulla tua libreria quale archivio è più completo."
+                                   ],
+                         "corretto":  [
+
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.40/AVX-Suite-Windows-5.40.zip",
+                                                           "sha256":  "c7c224ac7ac402e4f4a0c72472e6278e07d98c6c5e8c9c77744493d6b8bc6a19",
+                                                           "byte":  15545147
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.40/AVX-Suite-macOS-5.40.zip",
+                                                         "sha256":  "517198489b66256d585ae48b42630a20ebca264f4d6c4317bc4d235e81d96f3d",
+                                                         "byte":  17678213
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.40/AVX-Suite-Linux-5.40.zip",
+                                                         "sha256":  "7f41cd9619d758f6c75dedb54d732b173cb8cbee6b046cb65e4712456f0ca12e",
+                                                         "byte":  15055449
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.39",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7612,5 +7640,5 @@
                                       ]
                      }
                  ],
-    "firma":  "Ly7uG7lIyfEfzEyVS3kvdsmvu1FZhpHAsaaQpLSsujyv5Tgngz3P4WuwrlxZnNbNDU9LZnU2rbxXEvVga59p1eFZ2/Zx9p3Fx+1Gn+zNNZD/8RIM4qs5nVh+2l9R6n+aoOUZfb6yoFbkThYNpRJBEbOmrtiAse2pCrq29VqHWHVcOtx8m06w3Mi/ljPkd9/teXd2wEY1OwqXwUHdzPlEcz5J/zxpScfSDyFEvLpE8uqd0Jqz8iR/VKlOHGwFIhPYRNfRtBUclc3aR1xo6V12v5DAFq4cjkJtGJr/XdI5wCLftxUrOLZV6lHvRTFPFT1DWcoTb7DJhGydIJCWrf9HhGleDEXQnboeAyLrdcQBzpRwZAlwHGKbkfPPFdas3amH3nzjvorjOnLv3MJ3TxO/SMQqawZDxtp+Jun6nDVvrHS08nrUwnPNCSGFDuLYUAFOEaOb9wqUUcDf6WRuwEVaXSTNeWnazj4R+R7qWJLbpRaf/tM5IoPXCVwlNHyWWMP0"
+    "firma":  "rfCtMfKfYy37Y0kTUSqnIGiTcLDrCHxF4B4Q7hKiAj6mzno4/wjoWWiZsb476U2I5w6mLYbwglS1TZzqnhjMgPPDzxJMuO1iKvcdVQzSZua4Qdoy2J4+/Uvx71QBM3Xv/Izs83nr5r/0+brEaHD/3mG5IU/d2KJCTNf7AJ+ylE3ynvBSFn2rSw73eyFk+kUJCtuk+cv0gq07Mp5VEgyexT1zGTwG7gqmbIOnNJdu4edroUr6Jnd/iOZyasi+9xjqKOmnif02PCisuPRrUVhI0r6VvHJ6h3uz97PN+O8FAPZIdAgEk41V87Of8+4e/2/t8eIrOVdktyXH0VQLlk19dX97+vba7uPPTWDZP+9JCaWOlNocQUHJkAf1+pr1vvCngbMO6Vk65iPEO0SpaIDi/mRWuOlQWb/1WPCGwzb7hc6A8BuiG8QTzLXW2ou9RPvPfwWNpWxboadCzc1N8XxCcV+qcYTkcRxBeQqLlb05wbHa/EWENIMQpIFaIxab3t5S"
 }
