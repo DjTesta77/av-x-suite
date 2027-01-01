@@ -2,6 +2,38 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.27",
+                         "data":  "2027-01-01",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Motore: quando le immagini delle due copie scorrono insieme e balla solo il doppiaggio di una, SXS se ne accorge da solo e segue le immagini, senza chiederti niente («Tutto in una notte»: un tratto solo invece di 30).",
+                                          "Motore: se fra le due copie ci sono pochi decimi di secondo di differenza e non si capisce quale sia la più precisa, il lavoro prosegue con i tempi del target e te lo dice alla fine. Prima si fermava ad aspettare te.",
+                                          "Motore: l’audio del donatore comincia dal suo primo istante. Prima poteva tagliare l’attacco della musica.",
+                                          "Coppie lavorate: i simboli di IMDb, TMDb e Rotten Tomatoes non diventano più giganti.",
+                                          "File finale molto più veloce quando servono pochi secondi dell’audio del target: SXS prende solo quei secondi invece di rileggere tutto il film."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.27/AVX-Suite-Windows-5.27.zip",
+                                                           "sha256":  "05ae225bf96a7a9b0a7ce0766c2100f1f6f973d1b8c6d1625ee526b043eadc8b",
+                                                           "byte":  15462221
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.27/AVX-Suite-macOS-5.27.zip",
+                                                         "sha256":  "7d5c23241d2612faeec30e36ed6f36d49e88ec450256a5851fb7139da43a29f0",
+                                                         "byte":  17595287
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.27/AVX-Suite-Linux-5.27.zip",
+                                                         "sha256":  "3dcf6b5ceea6fa7554ac194d0dbfc774d1d8466aecb7d8cd6553604dd138bfdb",
+                                                         "byte":  14972523
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.26",
                          "data":  "2027-01-01",
                          "nuovo":  [
@@ -7225,5 +7257,5 @@
                                       ]
                      }
                  ],
-    "firma":  "bRWBTpEBgMkCbbfQ8lzv2A1EcoxtJJBpewFoZgFhJpKMm0nNQXkyb65YWTsS5znN1V9TQ+d3lBg2tRLTL8IvJGSPGfvhSChFYPy3VdifFMyzeBbHLVqUfM2qbiyTwpOiMT6MQ7NHASBUlMMSwtKPvfd5gBFgxWaiei8fGeDd2247thDiklSe4PPeupc5nAIwJrZ+Gx5IU1Cytsj7dAsIQWmpwqNtgRJAQi7osayCkvuRrsEouzEIHqTobP+3M9rMYLnbkL8EFza0B//r0ofisPl8DY0c5eLolIB+ZoITFqt3/ZGXyzsKeijPiFltvvXuArmWMVBm1jY0TwlYHMku9PPVWvit3Aj6pYvZZ5dnr+mDq5XTsjm0e6AzzvmPMB/2NRHNlURy0d9zNAcO2BBuW9F0rQeTW8ki0GROoZi6YqP60PNqxduy+kLMB7Tyd1rSzyLhC29fiCE48brYeUhqfeQyooCMfzOTf+JGykmtemys1PgXpiUouCXgcw2uM6gK"
+    "firma":  "cB0K/4kd2y/diPP6dBfr5IJeD+NrKRGoodC75mJQBaTpPAtbeQPLatkJMFXBFBMfl1+QG18awYoM92agyd+mjnUU0ocpDds3nA6YmpxxM7N2wmCMOQNgLwtXxZlCuqLVKm3HqAMxeSN5ztJ5SsjY3H2RViKJ3JbQsm7NEGNjUgGEftGx72fGFvsGE286hsN0qaO9wX8hgx40lywFnHWVI2VA3ucJXtmI4iTHzhnJX+u0PYemvv7L9L5eJvAjZrdtwzCfINzz1tXvNaSQKu6kkhHsy8lZfWkldqOOhTRyqv8GkxSOPwXd2ROV34qvNwJQUyB3SJsuZnknsj9V41D19AbUVlf9b4wwvXMEFuSDoYzT/tGyEKxmhME5bliFRPHxh5xDPxraXVUN5fDV8ryEzfC5T0kSPnWWDfm5ci/fSZqeQXq9lWF8wcKTBNNSTwt4Q8JeCPSlvbBDNToLpndAWBy6Ww+eIXyBn6gKtMVmngvh6+x5uHbnwXr+qI4sVvzE"
 }
