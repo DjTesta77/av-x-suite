@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.67",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Audio alla velocità sbagliata: certi film hanno una traccia nata per i 23,976 o i 24 fotogrammi, messa in un film a 25 accorciandone solo i tempi. SXS adesso la riconosce da solo durante il riordino della Libreria, leggendo pochi secondi di ogni MKV, e la corregge in sottofondo senza chiedere niente: rifà solo quella traccia, a tono invariato, controlla che sia a tempo e manda l’originale nel Cestino. I film in condivisione su qBittorrent non si toccano.",
+                                       "«Metti i sottotitoli dentro i film» e «Ripara» correggono anche la velocità dell’audio, nello stesso lavoro."
+                                   ],
+                         "corretto":  [
+                                          "Licenza e «Segnala un problema»: le mail arrivano al nuovo indirizzo di Valerio, djtesta77@gmail.com."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.67/AVX-Suite-Windows-5.67.zip",
+                                                           "sha256":  "2e2933675706ff7e4479a684c4f39c85c5edfb31068928740cbd3e075f119d5c",
+                                                           "byte":  17830712
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.67/AVX-Suite-macOS-5.67.zip",
+                                                         "sha256":  "c988a752d83c56c6ce82618139175a7560630f7954fca10b4ad4e74426892c6c",
+                                                         "byte":  19963778
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.67/AVX-Suite-Linux-5.67.zip",
+                                                         "sha256":  "65a388f4bfb755f36bf6181ede6f445c3bd816d0522d3b65eb3d8c8750867cb7",
+                                                         "byte":  17341014
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.66",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8416,5 +8445,5 @@
                                       ]
                      }
                  ],
-    "firma":  "A0nWHaEdkQn5QS0EtS5g+7SI8Q0JBJ+CNDTfeWNTkpVCSM2hgmMcQm8eFKfWkc9dICjnON/rxeiP66kFXCH7pkDw0O9UyrdheO0EZGiOGjqZtXNPkXvdtvUDKOiWJCcjSYJBsGCT5AFcYb2BA3fBjh3kMQVNxYHyz4AXx71DMV2xi7kuza7NfEC+o4eXGMaRotYZZsv9SoRE7oJAvWN4z6cTqLODoc1nS22kqnnn+VmF9Jm9IzDcE9qorSSJphfDsRBmdLz7iaHTDzN3XUFnPjWrunLBPPHS0oIuENg7G/zuvgdiym6u61PT/ORIFO50zovzt2GiLbIMXqdbvHaYDP730G7shSx0KX/ID5gcHA19werLUVMMPfFkGIsvzHY4afn1L3s9C0wGbdfroTjS9wrvU9pIwcMIyUyYw53SDzmMfYkMIKilHwyxCjcfBuLzNsafliCrDOIPr4vEO3usjgcnc27FNWVGsxYJWNCLREmNCTRjYRBnB/CQrMLA0H6l"
+    "firma":  "ESQqyG0hXFqrnJnL1BHxxiIEUCKrYUdlOZPDDLnoUhTP2ICXKHrhmr07VLtEJTI2+16AN60IcuJa0hnc9sVQuc1kLGWmGiDErcVy8/h4P/jAKIQgs48U9144VkOh7/fIy89tUBF/N/AHrO8mfiUxixUhGNJG10yoiJrmS5FuuJTEYFuu3s0KChSZiQvYgE6JbySbT87pEnG6AR6ylK+xp0Q++52KNjNUj3CmgE/HrOgB81ngndtsFfGFHYnmL0+Se1+gfCr4T8IYbrMDqSefGibY0vl1LFDrl9P9Yuvyr2xlQap02gsjMjjGmlMCEMLpxzk8DSj2Wv4vf+xiNOOVZsiPu0fvVBcUYenDUSP8OAkBPpBqp5fGnbWHxt8JlIQW5cdcqu9POYt9cwuC8xPHqaeyKGoftiCbNa4pQAob2+feHJPixKGBMbHGyw66ORjQU3rdZ1u0C7d5pwP1UN1CKuwgxggNaQz6DxwS+m7u1+5xMPccEAN2dKZjqcbdBhOL"
 }
