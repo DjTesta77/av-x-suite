@@ -2,6 +2,36 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.66",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Libreria: negli elenchi «Da sostituire con una copia migliore», «Da sostituire: tenuti così» e «Cosa migliorare» l’ordine scelto dal menu e la freccia adesso funzionano. Si parte dal voto IMDb, poi decidi tu; uscendo dall’elenco torna l’ordine di prima.",
+                                          "Sottotitoli dentro i film: i sottotitoli per non udenti delle TV americane, che stanno in certi MP4, entrano nel film come «SDH» invece di bloccare il lavoro.",
+                                          "Sottotitoli dentro i film: un film con una traccia audio alla velocità sbagliata non viene più rifiutato. I sottotitoli entrano, l’audio resta com’era e l’avviso lo dice."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.66/AVX-Suite-Windows-5.66.zip",
+                                                           "sha256":  "f0a03438bcf09d147133748e17c5542deca142016e6863dc64a0aaacb3f3398e",
+                                                           "byte":  17801741
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.66/AVX-Suite-macOS-5.66.zip",
+                                                         "sha256":  "6659df280acf04c6eae1826bd33acf86e42eb8b447f8e63ac26ad59b1fb37606",
+                                                         "byte":  19934807
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.66/AVX-Suite-Linux-5.66.zip",
+                                                         "sha256":  "6c898361ec8d62d3f2ea7487b8c934e65232fbac8f34661f7e3ad01d16cc81bb",
+                                                         "byte":  17312043
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.65",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8386,5 +8416,5 @@
                                       ]
                      }
                  ],
-    "firma":  "D8L0VDIgpctOSLZZHIyagIV9YG/qkeUqGhiVAsUQNQC33bvVvUGmVKIVb7N+T/OJN4o8holS+OUTl0BDtAVe7c0ymU7HqvO41l5LKVknO01HsswBkgAPwebSxKt7CW+khPCNaaOBeNts33hauZPSzeHWYDWLRXIex1P+nRLcVgBK454AT1C4A82xV7KowAPkWjoDj2lUfQMv4FreiVEEZwI5mIS+wUhVfyShKgFOYfk9NUA1WFjocXry9rtgspbzH9OEvIbEg/6W66kIvWUh2iRhRTCHsTXJrpAAeQb4NtOO/I1qjszf29qCoWhbArW5Durye8xjk0UvaQhxUiik4zYr7A9tCMQkEBpOINpsCPM6NFKXfcIEszRmPVUOBFX+Be0Tjpgj3A9QEWiXJpprrdFYVD2fDcVL0byiU/Ro1lUPeIbWtQAzWYdCn+bxvE0mWt9rCr2SJd7P1m8cOZL4xFYA9Vzm5RcpIjvHT/uqgTsTwF9gXGS1NP40LtXYqh1n"
+    "firma":  "A0nWHaEdkQn5QS0EtS5g+7SI8Q0JBJ+CNDTfeWNTkpVCSM2hgmMcQm8eFKfWkc9dICjnON/rxeiP66kFXCH7pkDw0O9UyrdheO0EZGiOGjqZtXNPkXvdtvUDKOiWJCcjSYJBsGCT5AFcYb2BA3fBjh3kMQVNxYHyz4AXx71DMV2xi7kuza7NfEC+o4eXGMaRotYZZsv9SoRE7oJAvWN4z6cTqLODoc1nS22kqnnn+VmF9Jm9IzDcE9qorSSJphfDsRBmdLz7iaHTDzN3XUFnPjWrunLBPPHS0oIuENg7G/zuvgdiym6u61PT/ORIFO50zovzt2GiLbIMXqdbvHaYDP730G7shSx0KX/ID5gcHA19werLUVMMPfFkGIsvzHY4afn1L3s9C0wGbdfroTjS9wrvU9pIwcMIyUyYw53SDzmMfYkMIKilHwyxCjcfBuLzNsafliCrDOIPr4vEO3usjgcnc27FNWVGsxYJWNCLREmNCTRjYRBnB/CQrMLA0H6l"
 }
