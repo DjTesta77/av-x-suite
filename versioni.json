@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.65",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli mancanti: alcuni zip di SubSource, SubDL e YIFY risultavano «senza sottotitoli di testo» se usavano una compressione diversa o avevano un altro archivio dentro. Ora SXS li apre. Se davvero dentro non c’è testo, l’avviso dice che cosa c’è.",
+                                          "Avvisi: «Trovato 1 sottotitolo» al posto di «Trovati 1 sottotitoli»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.65/AVX-Suite-Windows-5.65.zip",
+                                                           "sha256":  "f9526bf6fca7d92f137dfc0bffb0e3934117c4b1cce4d9f61be0bdb3ec599577",
+                                                           "byte":  17797181
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.65/AVX-Suite-macOS-5.65.zip",
+                                                         "sha256":  "14d470bd956565edbf11a54b55b2afd06a5b30895555d05939ce75a6af9ec659",
+                                                         "byte":  19930247
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.65/AVX-Suite-Linux-5.65.zip",
+                                                         "sha256":  "0ae82a5b85cedda1c238b4c2a8d7290375d0f7bea77e7f0583cdacd3adaf695d",
+                                                         "byte":  17307483
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.64",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8357,5 +8386,5 @@
                                       ]
                      }
                  ],
-    "firma":  "MxQIDRP4EbCrFbHqWdLr7ND9ROEYCsgZ+77DtnFoUhHJ8C0l69TxEbF1voXLpHfxxFAdI8QTTuTKDBDjh0nTACA4RCEdi+wdKLD3H/So0MFuXKGmlrxfnCRWxC0j5H03a8tiRx8zSzB88Rr/esWUjS8Ipy0H/r7kj1JmhMKwK3GFQF3P5CcLgQrMOiZ4mpkfliIsztnJDLX3b72Kkdj3IBLAZs3cIcUPixMJ05+td710nwIQgLB7eDRRUoPs4/vJov4qyOVzRuKjNKl6MlUQWYTiR9tG4rL/f1oOkGqFXF4J5fyoNxHxkyIGu75phkqSStaHlbslrETF7MNZXFDJlkN7iHA2VBSr+yp0S9gRTsD18kK7vPMGZA2sEbvid94wcmkq7/7Vc/fkqslZT5fgaMNnkdW08JY8w+eDHfJ2Q82vYTvpswQ8Mkj8UotYwoG6e3RAEVQigTxrg3y8nTzEzZMkgRcUjiq3hzoiTFYy2mczaqKaJHkOrpi+2KG9rmvH"
+    "firma":  "D8L0VDIgpctOSLZZHIyagIV9YG/qkeUqGhiVAsUQNQC33bvVvUGmVKIVb7N+T/OJN4o8holS+OUTl0BDtAVe7c0ymU7HqvO41l5LKVknO01HsswBkgAPwebSxKt7CW+khPCNaaOBeNts33hauZPSzeHWYDWLRXIex1P+nRLcVgBK454AT1C4A82xV7KowAPkWjoDj2lUfQMv4FreiVEEZwI5mIS+wUhVfyShKgFOYfk9NUA1WFjocXry9rtgspbzH9OEvIbEg/6W66kIvWUh2iRhRTCHsTXJrpAAeQb4NtOO/I1qjszf29qCoWhbArW5Durye8xjk0UvaQhxUiik4zYr7A9tCMQkEBpOINpsCPM6NFKXfcIEszRmPVUOBFX+Be0Tjpgj3A9QEWiXJpprrdFYVD2fDcVL0byiU/Ro1lUPeIbWtQAzWYdCn+bxvE0mWt9rCr2SJd7P1m8cOZL4xFYA9Vzm5RcpIjvHT/uqgTsTwF9gXGS1NP40LtXYqh1n"
 }
