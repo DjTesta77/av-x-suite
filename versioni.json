@@ -14,17 +14,17 @@
                          "pacchetti":  {
                                            "windows":  {
                                                            "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.67/AVX-Suite-Windows-5.67.zip",
-                                                           "sha256":  "2e2933675706ff7e4479a684c4f39c85c5edfb31068928740cbd3e075f119d5c",
+                                                           "sha256":  "29c0a1582288e91592ca2eca957078e230d3fdf19cfb06718a69e75c3f7a948d",
                                                            "byte":  17830712
                                                        },
                                            "macos":  {
                                                          "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.67/AVX-Suite-macOS-5.67.zip",
-                                                         "sha256":  "c988a752d83c56c6ce82618139175a7560630f7954fca10b4ad4e74426892c6c",
+                                                         "sha256":  "d472352982fd35dee2ac14565048522bf55b0648a40d1423cd09ee0b95a7320a",
                                                          "byte":  19963778
                                                      },
                                            "linux":  {
                                                          "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.67/AVX-Suite-Linux-5.67.zip",
-                                                         "sha256":  "65a388f4bfb755f36bf6181ede6f445c3bd816d0522d3b65eb3d8c8750867cb7",
+                                                         "sha256":  "eddc25409e43c0efe68193dcc037cb55dfe35dd8cc3d4e5c7c67c46e685c1cd4",
                                                          "byte":  17341014
                                                      }
                                        },
@@ -8445,5 +8445,5 @@
                                       ]
                      }
                  ],
-    "firma":  "ESQqyG0hXFqrnJnL1BHxxiIEUCKrYUdlOZPDDLnoUhTP2ICXKHrhmr07VLtEJTI2+16AN60IcuJa0hnc9sVQuc1kLGWmGiDErcVy8/h4P/jAKIQgs48U9144VkOh7/fIy89tUBF/N/AHrO8mfiUxixUhGNJG10yoiJrmS5FuuJTEYFuu3s0KChSZiQvYgE6JbySbT87pEnG6AR6ylK+xp0Q++52KNjNUj3CmgE/HrOgB81ngndtsFfGFHYnmL0+Se1+gfCr4T8IYbrMDqSefGibY0vl1LFDrl9P9Yuvyr2xlQap02gsjMjjGmlMCEMLpxzk8DSj2Wv4vf+xiNOOVZsiPu0fvVBcUYenDUSP8OAkBPpBqp5fGnbWHxt8JlIQW5cdcqu9POYt9cwuC8xPHqaeyKGoftiCbNa4pQAob2+feHJPixKGBMbHGyw66ORjQU3rdZ1u0C7d5pwP1UN1CKuwgxggNaQz6DxwS+m7u1+5xMPccEAN2dKZjqcbdBhOL"
+    "firma":  "qh3z5Enhr/eZKIoDEX8xee3cNDAuq4qbe2OWlMv/kKCZOlgb6vMItnGqPPwSvVQnTpIQjtgevTPEyWb6bz3DfVQ8l0xd1WzHuTIn/sWmc8yrjGR9JvnFay31kANcKApUkMeEoxY5Ig5rBeGDUFWTGrPmASYcZAWzR93uyKu+m18gVBJxL9RnkNI9W8ZaXdpB1VV/PC6wDoH8Hw6v9XdHnx0QRbh+cTa2+WvyWQOCMB+fQHJ3LB1aXLqprCgYQMnyvzUwmsA8+b5SmT9UyM1uOqcpQUi41nQ7FgavWhiCXR5wxI1rAdbHtj9a2jqco7eSt9S6P9igsmnDKOn4TCnPXZB6gMBnFnpiTOtZUGUnNIFAHUSzeXZJGC8bPkx3LOJ9s93hT9uEKTDluMX8Tryy2tyng6IasdG4+2YPxlZddsD1lsykJ8BbmfNTKeBu6Mugnv3RzqBZhaTEjBJt9+2OneAgi2AeTY4ACAWmwq4EFl84fBHDJmKIYdN9WhvUi6HO"
 }
