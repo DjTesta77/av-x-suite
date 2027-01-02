@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.62",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "I profili di codifica della 5.61 sono stati provati con il motore vero su 12 film e su due film interi: restano come sono. Con x265 «sao=0» è confermata (Dogma: 2,2 GB invece di 3,7 con la stessa grana)."
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli mancanti: i film da riprovare venivano cercati insieme a quelli mai cercati, invece che dopo. Ora vengono dopo."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.62/AVX-Suite-Windows-5.62.zip",
+                                                           "sha256":  "ae9e41ead98cec584bbe441b0d4cdd795ed4bd74b0070e3e80c3ad5f42b91b8f",
+                                                           "byte":  16257596
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.62/AVX-Suite-macOS-5.62.zip",
+                                                         "sha256":  "28addda40cbd95cb588c382728715be2cdf4656d988f2cafa70afe583c65d3c5",
+                                                         "byte":  18390662
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.62/AVX-Suite-Linux-5.62.zip",
+                                                         "sha256":  "3c8256b07b23648f2006dd1e79f7d509f8a334dfde8e76a425b3aaa5055bb34a",
+                                                         "byte":  15767898
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.61",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8273,5 +8301,5 @@
                                       ]
                      }
                  ],
-    "firma":  "GjNuid/O0WSby6Ookn53ZiRIxXVhpF8BiLcEqVSR0Q8+z8ePST7d4NURPuNVMF0iBgyFh07SpV6zU3PrzEALYLnC5BPlpOtnGGAZzlWVcj7CISUZBAj+UYEAgniWc2JlERo3O3z2+BlTFUiUxvuZl3gc7Esl3esOmkyubG3gpf6Lm/nXHhHihgiO7Gb7GlT/GwJEJeV6Aa1V/8A00pxQKrR5iLV5byw4eCm4tLWJW/qXlHCFofxxfDbUigb7ql1IrHj8mmG4lgJpWEHMYsr1cZ/bHxgdxIhl26SXgD0tFmJ0JjkyflRazh1RSCCAHN0Hc2W80PUuqX9tIHgJOdU4W4uy2vUlQzJs7oMvwy0JJb4nnqJQ51e9wl55qP4tuedmKo1nMlQzUFclpEV+sS+JlZFMI76YDxa+oM4W+lHJWQpZjZ16WUgpnnsuL/mq58i4UwkyGhxc1YgFnGPlCiLdvTYf6FuXm5UD+vKRWiQOel9mugppO7LsN9/VdSstDGUX"
+    "firma":  "oMBwUEG022GcNflprzJiUOab5KMsn2WwUtElqvKDuQAJRqo+WuV5TR3F5ivzJzG7yqQiafhgmUA6tioB9YaodIPWUu4VH4T/yQiSweEfSc9PX+fdbvd364vzMiNiW/r0rKGOtu/tSaDQdeebzNAr+i20KVqV46f4xe7eNfKoYi4y/H0gechJJ/O8NdEX9R0SURgANjpf06Us0OiDlYKtM0SD6FoJVuNn1kr3I1LKfB0tsWdBQc8L9WE/vnCUNZGXCyBARkvQ1708Kxy1bIQOrKmWB3LZkyMFh4RC8TErI3g8/poowmIoqiwNAMOYqWM89epr59AcgoZGqVXBnELcswLY9ku65rbE9g2/PGUDZwNKGWYqoZDuX+Bz4fLfkglkpv6ovFMHHErJybsd4c97QIh2E35Z+W9AJO09hwE7KgX1A7+eG4584fJu2LSkT8pV7ouQEV2qKQHry2jrzkxKXTDsdThklqvO4WV4dCzmkxawka3RTGjE/q71iZQ7dtCb"
 }
