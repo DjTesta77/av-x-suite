@@ -2,6 +2,41 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.61",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Transcodifica: «Profilo di codifica», sotto «Video e qualità». SXS sceglie da solo le opzioni avanzate del codificatore guardando il film: «Pellicola con grana» se la grana c’è, «Film pulito» se non c’è. Sotto leggi il profilo in uso e la sua stringa.",
+                                       "Dall’elenco puoi scegliere un altro profilo, oppure «Personalizzata…» per scrivere una stringa tua: prende il posto di quella del profilo, non si somma. Passando il mouse su ogni profilo leggi a che cosa serve.",
+                                       "I profili vengono da prove fatte con HandBrake su sei film (1408, Dogma, Fuochi nella pianura, Supercondriaco, Il gigante di ferro, Zenigata e i due Lupin) e dal motore vero su tre di questi. Con SVT-AV1 nessuna opzione ha reso più di quelle di partenza: resta com’è.",
+                                       "Scheda NVIDIA: le prove confermano le due stringhe che SXS usava già (quella di sempre per la grana, «uhq» per i film puliti). In più puoi scegliere «Film pulito, un po’ più di qualità».",
+                                       "H.265 con la scheda NVIDIA: i film con la grana ora usano la stringa che ne conserva di più.",
+                                       "x265: «sao=0» per tutti i film. Negli spezzoni di prova tiene la stessa grana con circa il 40% di peso in meno e un po’ più di dettaglio.",
+                                       "Modalità notte: se il riordino aspetta un lavoro che hai avviato tu (per esempio «Sottotitoli mancanti») ora lo dice. Dopo tre minuti va avanti con il resto e ci riprova alla fine."
+                                   ],
+                         "corretto":  [
+                                          "La stringa estesa della 5.59 (lookahead_level con bf=4 e b_ref_mode=middle) nei film con la grana ne toglieva: per tenerne altrettanta «Dogma» passava da 3,0 a 5,2 GB. Non si usa più: i film con la grana tornano alla stringa di sempre.",
+                                          "Sottotitoli mancanti: per un film che aveva già una lingua e a cui mancava l’altra l’elenco diceva «Nessun sottotitolo trovato». Ora dice quale lingua manca."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.61/AVX-Suite-Windows-5.61.zip",
+                                                           "sha256":  "076f3e2441dccf8edfd87cbbfb56cd5460a690804f4c3227cacda14a9bb3c834",
+                                                           "byte":  16257260
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.61/AVX-Suite-macOS-5.61.zip",
+                                                         "sha256":  "e6da9ffcfff040cca6e4ada559e8ed63a331a06a542289d4eefdfc95d957218a",
+                                                         "byte":  18390326
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.61/AVX-Suite-Linux-5.61.zip",
+                                                         "sha256":  "806c436fd3926edc4dab17c645507607f28b0ed6cc92f612c5414f43576daae5",
+                                                         "byte":  15767562
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.60",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8238,5 +8273,5 @@
                                       ]
                      }
                  ],
-    "firma":  "D0uBXGEWsNaZmWlK/OhBirCGoYSICUHLXSKT+wanJ0EqpzO33DCXiFvHdT/xB3WgYnezrgZaeJ42ThnjzXF+F/k+nmRPUqCqoLExYnW6GSbYlGz3jWJNfgZ5gnhyTSTSxEwVpWiLAUZCCsoYutxr74ynsnPy25iJF2gPAfw2U3Pvpc/d/91GtJmfrD9m+pHeSig/cDSQhu5mnkh7BXxuhbMc/OZgngmrUw7kFDUK4W2FYpsOqiKuSke+qz+2JLvcbYlVIVSJ4VTqCZG0TyZV8aYj1rrGvGqePX8Z+VSV0GSbJSb34SGetRKcCZyyolPu4KL7KPvE5utIjRRGIkEJz2lYypIHuncaeGlc4dd8oUF1JnYSep5tlVlQ4OlaYq1IuEnbYpVmn6xI8D4eMo2OLPnhFIIyOX40oYYzRYSS10q80uLu9NKxv7HbPqkigYJ9UTOds7Af8JDNAQNqsiXndzswJ3aXWIoiNFf/rzHtYPwLyFHPNdaKZCjhTJ6F/jwt"
+    "firma":  "GjNuid/O0WSby6Ookn53ZiRIxXVhpF8BiLcEqVSR0Q8+z8ePST7d4NURPuNVMF0iBgyFh07SpV6zU3PrzEALYLnC5BPlpOtnGGAZzlWVcj7CISUZBAj+UYEAgniWc2JlERo3O3z2+BlTFUiUxvuZl3gc7Esl3esOmkyubG3gpf6Lm/nXHhHihgiO7Gb7GlT/GwJEJeV6Aa1V/8A00pxQKrR5iLV5byw4eCm4tLWJW/qXlHCFofxxfDbUigb7ql1IrHj8mmG4lgJpWEHMYsr1cZ/bHxgdxIhl26SXgD0tFmJ0JjkyflRazh1RSCCAHN0Hc2W80PUuqX9tIHgJOdU4W4uy2vUlQzJs7oMvwy0JJb4nnqJQ51e9wl55qP4tuedmKo1nMlQzUFclpEV+sS+JlZFMI76YDxa+oM4W+lHJWQpZjZ16WUgpnnsuL/mq58i4UwkyGhxc1YgFnGPlCiLdvTYf6FuXm5UD+vKRWiQOel9mugppO7LsN9/VdSstDGUX"
 }
