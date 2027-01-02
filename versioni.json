@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.60",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Sottotitoli mancanti: i film per cui in rete c’era qualcosa, ma non tutto o non quello giusto, si cercano una seconda volta, dopo quelli mai guardati."
+                                   ],
+                         "corretto":  [
+                                          "YIFY rifiutava quasi tutti i sottotitoli dei film che conosce con il titolo originale (per esempio «Mou gaan dou» per Infernal Affairs). Ora SXS trova il nome giusto del file e lo scarica."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.60/AVX-Suite-Windows-5.60.zip",
+                                                           "sha256":  "359cc223b28a8d04457dd66ad017ab7f4829e926765b3b50698fb31515096322",
+                                                           "byte":  16242653
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.60/AVX-Suite-macOS-5.60.zip",
+                                                         "sha256":  "65c9b23d0344f330005563b96045a6c30679b54f09304a4c5e9eff33b86b2dbb",
+                                                         "byte":  18375719
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.60/AVX-Suite-Linux-5.60.zip",
+                                                         "sha256":  "e4885ee710c5ba88bc3c65c94e20b58848e4fa6a2913973ffa534128f40d1dc2",
+                                                         "byte":  15752955
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.59",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8210,5 +8238,5 @@
                                       ]
                      }
                  ],
-    "firma":  "dvlhLOm7xOngjqxCdelWCi7u+g4019yVsVVEWYOzd4Dfloe7gbNSA/vfo8FD4WtAlBi/lbieQ3LpfVxuTiw1NHjRTURJmBW4ZOxbqggXZYSaapstty416QvLiEdBrfRkZMBT94rHInbdR3eoZ/oA58J7OVXeSE0sRr0MtpU3IyNdaRBReE0Pp533kIhCmq8onxviBp2wrtzqh0dESf/yma46mJxAoMRGiQmkyMghtWgMAJAwPmS2H7yJXP0itM0LmeFNdJJxjZyMyrY1bxiXSrNOxqwYFK9wr3cwk59CHfxL0xMTwaNnHuVdIW43n37Khn10KvOLobtZ4hcxoWxVIXag8p3TkEvCrkNdxj5a2g2edOhK7INZdk7il15YrnUkgRgb2uS4WS3jtdUPFKv0hJnjbMbW8qm1mogK6VJoBKt79YWgUczxKkomk8s1P7uVgPooI3MQo9RqspW12XYxBxGjS0fAw9LWmm8CYkNPNVxPQ64vzPPxhfCt77BB9w3y"
+    "firma":  "D0uBXGEWsNaZmWlK/OhBirCGoYSICUHLXSKT+wanJ0EqpzO33DCXiFvHdT/xB3WgYnezrgZaeJ42ThnjzXF+F/k+nmRPUqCqoLExYnW6GSbYlGz3jWJNfgZ5gnhyTSTSxEwVpWiLAUZCCsoYutxr74ynsnPy25iJF2gPAfw2U3Pvpc/d/91GtJmfrD9m+pHeSig/cDSQhu5mnkh7BXxuhbMc/OZgngmrUw7kFDUK4W2FYpsOqiKuSke+qz+2JLvcbYlVIVSJ4VTqCZG0TyZV8aYj1rrGvGqePX8Z+VSV0GSbJSb34SGetRKcCZyyolPu4KL7KPvE5utIjRRGIkEJz2lYypIHuncaeGlc4dd8oUF1JnYSep5tlVlQ4OlaYq1IuEnbYpVmn6xI8D4eMo2OLPnhFIIyOX40oYYzRYSS10q80uLu9NKxv7HbPqkigYJ9UTOds7Af8JDNAQNqsiXndzswJ3aXWIoiNFf/rzHtYPwLyFHPNdaKZCjhTJ6F/jwt"
 }
