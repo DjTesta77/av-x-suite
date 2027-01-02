@@ -2,6 +2,40 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.59",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Transcodifica: «Stringa avanzata», come il campo di HandBrake, per ogni encoder. SXS la prova subito sul codificatore e dice se c’è un errore; vale per un film o, con un clic, per tutti.",
+                                       "Transcodifica con la scheda NVIDIA (AV1 e H.265): alla stringa spatial-aq=1:temporal-aq=1:rc-lookahead=28 SXS aggiunge lookahead_level=1:bf=4:b_ref_mode=middle, se la scheda la sa usare. Misurato su quattro Blu-ray: a parità di dettaglio il file AV1 pesa da un quinto alla metà in meno, e la codifica dura circa il 10-15% in più. I film senza grana restano con la codifica per film puliti.",
+                                       "Transcodifica: anche i sottotitoli aggiunti a mano si controllano sulla voce del film. Se sono fuori tempo, di un’altra velocità o di un’altra edizione, entrano già corretti; alla fine SXS dice che cosa ha trovato.",
+                                       "Sottotitoli mancanti: se un film ha solo la traduzione o la trascrizione fatta da SXS e in rete esce il sottotitolo vero, quello vero prende il suo posto.",
+                                       "Sottotitoli mancanti: per i film dell’ultimo anno si cerca ogni sei ore nelle prime tre settimane, poi ogni settimana. Prima si aspettava un mese per tutti.",
+                                       "Sottotitoli: la ricerca usa il nome che il film aveva quando è arrivato, così davanti ci sono quelli fatti per la stessa versione (Blu-ray, WEB, gruppo). SubDL si interroga anche per nome del file.",
+                                       "Sottotitoli mancanti: alla fine si legge quanto resta oggi dell’abbonamento SubDL."
+                                   ],
+                         "corretto":  [
+                                          "Una richiesta rimasta in sospeso non può più tenere acceso SXS né bloccare un aggiornamento: chiusa la finestra contano solo i lavori veri."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.59/AVX-Suite-Windows-5.59.zip",
+                                                           "sha256":  "60019955c88298380b64219812808026b356df5d25f180ea9bf1d572489b7552",
+                                                           "byte":  16240829
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.59/AVX-Suite-macOS-5.59.zip",
+                                                         "sha256":  "ab6e9cbb8e1b1c5b1818a636c2210e1ce3e348a0695fbe0278e69462616af445",
+                                                         "byte":  18373895
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.59/AVX-Suite-Linux-5.59.zip",
+                                                         "sha256":  "7835a654f9aa76005e19b9d931f7dfe397ae4f070abd3edff8fb279847d71a31",
+                                                         "byte":  15751131
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.58",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8176,5 +8210,5 @@
                                       ]
                      }
                  ],
-    "firma":  "K7/1an5zESDonUfIHzT/OajIZHWA3rZQsscmBXkuQtTErQ0m6WD5PBnRR48yj6+g7HudqxP38ewsqjRsc70YNR+e/AneTDoS4vGszLPAU3hAo8BFhk+fLjBoOS4v67qVEy90RCFBiWg5ZU7hI7MoDjGwXRn00dLxeyxJLXUKv6dBkCxA8TW8xKgd5v8emm+QHP+Ge2Zg8N+Y+G1YOBE9DKEDTs1IN3KHAqUGKhIjvhq4gFZIaqof1XdcnKujQkjskaOOi4S/RLm2aQRqkplstWm12WfG200vGgtBPId4XqJkrilLd0zyWPtmRdVv5sI9El9wbJItAQUJYwKlWEgEsDh9VZpqsWBtS92DuA1/e59lMvlrMajKpynZJ0vvmLkDiDrb9CnVWm5Z5LtNIY76wmkPCEUfY6D8NBhUcIFoy5XNq8yQ50za0s1FXbMXL3KddaCtSipFGUw8MjeQo9U8V7zHm8ac0mmMJwX/gRqmi+o5NYWlYsXLjTQsipBGGZjH"
+    "firma":  "dvlhLOm7xOngjqxCdelWCi7u+g4019yVsVVEWYOzd4Dfloe7gbNSA/vfo8FD4WtAlBi/lbieQ3LpfVxuTiw1NHjRTURJmBW4ZOxbqggXZYSaapstty416QvLiEdBrfRkZMBT94rHInbdR3eoZ/oA58J7OVXeSE0sRr0MtpU3IyNdaRBReE0Pp533kIhCmq8onxviBp2wrtzqh0dESf/yma46mJxAoMRGiQmkyMghtWgMAJAwPmS2H7yJXP0itM0LmeFNdJJxjZyMyrY1bxiXSrNOxqwYFK9wr3cwk59CHfxL0xMTwaNnHuVdIW43n37Khn10KvOLobtZ4hcxoWxVIXag8p3TkEvCrkNdxj5a2g2edOhK7INZdk7il15YrnUkgRgb2uS4WS3jtdUPFKv0hJnjbMbW8qm1mogK6VJoBKt79YWgUczxKkomk8s1P7uVgPooI3MQo9RqspW12XYxBxGjS0fAw9LWmm8CYkNPNVxPQ64vzPPxhfCt77BB9w3y"
 }
