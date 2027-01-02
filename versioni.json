@@ -2,6 +2,35 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.63",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       null
+                                   ],
+                         "corretto":  [
+                                          "Sottotitoli mancanti: un film in un formato che SXS non sa leggere (per esempio WMV) dava «Confronto con l’audio non riuscito» a ogni giro. Ora dice di passarlo da «Transcodifica» e non lo ritenta di continuo.",
+                                          "Sottotitoli mancanti: quando una fonte manda un archivio RAR o 7z al posto dello zip, l’avviso lo dice. Prima risultava «non contiene sottotitoli leggibili»."
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.63/AVX-Suite-Windows-5.63.zip",
+                                                           "sha256":  "d7496e7276c7ff70c691376c3602e0633acd5d174bfa8a950aa551806352d698",
+                                                           "byte":  16259372
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.63/AVX-Suite-macOS-5.63.zip",
+                                                         "sha256":  "d76e5eaa65b359465509270aca6c12d8edaf42c4c99eca998075f41b3ce369ac",
+                                                         "byte":  18392438
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.63/AVX-Suite-Linux-5.63.zip",
+                                                         "sha256":  "9a1d6d8ddcf44b6406cdbcb8746d6a69d2e3de0f6f35fa7d3c6c8dabe94a7b3f",
+                                                         "byte":  15769674
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.62",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8301,5 +8330,5 @@
                                       ]
                      }
                  ],
-    "firma":  "oMBwUEG022GcNflprzJiUOab5KMsn2WwUtElqvKDuQAJRqo+WuV5TR3F5ivzJzG7yqQiafhgmUA6tioB9YaodIPWUu4VH4T/yQiSweEfSc9PX+fdbvd364vzMiNiW/r0rKGOtu/tSaDQdeebzNAr+i20KVqV46f4xe7eNfKoYi4y/H0gechJJ/O8NdEX9R0SURgANjpf06Us0OiDlYKtM0SD6FoJVuNn1kr3I1LKfB0tsWdBQc8L9WE/vnCUNZGXCyBARkvQ1708Kxy1bIQOrKmWB3LZkyMFh4RC8TErI3g8/poowmIoqiwNAMOYqWM89epr59AcgoZGqVXBnELcswLY9ku65rbE9g2/PGUDZwNKGWYqoZDuX+Bz4fLfkglkpv6ovFMHHErJybsd4c97QIh2E35Z+W9AJO09hwE7KgX1A7+eG4584fJu2LSkT8pV7ouQEV2qKQHry2jrzkxKXTDsdThklqvO4WV4dCzmkxawka3RTGjE/q71iZQ7dtCb"
+    "firma":  "D5kurAh1tNGD1wM14Ym0ILwvHp3Or+QWQ4UI1No4ansE18BaSby1dVPR6DgSfrJux8y3d5PcZLOpcpKFyw6Ov1kcboulG7S/orzd1xJ4x+dvsnQoZ17H6qxzRKts7J8aMoaTRbisJ8TucaNvoeutETe5C21v1FvIV25d/MLIwwP5leCGJVXsAMMEF4pe5GcW7QEVi//E4UnmzbYUv6HStj2f4S3bzGe3m/Bi8uygm4SdeI4EHbQfCnncgXNhsaxvOiuBrPKueiSdCk/sOL+mT/gqd8o8Wdvee0jJyL/dEdS0FdSGGr4xy0Vd6AqvYfKbPPHvErucbS/erfkEXHqGKP6fpp9MBNzWP8uLczktNBl3PsHZukIi+/4PlYWdxjUGI7b806zn3jd0bX4DZdsze86KU+TKL5JZs6JW44Sk72LJEUMRwwQnen5f1t13cY+Qew1Q3oToZowZNan8cyJbaq/vQtBmFIxvjKFaZKCYcHgJ/11q3FHa9nSp3zcjUsIL"
 }
