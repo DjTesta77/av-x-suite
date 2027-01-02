@@ -2,6 +2,34 @@
     "app":  "AVX Suite",
     "versioni":  [
                      {
+                         "versione":  "5.64",
+                         "data":  "2027-01-02",
+                         "nuovo":  [
+                                       "Sottotitoli in archivi RAR e 7z: quando una fonte (SubSource, SubDL, YIFY) manda un RAR o un 7z al posto dello zip, SXS ora lo apre da solo, prende i sottotitoli e li mette nel film come tutti gli altri. Vale anche per SubPolyLab. Se l’archivio è protetto da password, l’avviso lo dice."
+                                   ],
+                         "corretto":  [
+                                          null
+                                      ],
+                         "pacchetti":  {
+                                           "windows":  {
+                                                           "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.64/AVX-Suite-Windows-5.64.zip",
+                                                           "sha256":  "c1b7ad57e65f3951a60254e5075233dbdac29027eaa00813c764cd1fcfd6b000",
+                                                           "byte":  17795741
+                                                       },
+                                           "macos":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.64/AVX-Suite-macOS-5.64.zip",
+                                                         "sha256":  "08437312521ff920afb1233f6710fe11d3df8f466d59ecfd834b7723f504aff9",
+                                                         "byte":  19928807
+                                                     },
+                                           "linux":  {
+                                                         "url":  "https://github.com/DjTesta77/av-x-suite/releases/download/v5.64/AVX-Suite-Linux-5.64.zip",
+                                                         "sha256":  "e614b05736594bbf70e06ca76c58482dd500e156840668cf90740009586debd9",
+                                                         "byte":  17306043
+                                                     }
+                                       },
+                         "canale":  "beta"
+                     },
+                     {
                          "versione":  "5.63",
                          "data":  "2027-01-02",
                          "nuovo":  [
@@ -8330,5 +8358,5 @@
                                       ]
                      }
                  ],
-    "firma":  "D5kurAh1tNGD1wM14Ym0ILwvHp3Or+QWQ4UI1No4ansE18BaSby1dVPR6DgSfrJux8y3d5PcZLOpcpKFyw6Ov1kcboulG7S/orzd1xJ4x+dvsnQoZ17H6qxzRKts7J8aMoaTRbisJ8TucaNvoeutETe5C21v1FvIV25d/MLIwwP5leCGJVXsAMMEF4pe5GcW7QEVi//E4UnmzbYUv6HStj2f4S3bzGe3m/Bi8uygm4SdeI4EHbQfCnncgXNhsaxvOiuBrPKueiSdCk/sOL+mT/gqd8o8Wdvee0jJyL/dEdS0FdSGGr4xy0Vd6AqvYfKbPPHvErucbS/erfkEXHqGKP6fpp9MBNzWP8uLczktNBl3PsHZukIi+/4PlYWdxjUGI7b806zn3jd0bX4DZdsze86KU+TKL5JZs6JW44Sk72LJEUMRwwQnen5f1t13cY+Qew1Q3oToZowZNan8cyJbaq/vQtBmFIxvjKFaZKCYcHgJ/11q3FHa9nSp3zcjUsIL"
+    "firma":  "S7o/vYmACdIDNELlNPRrkWaLFGPIMHS1iv7tOy2TL5OknfGmYx/PVS9422hVDIJadgsrq+6wXuE7apIzBhFFTjYkfql8Za9E9YhBxdmKkc1n/BbW6bexPnjX01zuuaI1JVnEyNrD0jX0wobvyuOCF1IMLUb8Z50s/IIN95kKrckUdRden1lgIhIo43w/AxrwTQLS5ny8HMb4LelGQrYdiPC+5epWIuMKkO8LjiJDTd1VpggS7HVlchf1rLg3nr5omc6ZG7YECuwbulaRdbcrBFCeYawem1JBzSBBvc0mi2sUeYeR2BhteaPZWJtHs+gTIWzQXUrh2YF34vD6nWUvuzprkDWT4O6uxFo4aHkyFdu76L9SwCEUHbd0dp3AgYx5vwYYQDdfUUpaMAKO0O4atk2ZqqLVViG/trKlSNEYgqslqp8fohYVt0m9vww5ANDYIWjIobuntu4ONF5yBaJz0kTDIU1OkByjjdJ+C7uJu/T8ymKCawBRXRdcepxSoKY/"
 }
